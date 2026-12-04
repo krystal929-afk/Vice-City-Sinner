@@ -1,0 +1,261 @@
+/* ABOUT THE SINNER / publication-first newspaper feature
+   Local to about.html. This does not style the masthead, homepage, articles,
+   archives, or any other shared element. */
+.vcs-about-page{
+ --about-paper:#e8d7bb;
+ --about-paper-dark:#d9c5a8;
+ --about-ink:#282024;
+ --about-wine:#72374d;
+ --about-rule:#977c65;
+ background:#100d11!important;
+ color:var(--about-paper)!important;
+ padding:14px 20px 23px!important;
+ max-width:none!important;
+}
+.vcs-about-page,.vcs-about-page *{box-sizing:border-box}
+.vcs-about-page a{color:inherit;text-decoration:none}
+.vcs-about-page a:hover,
+.vcs-about-page a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.vcs-about-folio,
+.vcs-about-section-top{
+ display:flex;justify-content:space-between;align-items:center;gap:13px;
+ font:700 11px/1.3 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.15em;text-transform:uppercase;
+}
+.vcs-about-folio{
+ border-block:1px solid #bc917c;
+ padding:9px 5px 8px;margin-bottom:10px;color:#e7cfb5;
+}
+.vcs-about-opening{
+ display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,.85fr);
+ align-items:stretch;gap:10px;
+}
+.vcs-about-lead{
+ background:var(--about-paper);
+ color:var(--about-ink);
+ border:1px solid #a0856d;
+ padding:clamp(24px,4.5vw,68px);
+ box-shadow:inset 0 0 0 6px #eadbc5,inset 0 0 0 7px #b69a7c;
+}
+.vcs-about-kicker{
+ display:block;font:800 12px/1.3 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.2em;color:var(--about-wine);
+ text-transform:uppercase;margin:0 0 13px;
+}
+.vcs-about-lead h1{
+ font:700 clamp(3.1rem,5.35vw,6.9rem)/.92 Georgia,"Times New Roman",serif!important;
+ letter-spacing:-.062em!important;text-transform:uppercase!important;
+ color:#231a1d!important;margin:0!important;
+ overflow-wrap:normal;transform:none!important;word-spacing:-.05em;
+}
+.vcs-about-lead h1 em{font-style:normal;color:#763950;letter-spacing:inherit}
+.vcs-about-star{
+ display:flex;align-items:center;gap:15px;
+ font:normal 26px/1 Georgia,serif;color:#a05470;
+ margin:19px 0 14px;
+}
+.vcs-about-star:before,.vcs-about-star:after{
+ content:"";height:1px;background:var(--about-rule);flex:1;
+}
+.vcs-about-lead .vcs-about-deck{
+ font:italic 700 clamp(1.23rem,1.75vw,1.8rem)/1.36 Georgia,serif;
+ color:#43313c;margin:0 0 23px;
+}
+.vcs-about-lead p{
+ font:clamp(16px,1.12vw,18px)/1.62 Georgia,serif;
+ margin:0 0 15px;color:#302a29;
+}
+.vcs-about-lead p strong{color:#663246}
+.vcs-about-editor-card{
+ min-width:0;background:#25171e;color:#f2dfc8;
+ border:1px solid #aa806c;display:flex;flex-direction:column;
+}
+.vcs-about-editor-label{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:13px 17px;border-bottom:1px solid #8e6f62;
+ font:800 12px/1.2 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.18em;color:#e1b8a7;text-transform:uppercase;
+}
+.vcs-about-editor-label span{color:#a97a71}
+.vcs-about-editor-card figure{
+ margin:0;padding:15px 15px 0;display:block;
+}
+.vcs-about-editor-card figure img{
+ display:block;width:100%;height:clamp(280px,32vw,460px);
+ object-fit:cover;object-position:center 25%;
+ border:1px solid #b58d7a;filter:none;
+}
+.vcs-about-editor-card figcaption{
+ display:flex;justify-content:space-between;gap:10px;align-items:center;
+ padding:9px 2px;border-bottom:1px solid #866858;
+ font:700 12px/1.2 Georgia,serif;letter-spacing:.07em;color:#eedbc0;
+}
+.vcs-about-editor-card figcaption span{
+ font:700 10px "Barlow Condensed",Arial,sans-serif;letter-spacing:.15em;color:#d5ab9c;
+}
+.vcs-about-editor-text{
+ padding:24px clamp(16px,2.4vw,32px) 30px;
+ flex:1;
+}
+.vcs-about-editor-text h2{
+ font:700 clamp(1.55rem,2.25vw,2.6rem)/1.05 Georgia,serif!important;
+ letter-spacing:-.035em!important;color:#f6e0bf!important;
+ margin:0 0 15px!important;text-transform:uppercase!important;
+}
+.vcs-about-editor-text p{
+ color:#e3d1bd;font:16px/1.57 Georgia,serif;margin:0 0 16px;
+}
+.vcs-about-editor-text p:first-of-type{font-style:italic;color:#f0d8bc}
+.vcs-about-principles{
+ margin-top:10px;background:#e1cdb0;color:var(--about-ink);
+ border:1px solid #977a62;padding:clamp(22px,3.8vw,45px);
+}
+.vcs-about-section-top{
+ color:#764153;border-bottom:3px double #79634f;
+ padding-bottom:10px;margin-bottom:20px;
+}
+.vcs-about-principles h2{
+ color:#291d23!important;text-transform:uppercase!important;
+ font:700 clamp(2.4rem,4.35vw,5.3rem)/.95 Georgia,serif!important;
+ letter-spacing:-.058em!important;margin:0 0 28px!important;
+}
+.vcs-about-beats{
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+ border-top:1px solid #957860;border-bottom:1px solid #957860;
+}
+.vcs-about-beats>div{
+ padding:18px 18px 12px;min-width:0;border-right:1px solid #957860;
+}
+.vcs-about-beats>div:first-child{padding-left:0}
+.vcs-about-beats>div:last-child{border-right:0}
+.vcs-about-beats span{
+ font:800 12px/1.3 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.12em;color:#793c52;
+}
+.vcs-about-beats p{
+ font:16px/1.46 Georgia,serif;color:#362b2d;margin:10px 0 0;
+}
+.vcs-about-manifest{
+ margin:10px 0;display:grid;
+ grid-template-columns:110px minmax(0,1fr) minmax(0,1.05fr);
+ gap:23px;align-items:center;padding:24px 34px;
+ background:#2b1924;color:#efddc3;border:3px double #a7796d;
+}
+.vcs-about-manifest-mark{
+ font:80px/1 Georgia,serif;color:#a86879;text-align:center;
+}
+.vcs-about-manifest blockquote{
+ color:#f0d9bb!important;font:italic 700 clamp(1.8rem,2.8vw,3.4rem)/1.1 Georgia,serif!important;
+ margin:0!important;letter-spacing:-.035em;
+}
+.vcs-about-manifest p{
+ border-left:1px solid #916b64;padding-left:25px;
+ color:#e6cebb;font:17px/1.55 Georgia,serif;margin:0;
+}
+.vcs-about-issue{
+ padding:clamp(22px,3.8vw,45px);
+ background:var(--about-paper);color:var(--about-ink);
+ border:1px solid #a4876c;
+}
+.vcs-about-issue-intro{
+ display:grid;grid-template-columns:1fr minmax(0,1fr);
+ align-items:end;gap:30px;margin-bottom:24px;
+}
+.vcs-about-issue h2{
+ font:700 clamp(3rem,5.3vw,6.5rem)/.95 Georgia,serif!important;
+ letter-spacing:-.06em!important;
+ margin:0!important;color:#2b1d24!important;text-transform:uppercase;
+}
+.vcs-about-issue-intro p{
+ font:italic 700 clamp(1.15rem,1.5vw,1.6rem)/1.38 Georgia,serif;
+ margin:0 0 5px;color:#55414a;
+}
+.vcs-about-story-list{
+ list-style:none;margin:0;padding:0;border-top:3px double #816a5a;
+}
+.vcs-about-story-list li{margin:0;border-bottom:1px solid #a0886f}
+.vcs-about-story-list a{
+ display:grid;grid-template-columns:60px minmax(0,1fr) 125px;
+ gap:20px;align-items:center;
+ padding:15px 6px;
+}
+.vcs-about-story-list a:hover{background:#dfc4ae;text-decoration:none}
+.vcs-about-story-num{
+ color:#a16d78;font:italic 700 25px Georgia,serif;
+}
+.vcs-about-story-title{
+ color:#2a1f23;
+ font:700 clamp(1.15rem,1.75vw,1.9rem)/1.19 Georgia,serif;
+ letter-spacing:-.027em;
+}
+.vcs-about-story-cat{
+ text-align:right;font:700 11px/1.35 "Barlow Condensed",Arial,sans-serif;
+ color:#7e3f54;letter-spacing:.13em;
+}
+.vcs-about-end-links{
+ display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+ padding-top:24px;
+}
+.vcs-about-end-links a{
+ background:#602f44;color:#f6e4ca;
+ border:1px solid #452838;
+ padding:12px 17px;
+ font:700 11px/1.3 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.15em;text-transform:uppercase;
+}
+.vcs-about-end-links a:hover{background:#82485d;color:#fff4df;text-decoration:none}
+@media(max-width:1100px){
+ .vcs-about-opening{grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr)}
+ .vcs-about-lead{padding:32px}
+ .vcs-about-lead h1{font-size:clamp(2.8rem,5.1vw,4.9rem)!important}
+ .vcs-about-beats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vcs-about-beats>div:nth-child(2){border-right:0}
+ .vcs-about-beats>div:nth-child(-n+2){border-bottom:1px solid #957860}
+ .vcs-about-beats>div:nth-child(3){padding-left:0}
+}
+@media(max-width:750px){
+ .vcs-about-page{padding:12px 12px 18px!important}
+ .vcs-about-folio{font-size:10px;gap:10px;flex-wrap:wrap}
+ .vcs-about-folio span:nth-child(2){order:-1;width:100%;text-align:center}
+ .vcs-about-opening{grid-template-columns:1fr;gap:8px}
+ .vcs-about-lead h1{font-size:clamp(2.5rem,8vw,4.3rem)!important}
+ .vcs-about-lead{padding:clamp(20px,5vw,35px)}
+ .vcs-about-editor-card{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr)}
+ .vcs-about-editor-label{grid-column:1/-1}
+ .vcs-about-editor-card figure{padding:12px;min-width:0}
+ .vcs-about-editor-card figure img{height:310px}
+ .vcs-about-editor-card figcaption{display:block;font-size:11px}
+ .vcs-about-editor-card figcaption span{display:block;margin-top:5px}
+ .vcs-about-editor-text{padding:19px 18px}
+ .vcs-about-manifest{grid-template-columns:65px minmax(0,1fr);padding:20px}
+ .vcs-about-manifest-mark{font-size:65px}
+ .vcs-about-manifest p{grid-column:1/-1;border-left:0;border-top:1px solid #916b64;padding:15px 0 0}
+ .vcs-about-issue-intro{grid-template-columns:1fr;gap:12px}
+ .vcs-about-issue-intro h2{font-size:clamp(2.9rem,7.5vw,5rem)!important}
+}
+@media(max-width:500px){
+ .vcs-about-page{padding:8px 7px 16px!important}
+ .vcs-about-folio span:last-child{display:none}
+ .vcs-about-lead{padding:24px 19px}
+ .vcs-about-lead h1{font-size:clamp(2.65rem,9.9vw,3.5rem)!important}
+ .vcs-about-lead .vcs-about-deck{font-size:1.28rem}
+ .vcs-about-editor-card{display:block}
+ .vcs-about-editor-card figure{padding:13px}
+ .vcs-about-editor-card figure img{height:340px}
+ .vcs-about-editor-text{padding:19px 20px}
+ .vcs-about-principles,.vcs-about-issue{padding:22px 19px}
+ .vcs-about-beats{display:block}
+ .vcs-about-beats>div{border-right:0!important;border-bottom:1px solid #957860;padding:15px 0!important}
+ .vcs-about-beats>div:last-child{border-bottom:0}
+ .vcs-about-manifest{grid-template-columns:1fr;gap:11px;text-align:center}
+ .vcs-about-manifest-mark{font-size:52px}
+ .vcs-about-manifest p{text-align:left}
+ .vcs-about-story-list a{grid-template-columns:35px 1fr;gap:4px 10px}
+ .vcs-about-story-title{font-size:1.26rem}
+ .vcs-about-story-cat{grid-column:2;text-align:left;font-size:10px}
+ .vcs-about-end-links{display:grid;grid-template-columns:1fr}
+ .vcs-about-end-links a{display:flex;justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){
+ .vcs-about-page a{transition:none}
+}

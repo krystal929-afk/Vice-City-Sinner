@@ -1,0 +1,24 @@
+{
+  "name": "The Vice List",
+  "status": "staging proof",
+  "merchant_count": 3,
+  "existing_affiliates_preserved": true,
+  "disclosure": "Some links on this page are affiliate links. If you shop through them, The Vice City Sinner may earn a commission, at no additional cost to you.",
+  "merchants": [
+    {
+      "name": "Vampire Freaks",
+      "url": "https://vampirefreaks.com/?ref=qbkqmdko",
+      "existing_note": "Alt fashion \u2014 affiliate"
+    },
+    {
+      "name": "Hard N Heavy",
+      "url": "https://hardnheavy.style/VICE_CITYSINNER",
+      "existing_note": "Rock & goth \u2014 code vice_citysinner \u00b7 10% off"
+    },
+    {
+      "name": "Rock N Doll",
+      "url": "https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx",
+      "existing_note": "Goth & alt fashion \u2014 affiliate"
+    }
+  ]
+}
