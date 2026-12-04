@@ -1,0 +1,16 @@
+/* Approved Vice List menu feature, without altering masthead or page geometry. */
+.paper-nav a.vcs-vice-nav{
+ color:#f1d5bd!important;
+ background:#582c40!important;
+ border-left:1px solid #a17870!important;
+ border-right:1px solid #a17870!important;
+}
+.paper-nav a.vcs-vice-nav:hover,
+.paper-nav a.vcs-vice-nav:focus-visible{
+ background:#7b4058!important;color:#fff0da!important;
+}
+.vcs-v3-subscribe.vcs-vice-list-promo small{
+ display:block;font:11px/1.4 Georgia,serif;color:#d9b9aa;
+ margin-top:13px;position:relative;z-index:1;
+}
+@media(max-width:540px){.paper-nav a.vcs-vice-nav{font-weight:700!important}}

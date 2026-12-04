@@ -1,0 +1,168 @@
+/* THE VICE LIST / independent affiliate desk, scoped to links.html.
+   No changes to the approved Gazette masthead, front page, article styling. */
+.vice-list-page{
+ --vl-paper:#e9d8bf;--vl-dark:#181018;--vl-ink:#291d24;
+ --vl-wine:#76384e;--vl-hair:#a0866e;--vl-rose:#b97588;
+ background:#0d0b10!important;color:#f0dcc3!important;
+ padding:14px 17px 25px!important;display:block!important;
+}
+.vice-list-page *{box-sizing:border-box}
+.vice-list-page a{color:inherit;text-decoration:none}
+.vice-list-page a:hover,.vice-list-page a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.vice-list-topline,.vice-list-section-caption{
+ display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+ padding:9px 3px;border-block:1px solid #9c796b;
+ font:700 11px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.14em;
+}
+.vice-list-hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.9fr);gap:10px;margin:11px 0}
+.vice-list-hero-copy{
+ background:var(--vl-paper);color:var(--vl-ink);
+ padding:clamp(24px,4.5vw,65px);min-width:0;
+ border:1px solid #a58a72;
+ box-shadow:inset 0 0 0 6px #e9dcc7,inset 0 0 0 7px #b39a81;
+}
+.vice-list-eyebrow{
+ display:block;color:var(--vl-wine);font:800 11px/1.35 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.18em;text-transform:uppercase;
+}
+.vice-list-hero h1{
+ font:800 clamp(4rem,7vw,8.4rem)/.91 Georgia,serif!important;
+ letter-spacing:-.07em!important;margin:18px 0!important;
+ color:#271b23!important;text-transform:uppercase!important;
+}
+.vice-list-hero h1 em{font-style:normal;color:var(--vl-wine)}
+.vice-list-rule{
+ display:flex;align-items:center;gap:16px;
+ color:var(--vl-rose);font:28px Georgia,serif;margin:8px 0 16px;
+}
+.vice-list-rule:before,.vice-list-rule:after{content:"";height:1px;flex:1;background:#9d826b}
+.vice-list-hero-copy p{
+ font:17px/1.55 Georgia,serif;margin:0 0 15px!important;color:#37272e;
+}
+.vice-list-hero-copy .vice-list-lead{
+ font:italic 700 clamp(1.3rem,2vw,2.2rem)/1.3 Georgia,serif!important;
+ color:#573246!important;
+}
+.vice-list-hero-copy .vice-list-disclosure{
+ border-top:1px solid #a88a75;padding-top:16px;
+ font:14px/1.5 Georgia,serif!important;color:#564349!important;
+}
+.vice-list-jump{
+ display:inline-block;background:#602d44;color:#f7e4cc!important;
+ padding:12px 16px;margin-top:5px;
+ font:700 12px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.12em;
+}
+.vice-list-hero-art{
+ display:flex;align-items:stretch;padding:16px;
+ border:2px double #ae8072;
+ background:radial-gradient(ellipse at 45% 30%,#61344b 0%,#291727 47%,#0c0b12 100%);
+}
+.vice-list-art-frame{
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ width:100%;min-height:515px;text-align:center;
+ border:1px solid #a47b74;padding:30px 10px;
+ color:#f5d9bf;
+}
+.vice-list-art-top,.vice-list-art-foot{
+ font:700 11px/1.4 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.18em;color:#d7ad9d;
+}
+.vice-list-art-star{font:75px Georgia,serif;color:#bc7a8d;margin:25px 0 8px}
+.vice-list-art-frame strong{
+ font:700 clamp(3rem,4.8vw,6.7rem)/.98 Georgia,serif;
+ letter-spacing:-.065em;
+}
+.vice-list-art-stars{font:40px Georgia,serif;color:#c78798;margin:17px 0 23px}
+.vice-list-shops{background:var(--vl-paper);color:var(--vl-ink);border:1px solid #ad9074;padding:clamp(22px,3.4vw,45px)}
+.vice-list-section-caption{color:#783c52;border-bottom:3px double #8f705e;border-top:0}
+.vice-list-section-intro{display:flex;justify-content:space-between;align-items:end;gap:24px;padding:19px 0 26px}
+.vice-list-section-intro h2{
+ margin:0!important;font:800 clamp(2.5rem,4vw,4.7rem)/1 Georgia,serif!important;
+ letter-spacing:-.055em!important;color:#271c24!important;
+}
+.vice-list-section-intro p{
+ max-width:380px;margin:0!important;
+ font:italic 17px/1.43 Georgia,serif;color:#6a4851;
+}
+.vice-list-shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:3px double #937762}
+.vice-list-shop-card{display:flex;flex-direction:column;padding:23px 20px;border-right:1px solid #99816a;min-width:0}
+.vice-list-shop-card:first-child{padding-left:0}
+.vice-list-shop-card:last-child{padding-right:0;border-right:0}
+.vice-list-card-head{display:flex;justify-content:space-between;gap:8px;align-items:center;color:#8a485e;font:800 10px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.12em}
+.vice-list-mini-mark{font:20px Georgia,serif}
+.vice-list-shop-body{flex:1;padding:23px 0}
+.vice-list-shop-category{
+ color:#7a3c51;font:800 10px/1.3 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.1em;
+}
+.vice-list-shop-body h2{
+ color:#271d22!important;margin:9px 0 12px!important;
+ font:800 clamp(1.6rem,2.3vw,2.7rem)/1.05 Georgia,serif!important;
+ letter-spacing:-.045em!important;text-transform:uppercase!important;
+}
+.vice-list-shop-body p{font:16px/1.5 Georgia,serif;color:#352b2e;margin:0 0 13px}
+.vice-list-shop-body p.vice-list-merchant-note{
+ font:italic 14px/1.45 Georgia,serif;color:#6d4553;
+}
+.vice-list-shop-button{
+ display:flex!important;justify-content:space-between;gap:10px;
+ align-items:center;background:#603046;color:#f4e1c6!important;
+ padding:12px 13px;font:800 11px/1.35 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.08em;
+}
+.vice-list-shop-button:hover,.vice-list-shop-button:focus-visible{background:#864a60;text-decoration:none!important}
+.vice-list-reading{
+ display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:30px;
+ margin:10px 0;background:#281824;border:2px double #ab8071;
+}
+.vice-list-reading .vice-list-eyebrow{color:#d4a0a7}
+.vice-list-reading h2{
+ font:800 clamp(2rem,3.2vw,4rem)/1 Georgia,serif!important;
+ color:#f2dcc0!important;margin:11px 0!important;
+}
+.vice-list-reading p{font:16px/1.45 Georgia,serif;color:#e2c5b7;margin:0}
+.vice-list-reading nav{display:flex;flex-direction:column;justify-content:center;gap:9px}
+.vice-list-reading nav a{
+ padding:16px 13px;border-block:1px solid #8f6a68;
+ font:800 13px/1.4 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.06em;color:#edcfb5!important;
+}
+.vice-list-bottom{
+ display:flex;justify-content:space-between;align-items:center;gap:30px;
+ padding:23px 8px;border-top:1px solid #ab8776;
+}
+.vice-list-bottom .vice-list-eyebrow{color:#dcacac}
+.vice-list-bottom p{margin:8px 0 0;color:#e6ccb8;font:15px/1.4 Georgia,serif}
+.vice-list-bottom a{flex:none;font:800 12px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.1em;color:#efd3b7!important}
+@media(max-width:950px){
+ .vice-list-hero{grid-template-columns:1fr 1fr}
+ .vice-list-hero h1{font-size:clamp(3.2rem,7vw,5.8rem)!important}
+ .vice-list-art-frame{min-height:430px}
+ .vice-list-shop-card{padding:20px 13px}
+}
+@media(max-width:720px){
+ .vice-list-hero{grid-template-columns:1fr}
+ .vice-list-hero-art{min-height:250px}
+ .vice-list-art-frame{min-height:230px}
+ .vice-list-art-star,.vice-list-art-stars{margin:7px}
+ .vice-list-art-frame strong{font-size:clamp(2.5rem,8vw,4.2rem)}
+ .vice-list-shop-grid{grid-template-columns:1fr}
+ .vice-list-shop-card,.vice-list-shop-card:first-child,.vice-list-shop-card:last-child{
+  padding:19px 0;border-right:0;border-bottom:1px solid #99816a;
+ }
+ .vice-list-shop-card:last-child{border-bottom:0}
+ .vice-list-shop-body{padding:15px 0}
+ .vice-list-reading{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+ .vice-list-page{padding:9px 7px 17px!important}
+ .vice-list-topline span:last-child{display:none}
+ .vice-list-hero-copy{padding:26px 19px}
+ .vice-list-hero h1{font-size:clamp(3.6rem,14vw,5.5rem)!important}
+ .vice-list-section-intro{display:block}
+ .vice-list-section-intro p{margin-top:14px!important}
+ .vice-list-shops{padding:24px 19px}
+ .vice-list-reading{padding:24px 19px}
+ .vice-list-bottom{display:block}
+ .vice-list-bottom a{display:inline-block;margin-top:19px}
+}

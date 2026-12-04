@@ -1,0 +1,1161 @@
+/* THE VICE CITY GAZETTE / approved illustrated front-page direction
+   Newspaper first. Contemporary artwork. Fiction only in the margins. */
+html[data-vcs-theme="vice-city-gazette"]{
+ --paper:#eee0c6;--paper-light:#f5e9d3;--ink:#25221d;--hair:#9e8d72;--muted:#62564a;
+ --serif:"Newsreader",Georgia,serif;--body:Georgia,"Times New Roman",serif;
+ --masthead:"Bodoni Moda",Georgia,serif;
+}
+html[data-vcs-theme="vice-city-gazette"] body{background:#171713;background-image:radial-gradient(ellipse at 50% 0,#66513b 0,transparent 67%);color:var(--ink)}
+html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{width:min(1440px,calc(100% - 44px));margin:24px auto 48px;background:#eee0c6;box-shadow:0 8px 70px #000b; border:1px solid #b8a78b}
+html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap::after{opacity:.24;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%234f3921' filter='url(%23n)' opacity='.22' d='M0 0h220v220H0z'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+html[data-vcs-theme="vice-city-gazette"] .paper-header,
+html[data-vcs-theme="vice-city-gazette"] .paper-content,
+html[data-vcs-theme="vice-city-gazette"] .full-story-page,
+html[data-vcs-theme="vice-city-gazette"] .paper-footer{padding-left:24px;padding-right:24px}
+html[data-vcs-theme="vice-city-gazette"] .imprint-strip{display:none}
+html[data-vcs-theme="vice-city-gazette"] .masthead{position:relative;isolation:isolate;padding:14px 0 8px;min-height:170px;overflow:hidden;border-bottom:3px double #554737}
+html[data-vcs-theme="vice-city-gazette"] .gazette-ornament{display:block;position:absolute;bottom:15px;width:19%;height:auto;max-height:170px;object-fit:contain;pointer-events:none;z-index:-1}
+html[data-vcs-theme="vice-city-gazette"] .gazette-ornament-left{left:0;object-position:left bottom}
+html[data-vcs-theme="vice-city-gazette"] .gazette-ornament-right{right:0;object-position:right bottom}
+html[data-vcs-theme="vice-city-gazette"] .gazette-kicker{display:block;position:relative;max-width:64%;margin:0 auto 7px;font:700 clamp(9px,1.05vw,15px)/1.3 Georgia,serif;letter-spacing:.28em;text-align:center}
+html[data-vcs-theme="vice-city-gazette"] .masthead-eyebrow,
+html[data-vcs-theme="vice-city-gazette"] .masthead-under{display:none}
+html[data-vcs-theme="vice-city-gazette"] .masthead-name{position:relative;margin:0 auto 9px;max-width:73%;font-family:var(--masthead);font-weight:900;color:#29241c;line-height:.82;letter-spacing:-.055em;white-space:nowrap;text-align:center}
+html[data-vcs-theme="vice-city-gazette"] .gazette-the{display:flex;align-items:center;justify-content:center;gap:10px;font:italic 600 clamp(14px,2.2vw,35px)/.9 var(--serif);letter-spacing:.015em;margin:3px auto 5px;max-width:76%}
+html[data-vcs-theme="vice-city-gazette"] .gazette-the::before,
+html[data-vcs-theme="vice-city-gazette"] .gazette-the::after{content:"";height:5px;border-top:1px solid #3b3225;border-bottom:1px solid #3b3225;flex:1}
+html[data-vcs-theme="vice-city-gazette"] .masthead-name span,
+html[data-vcs-theme="vice-city-gazette"] .masthead-name strong{display:inline;font-family:inherit;font-size:clamp(2.4rem,6.6vw,7.5rem);line-height:1;letter-spacing:-.085em;white-space:nowrap;transform:none}
+html[data-vcs-theme="vice-city-gazette"] .masthead-name strong{margin-left:.16em}
+html[data-vcs-theme="vice-city-gazette"] .gazette-tagline{display:block;margin:9px auto 0;max-width:75%;border-top:1px solid #5b4b37;padding:8px 0 0;text-align:center;font:italic 600 clamp(9px,1.05vw,14px)/1.35 Georgia,serif;text-transform:uppercase;letter-spacing:.12em}
+html[data-vcs-theme="vice-city-gazette"] .issue-strap{border-top:0;border-bottom:1px solid #4b4032;padding:8px 0;font:700 12px/1.3 Georgia,serif;letter-spacing:.045em}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav{padding:7px 0 9px;gap:30px;border-bottom:3px double #554737}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav a{font:700 12px/1.3 var(--sans);letter-spacing:.12em}
+html[data-vcs-theme="vice-city-gazette"] .desk-heading{padding:7px 0;letter-spacing:.095em;font-size:10px;border-color:#76664e}
+html[data-vcs-theme="vice-city-gazette"] .front-headline{padding:10px 0 11px;border-bottom:3px double #63533d}
+html[data-vcs-theme="vice-city-gazette"] .front-topline{display:none}
+html[data-vcs-theme="vice-city-gazette"] .front-headline h1{font:800 clamp(2.6rem,5.1vw,5.85rem)/.97 var(--serif);letter-spacing:-.04em;margin:0;text-align:center}
+html[data-vcs-theme="vice-city-gazette"] .front-headline h1 em{display:inline;font-style:normal;font-weight:800;letter-spacing:inherit}
+html[data-vcs-theme="vice-city-gazette"] .front-subline{display:none}
+html[data-vcs-theme="vice-city-gazette"] .gazette-lead-deck{display:block}
+html[data-vcs-theme="vice-city-gazette"] .gazette-lead-deck p{font:italic 700 clamp(1.1rem,1.65vw,1.65rem)/1.24 Georgia,serif;margin:0 0 13px}
+html[data-vcs-theme="vice-city-gazette"] .gazette-lead-deck span{display:block;font:700 12px/1.3 Georgia,serif;text-transform:uppercase;border-top:1px solid var(--hair);padding:9px 0}
+html[data-vcs-theme="vice-city-gazette"] .front-article-line{display:none}
+html[data-vcs-theme="vice-city-gazette"] .print-story h2{font:800 clamp(1.45rem,2.3vw,2.65rem)/.99 var(--serif);letter-spacing:-.035em;text-transform:uppercase;margin:5px 0 9px}
+html[data-vcs-theme="vice-city-gazette"] .print-label{font:700 10px/1.3 var(--sans);letter-spacing:.13em;margin:0 0 8px}
+html[data-vcs-theme="vice-city-gazette"] .print-copy,
+html[data-vcs-theme="vice-city-gazette"] .lead-text-columns{font:15px/1.42 Georgia,serif;text-align:justify;hyphens:auto}
+html[data-vcs-theme="vice-city-gazette"] .print-copy p,
+html[data-vcs-theme="vice-city-gazette"] .lead-text-columns p{margin:0 0 8px;break-inside:auto}
+html[data-vcs-theme="vice-city-gazette"] .lead-text-columns{columns:1;column-rule:none;padding-top:0}
+html[data-vcs-theme="vice-city-gazette"] .lead-text-columns p:first-child:first-letter{float:none;font:inherit;margin:0}
+html[data-vcs-theme="vice-city-gazette"] .print-jump{font:italic 13px/1.3 Georgia,serif;text-transform:none;letter-spacing:0;color:#704151;display:block;text-align:right;margin-top:9px}
+html[data-vcs-theme="vice-city-gazette"] .print-jump-lead{border-top:0;padding-top:0}
+html[data-vcs-theme="vice-city-gazette"] .print-thumb{margin:8px 0 10px}
+html[data-vcs-theme="vice-city-gazette"] .print-thumb a,
+html[data-vcs-theme="vice-city-gazette"] .print-thumb img{height:auto;max-height:200px;aspect-ratio:1.15}
+html[data-vcs-theme="vice-city-gazette"] .print-thumb img,
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo img,
+html[data-vcs-theme="vice-city-gazette"] .archive-image img,
+html[data-vcs-theme="vice-city-gazette"] .article-hero-image img{filter:none;object-fit:cover}
+html[data-vcs-theme="vice-city-gazette"] .print-thumb figcaption,
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo figcaption,
+html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo figcaption{font:600 9px/1.25 var(--sans);letter-spacing:.05em;color:#655544;margin-top:5px;text-transform:uppercase}
+html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo{display:block;margin:8px 0 10px}
+html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo img{width:100%;height:190px;object-fit:cover;object-position:center 25%}
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo{padding:0;margin:0}
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo>a{height:clamp(300px,35vw,490px);min-height:0;background:#e0cfb2}
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo img{object-position:center 32%}
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo figcaption{border-bottom:1px solid #b3a087;padding-bottom:8px}
+html[data-vcs-theme="vice-city-gazette"] .front-lead-copy{padding-top:0;border-top:0}
+html[data-vcs-theme="vice-city-gazette"] .front-ledger{padding:15px 0;border-block:3px double #554737}
+html[data-vcs-theme="vice-city-gazette"] .ledger-head h2{font:700 24px/1 var(--serif);font-style:italic}
+html[data-vcs-theme="vice-city-gazette"] .ledger-entries a{padding:8px 0;border-color:#a38c6e}
+html[data-vcs-theme="vice-city-gazette"] .ledger-entries a strong{font:700 16px/1.15 var(--serif)}
+html[data-vcs-theme="vice-city-gazette"] .notice-rows{display:block}
+html[data-vcs-theme="vice-city-gazette"] .notice{padding:0}
+html[data-vcs-theme="vice-city-gazette"] .notice:first-child{border:0;border-bottom:1px solid #a18c70;padding:0 0 10px;margin:0 0 10px}
+html[data-vcs-theme="vice-city-gazette"] .front .section-rule-heading.compact{display:block;text-align:center;border:0;padding:0;margin:0 0 9px}
+html[data-vcs-theme="vice-city-gazette"] .front .section-rule-heading.compact h2{font:700 18px/1.15 Georgia,serif;text-align:center;text-transform:uppercase;border-bottom:1px solid #584b38;padding-bottom:7px}
+html[data-vcs-theme="vice-city-gazette"] .front .section-rule-heading.compact span{display:none}
+html[data-vcs-theme="vice-city-gazette"] .front .notice h3{font:800 clamp(1.45rem,2.1vw,2.35rem)/1.02 var(--serif);text-transform:uppercase;letter-spacing:-.025em;margin:6px 0 8px}
+html[data-vcs-theme="vice-city-gazette"] .front .notice p{font:14px/1.4 Georgia,serif;text-align:justify;margin:0}
+html[data-vcs-theme="vice-city-gazette"] .front .classified-box{padding:10px 10px 9px;border:3px double #625039;position:relative;background:#ead9bc}
+html[data-vcs-theme="vice-city-gazette"] .classified-box .tiny-stamp{display:none}
+html[data-vcs-theme="vice-city-gazette"] .classified-label{border-top:0;border-bottom:1px solid #907c5e;font:700 10px var(--sans);letter-spacing:.13em;padding:4px 0}
+html[data-vcs-theme="vice-city-gazette"] .front .classified-box h2{font:800 clamp(1.7rem,2.5vw,2.8rem)/.99 var(--serif);letter-spacing:-.045em;margin:12px 0}
+html[data-vcs-theme="vice-city-gazette"] .front .classified-box p{font:italic 15px/1.42 Georgia,serif;margin:7px 0}
+html[data-vcs-theme="vice-city-gazette"] .vault-classified-art{max-height:190px;aspect-ratio:4/3;object-fit:cover;margin:0 0 7px;border-bottom:1px solid #8e7b60}
+html[data-vcs-theme="vice-city-gazette"] .fine-print-trigger{font:700 10px/1.35 var(--sans);color:#704151}
+html[data-vcs-theme="vice-city-gazette"] .small-ad-link{font-size:10px;margin-top:10px}
+html[data-vcs-theme="vice-city-gazette"] .front .subscribe-panel{background:#e7d3b5;color:#29231c;margin:19px 0 0;padding:16px 20px;border:3px double #79664c;gap:25px}
+html[data-vcs-theme="vice-city-gazette"] .front .subscribe-panel h2{font-size:clamp(1.6rem,2.6vw,2.7rem);line-height:1}
+html[data-vcs-theme="vice-city-gazette"] .front .subscribe-panel p{font:16px/1.4 Georgia,serif}
+html[data-vcs-theme="vice-city-gazette"] .front .subscribe-panel small{color:#655440}
+html[data-vcs-theme="vice-city-gazette"] .front .subscribe-panel .form-row button{background:#734252;border-color:#734252}
+html[data-vcs-theme="vice-city-gazette"] .paper-footer{background:#e7d8be;color:#392f23;border-top:3px double #7a674e;padding-top:17px;padding-bottom:12px}
+html[data-vcs-theme="vice-city-gazette"] .footer-top strong{font-size:clamp(1.7rem,3vw,3rem)}
+html[data-vcs-theme="vice-city-gazette"] .footer-symbol{color:#784452}
+html[data-vcs-theme="vice-city-gazette"] .footer-top p{font:italic 15px Georgia,serif}
+html[data-vcs-theme="vice-city-gazette"] .footer-bottom{margin-top:12px;padding-top:10px;color:#6b5947;border-color:#aa967b}
+html[data-vcs-theme="vice-city-gazette"] .footer-bottom a{color:#704151}
+/* The approved five-column front page. Other themes retain their previous structure. */
+@media(min-width:1001px){
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1.04fr) minmax(0,1.04fr) minmax(0,.92fr) minmax(0,1fr);gap:0}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front>.desk-heading{grid-column:1/-1;grid-row:1}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-headline{grid-column:1/-1;grid-row:2}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-broadsheet,
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side,
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-center,
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front .lower-desk{display:contents}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-lead-copy{grid-column:1;grid-row:3;padding:14px 13px 18px 0;border-right:1px solid #8f7b5e;border-bottom:3px double #68563d;align-self:stretch}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .print-main-photo{grid-column:2/4;grid-row:3;padding:14px 12px 18px;border-bottom:3px double #68563d;border-right:1px solid #8f7b5e;align-self:stretch}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-left .print-story:first-child{grid-column:4;grid-row:3;padding:14px 12px 18px;border-right:1px solid #8f7b5e;border-bottom:3px double #68563d;margin:0;align-self:stretch}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-right .print-story:first-child{grid-column:5;grid-row:3;padding:14px 0 18px 12px;border-bottom:3px double #68563d;margin:0;align-self:stretch}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-right .print-story:nth-child(2){grid-column:1/3;grid-row:4;padding:14px 12px 16px 0;margin:0;border-right:1px solid #8f7b5e;border-bottom:1px solid #8f7b5e}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-right .print-story:nth-child(2) .gazette-identity-photo{float:right;width:43%;margin:0 0 5px 12px}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-left .print-story:nth-child(2){grid-column:3;grid-row:4;padding:14px 12px 16px;margin:0;border-right:1px solid #8f7b5e;border-bottom:1px solid #8f7b5e}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .notices-list{grid-column:4;grid-row:4;padding:14px 12px 16px;border-right:1px solid #8f7b5e;border-bottom:1px solid #8f7b5e}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .classified-box{grid-column:5;grid-row:4;align-self:start;margin:14px 0 14px 12px}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-ledger{grid-column:1/-1;grid-row:5}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front .subscribe-panel{grid-column:1/-1;grid-row:6}
+}
+/* Contemporary article pages on the same period newspaper stock. */
+html[data-vcs-theme="vice-city-gazette"] .article-body{font:19px/1.7 Georgia,serif}
+html[data-vcs-theme="vice-city-gazette"] .article-body h2{font:800 clamp(1.9rem,3.1vw,3.4rem)/1.04 var(--serif);letter-spacing:-.035em}
+html[data-vcs-theme="vice-city-gazette"] .archive-story h1{font-size:clamp(2.9rem,5.1vw,5.7rem);line-height:1.02}
+html[data-vcs-theme="vice-city-gazette"] .archive-story .article-hero{border-bottom:3px double #756045}
+html[data-vcs-theme="vice-city-gazette"] .archive-image img{filter:none}
+html[data-vcs-theme="vice-city-gazette"] .archive-hero h1 span{color:#8a354b}
+html[data-vcs-theme="vice-city-gazette"] .archive-row{border-color:#9e8d72}
+html[data-vcs-theme="vice-city-gazette"] .notices-art{background:#344e4b}
+@media(max-width:1000px){
+ html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{width:calc(100% - 22px);margin:11px auto 24px}
+ html[data-vcs-theme="vice-city-gazette"] .masthead-name{max-width:76%}
+ html[data-vcs-theme="vice-city-gazette"] .masthead-name span,html[data-vcs-theme="vice-city-gazette"] .masthead-name strong{font-size:clamp(2rem,6.6vw,4.5rem)}
+ html[data-vcs-theme="vice-city-gazette"] .masthead{min-height:0;padding:14px 0 10px}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-ornament{max-height:125px;width:18%;bottom:8px}
+ html[data-vcs-theme="vice-city-gazette"] .front-headline h1{font-size:clamp(2.8rem,6.4vw,4.9rem)}
+ html[data-vcs-theme="vice-city-gazette"] .front-broadsheet{padding-top:14px}
+ html[data-vcs-theme="vice-city-gazette"] .front-center{padding-top:0}
+ html[data-vcs-theme="vice-city-gazette"] .front-lead-copy{padding-top:15px}
+ html[data-vcs-theme="vice-city-gazette"] .print-copy,html[data-vcs-theme="vice-city-gazette"] .lead-text-columns{font-size:16px}
+ html[data-vcs-theme="vice-city-gazette"] .print-main-photo>a{height:clamp(310px,47vw,440px)}
+ html[data-vcs-theme="vice-city-gazette"] .front .notice-rows{display:block}
+}
+@media(max-width:650px){
+ html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{width:100%;margin:0;border:0}
+ html[data-vcs-theme="vice-city-gazette"] .paper-header,html[data-vcs-theme="vice-city-gazette"] .paper-content,html[data-vcs-theme="vice-city-gazette"] .full-story-page,html[data-vcs-theme="vice-city-gazette"] .paper-footer{padding-left:13px;padding-right:13px}
+ html[data-vcs-theme="vice-city-gazette"] .masthead{padding:13px 0 9px}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-kicker{max-width:100%;font-size:8px;letter-spacing:.13em;margin-bottom:8px}
+ html[data-vcs-theme="vice-city-gazette"] .masthead-name{max-width:100%;white-space:normal;line-height:.85;padding:0 12px}
+ html[data-vcs-theme="vice-city-gazette"] .masthead-name span,html[data-vcs-theme="vice-city-gazette"] .masthead-name strong{font-size:clamp(2.5rem,9.6vw,4rem);letter-spacing:-.07em}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-the{font-size:14px;max-width:40%;margin-bottom:3px}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-ornament{width:17%;max-height:72px;bottom:8px;opacity:.75}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-tagline{font-size:8px;letter-spacing:.035em;max-width:67%;padding-top:5px}
+ html[data-vcs-theme="vice-city-gazette"] .issue-strap{font-size:9px;letter-spacing:0}
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav{gap:16px;padding:8px 0}
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav a{font-size:11px}
+ html[data-vcs-theme="vice-city-gazette"] .desk-heading{font-size:9px;letter-spacing:0}
+ html[data-vcs-theme="vice-city-gazette"] .desk-heading span:last-child{display:none}
+ html[data-vcs-theme="vice-city-gazette"] .front-headline h1{font-size:clamp(2.7rem,10vw,4.4rem);line-height:.98;letter-spacing:-.035em;text-align:left}
+ html[data-vcs-theme="vice-city-gazette"] .print-main-photo>a{height:360px}
+ html[data-vcs-theme="vice-city-gazette"] .front-broadsheet{display:flex;flex-direction:column}
+ html[data-vcs-theme="vice-city-gazette"] .front-center{order:0}
+ html[data-vcs-theme="vice-city-gazette"] .front-side-left{order:1}
+ html[data-vcs-theme="vice-city-gazette"] .front-side-right{order:2}
+ html[data-vcs-theme="vice-city-gazette"] .print-story h2{font-size:2.2rem}
+ html[data-vcs-theme="vice-city-gazette"] .print-thumb a,html[data-vcs-theme="vice-city-gazette"] .print-thumb img{max-height:none;height:235px}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo img{height:260px}
+ html[data-vcs-theme="vice-city-gazette"] .front .lower-desk{grid-template-columns:1fr;margin-top:10px}
+ html[data-vcs-theme="vice-city-gazette"] .front .notices-list{padding:14px;border:3px double #79664c}
+ html[data-vcs-theme="vice-city-gazette"] .front .classified-box{padding:13px}
+ html[data-vcs-theme="vice-city-gazette"] .vault-classified-art{max-height:220px;aspect-ratio:16/9}
+ html[data-vcs-theme="vice-city-gazette"] .article-body{font-size:18px}
+}
+/* Optional masthead variants work with the Gazette's one-line composition. */
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="deco"] .masthead-name span,
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="deco"] .masthead-name strong,
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="whisper"] .masthead-name span,
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="whisper"] .masthead-name strong,
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="brutalist"] .masthead-name span,
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="brutalist"] .masthead-name strong,
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="stacked"] .masthead-name span,
+html[data-vcs-theme="vice-city-gazette"][data-vcs-masthead="stacked"] .masthead-name strong{font-size:clamp(2.2rem,6.6vw,7rem)!important;letter-spacing:-.06em!important}
+@media(max-width:650px){
+ html[data-vcs-theme="vice-city-gazette"] .masthead-name span,html[data-vcs-theme="vice-city-gazette"] .masthead-name strong{font-size:clamp(2.5rem,9.6vw,4rem)!important}
+}
+
+/* ================================================================
+  GAZETTE / REFERENCE-LOCKED EDITION, V2
+  Geometry and illustrations based on the approved user mockup.
+  No article body text is changed and the other edition themes remain.
+================================================================ */
+html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{
+ width:min(1519px,calc(100% - 40px));
+ margin:18px auto 35px;background:#ede0c8;
+ border:1px solid #ac9673;
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-header,
+html[data-vcs-theme="vice-city-gazette"] .paper-content,
+html[data-vcs-theme="vice-city-gazette"] .full-story-page,
+html[data-vcs-theme="vice-city-gazette"] .paper-footer{padding-left:16px;padding-right:16px}
+html[data-vcs-theme="vice-city-gazette"] .masthead{
+ min-height:0!important;padding:0!important;margin:0!important;
+ border:0!important;overflow:visible;display:block
+}
+html[data-vcs-theme="vice-city-gazette"] .masthead > :not(.reference-masthead){display:none!important}
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead{display:block!important;width:100%;line-height:0}
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead img{
+ width:100%;height:auto;max-height:none;display:block;
+}
+html[data-vcs-theme="vice-city-gazette"] .issue-strap{
+ display:grid;grid-template-columns:1fr 1fr 1fr;
+ border-top:2px solid #44352a;border-bottom:3px double #44352a;
+ margin:0;padding:9px 2px;font:700 12px/1.1 Georgia,serif;
+ letter-spacing:.04em
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav{
+ padding:8px 0 7px;border-bottom:3px double #564534;gap:26px
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav a{font:700 12px/1 var(--sans);letter-spacing:.08em}
+html[data-vcs-theme="vice-city-gazette"] .front .desk-heading{
+ padding:5px 0;border-bottom:1px solid #736049;font-size:10px
+}
+html[data-vcs-theme="vice-city-gazette"] .front-headline{
+ padding:7px 0 10px;border-bottom:3px double #4c3b2e;overflow:hidden
+}
+html[data-vcs-theme="vice-city-gazette"] .front-headline h1{
+ font-family:"Bodoni Moda",Georgia,serif!important;
+ font-size:clamp(57px,6.1vw,103px)!important;
+ font-weight:900!important;
+ letter-spacing:-.075em!important;
+ line-height:1.05!important;
+ white-space:nowrap;
+ width:133.34%;
+ max-width:none;
+ transform:scaleX(.75);
+ transform-origin:top left;
+ text-align:left;
+ text-transform:uppercase;
+ margin:0!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .front-headline h1 em{font-style:normal;font-weight:900}
+html[data-vcs-theme="vice-city-gazette"] .front-headline h1 a{color:#211d18}
+html[data-vcs-theme="vice-city-gazette"] .front-headline h1 a:hover{color:#5e3441}
+html[data-vcs-theme="vice-city-gazette"] .front-lead-copy{
+ padding:10px 15px 11px 0!important;border-color:#8b765a!important;
+ background:none!important
+}
+html[data-vcs-theme="vice-city-gazette"] .gazette-lead-deck p{
+ font:italic 600 clamp(1.1rem,1.63vw,1.56rem)/1.37 Georgia,serif;
+ text-align:left;margin:0 0 17px
+}
+html[data-vcs-theme="vice-city-gazette"] .gazette-lead-deck span{
+ display:block;font:700 12px/1.35 Georgia,serif;
+ padding:10px 0 15px;border:0;border-top:2px solid #5d4c3b
+}
+html[data-vcs-theme="vice-city-gazette"] .lead-text-columns{
+ font:15px/1.46 Georgia,serif;columns:1;padding:0;
+ text-align:justify;hyphens:auto
+}
+html[data-vcs-theme="vice-city-gazette"] .lead-text-columns p:nth-child(n+2){display:none}
+html[data-vcs-theme="vice-city-gazette"] .front-center .print-main-photo{
+ background:#ded0b8;padding:10px 10px 5px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo>a{
+ display:block;height:auto!important;aspect-ratio:650/540;overflow:hidden
+}
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo img{
+ width:100%;height:100%;object-fit:cover;object-position:center;
+ filter:none!important;mix-blend-mode:normal
+}
+html[data-vcs-theme="vice-city-gazette"] .print-main-photo figcaption{
+ font:italic 10px/1.25 Georgia,serif;margin-top:5px;opacity:.76
+}
+html[data-vcs-theme="vice-city-gazette"] .front-broadsheet .print-story h2{
+ font:900 clamp(1.55rem,2.55vw,2.85rem)/.96 "Bodoni Moda",Georgia,serif;
+ letter-spacing:-.06em;text-transform:uppercase;margin:4px 0 10px
+}
+html[data-vcs-theme="vice-city-gazette"] .print-copy{
+ font:14px/1.39 Georgia,serif;
+ text-align:justify;hyphens:auto
+}
+html[data-vcs-theme="vice-city-gazette"] .print-copy p{margin:0 0 8px}
+html[data-vcs-theme="vice-city-gazette"] .front-side-left .print-story:first-child .print-thumb{display:none}
+html[data-vcs-theme="vice-city-gazette"] .front-side-left .print-story:first-child .print-copy p:nth-child(n+2){display:none}
+html[data-vcs-theme="vice-city-gazette"] .front-side-right .print-story:first-child .print-copy p:nth-child(n+2){display:none}
+html[data-vcs-theme="vice-city-gazette"] .front-side-right .print-story:first-child .print-copy p:first-child{display:none}
+html[data-vcs-theme="vice-city-gazette"] .print-thumb{
+ width:100%;margin:8px 0 6px
+}
+html[data-vcs-theme="vice-city-gazette"] .print-thumb a,
+html[data-vcs-theme="vice-city-gazette"] .print-thumb img{
+ height:auto!important;max-height:none;aspect-ratio:276/222;object-fit:cover
+}
+html[data-vcs-theme="vice-city-gazette"] .print-thumb figcaption,
+html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo figcaption{display:none}
+html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo{display:block;margin:1px 0 0}
+html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo img{
+ height:auto!important;aspect-ratio:173/360;object-fit:cover
+}
+html[data-vcs-theme="vice-city-gazette"] .front-side-right .print-story:nth-child(2) .print-copy p:nth-child(n+3){display:none}
+html[data-vcs-theme="vice-city-gazette"] .front .notices-list{
+ padding:11px 13px 15px!important;text-align:center
+}
+html[data-vcs-theme="vice-city-gazette"] .gazette-municipal-title{
+ display:inline-block;background:#27221e;color:#f6e9d1;
+ padding:6px 10px;font:900 12px/1.15 Georgia,serif;letter-spacing:.06em;
+ border:2px double #64513f;margin:0 auto 9px
+}
+html[data-vcs-theme="vice-city-gazette"] .front .notices-list .section-rule-heading.compact{display:none}
+html[data-vcs-theme="vice-city-gazette"] .front .notices-list .notice:first-child{display:none}
+html[data-vcs-theme="vice-city-gazette"] .front .notices-list .notice{
+ border:0;padding:0!important;text-align:center
+}
+html[data-vcs-theme="vice-city-gazette"] .front .notices-list .notice h3{
+ font:900 clamp(1.5rem,2.6vw,2.9rem)/.96 "Bodoni Moda",Georgia,serif;
+ letter-spacing:-.045em;text-align:center;margin:5px 0 12px
+}
+html[data-vcs-theme="vice-city-gazette"] .front .notices-list .notice p{
+ font:14px/1.33 Georgia,serif;text-align:justify
+}
+html[data-vcs-theme="vice-city-gazette"] .front .notices-list::after{
+ content:"— OFFICE OF THE CITY CLERK";display:block;border-top:1px solid #6b5945;
+ margin-top:12px;padding-top:8px;font:700 11px/1.25 Georgia,serif
+}
+html[data-vcs-theme="vice-city-gazette"] .classified-box{
+ display:flex;flex-direction:column;align-items:stretch;
+ padding:10px!important;border:3px double #584734!important;
+ background:#e8d8be!important;text-align:center
+}
+html[data-vcs-theme="vice-city-gazette"] .classified-box .classified-label{display:none}
+html[data-vcs-theme="vice-city-gazette"] .classified-box h2{
+ order:1;font:900 clamp(1.75rem,2.7vw,3.2rem)/.95 "Bodoni Moda",Georgia,serif;
+ letter-spacing:-.052em;margin:2px 0 5px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .classified-box p:not(.fine-print){
+ order:2;margin:3px 0 8px!important;
+ font:italic 14px/1.24 Georgia,serif
+}
+html[data-vcs-theme="vice-city-gazette"] .classified-box .vault-classified-art{
+ order:3;display:block;width:100%;height:auto;max-height:none!important;
+ aspect-ratio:429/268;object-fit:cover;
+ border:1px solid #65513c;margin:6px 0 7px
+}
+html[data-vcs-theme="vice-city-gazette"] .gazette-address{
+ order:4;display:block;font:900 clamp(1.1rem,1.95vw,1.95rem)/1.1 "Bodoni Moda",Georgia,serif;
+ letter-spacing:-.03em;border:2px double #665640;
+ border-radius:50%;padding:3px 10px;margin:3px 4px
+}
+html[data-vcs-theme="vice-city-gazette"] .gazette-ad-line{
+ order:5;display:block;font:900 11px/1.2 var(--sans);letter-spacing:.17em;margin-top:5px
+}
+html[data-vcs-theme="vice-city-gazette"] .classified-box .fine-print-trigger{
+ order:6;margin-top:10px;font:700 10px/1.2 var(--sans)
+}
+html[data-vcs-theme="vice-city-gazette"] .classified-box .fine-print{order:7}
+html[data-vcs-theme="vice-city-gazette"] .classified-box .small-ad-link{
+ order:8;margin-top:7px;font:700 10px var(--sans);letter-spacing:.04em
+}
+html[data-vcs-theme="vice-city-gazette"] .gazette-issue-line{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:16px;border-block:4px double #4b3b2d;
+ margin-top:2px;padding:8px 7px;
+ font:800 clamp(10px,.94vw,13px)/1.25 var(--sans);letter-spacing:.025em;
+ white-space:nowrap;overflow:hidden;
+}
+html[data-vcs-theme="vice-city-gazette"] .gazette-issue-line strong{
+ font:italic 900 17px/1 "Bodoni Moda",serif;white-space:nowrap
+}
+html[data-vcs-theme="vice-city-gazette"] .front .subscribe-panel{
+ margin-top:18px!important
+}
+@media(min-width:1001px){
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front{
+  display:grid;
+  grid-template-columns:minmax(0,1.03fr) minmax(0,1.04fr) minmax(0,1.04fr) minmax(0,.85fr) minmax(0,1fr);
+  grid-auto-rows:auto;gap:0
+ }
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-right .print-story:nth-child(2){padding:12px 14px 15px 0!important}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-right .print-story:nth-child(2) .gazette-identity-photo{
+  float:right;width:42%;margin:0 0 1px 10px
+ }
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-side-left .print-story:nth-child(2){
+  padding:12px 13px 15px!important
+ }
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .notices-list{
+  padding:12px 12px 15px!important;border-right:1px solid #8f7b5e;border-bottom:1px solid #8f7b5e
+ }
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .classified-box{
+  margin:12px 0 12px 10px!important;align-self:start
+ }
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .gazette-issue-line{
+  grid-column:1/-1;grid-row:5
+ }
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front-ledger{grid-row:6}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .front .subscribe-panel{grid-row:7}
+ html[data-vcs-theme="vice-city-gazette"][data-vcs-layout="broadsheet"] .print-main-photo>a{aspect-ratio:650/540}
+}
+@media(max-width:1000px){
+ html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{width:calc(100% - 18px);margin:9px auto 18px}
+ html[data-vcs-theme="vice-city-gazette"] .front-headline h1{
+  font-size:clamp(40px,6.6vw,70px)!important;
+  transform:scaleX(.8);width:125%;letter-spacing:-.085em!important
+ }
+ html[data-vcs-theme="vice-city-gazette"] .print-main-photo>a{aspect-ratio:650/540;height:auto!important}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-issue-line{gap:12px;white-space:normal;flex-wrap:wrap}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-issue-line span{font-size:11px}
+ html[data-vcs-theme="vice-city-gazette"] .classified-box{padding:12px!important}
+ html[data-vcs-theme="vice-city-gazette"] .front .notices-list{border:3px double #5d4936}
+}
+@media(max-width:650px){
+ html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{width:100%;margin:0;border:0}
+ html[data-vcs-theme="vice-city-gazette"] .paper-header,
+ html[data-vcs-theme="vice-city-gazette"] .paper-content,
+ html[data-vcs-theme="vice-city-gazette"] .full-story-page,
+ html[data-vcs-theme="vice-city-gazette"] .paper-footer{padding-left:11px;padding-right:11px}
+ html[data-vcs-theme="vice-city-gazette"] .reference-masthead img{width:100%;height:auto}
+ html[data-vcs-theme="vice-city-gazette"] .issue-strap{font-size:9px;padding:8px 0}
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav{gap:17px}
+ html[data-vcs-theme="vice-city-gazette"] .front-headline{overflow:visible}
+ html[data-vcs-theme="vice-city-gazette"] .front-headline h1{
+  font-size:clamp(43px,10.7vw,66px)!important;
+  transform:none;width:100%;max-width:100%;white-space:normal;letter-spacing:-.055em!important;line-height:.95!important;
+ }
+ html[data-vcs-theme="vice-city-gazette"] .front-headline h1 em{display:inline}
+ html[data-vcs-theme="vice-city-gazette"] .front-center{padding:0;border-bottom:2px solid #493929}
+ html[data-vcs-theme="vice-city-gazette"] .front-center .print-main-photo{padding:6px 0!important}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-lead-deck p{font-size:20px}
+ html[data-vcs-theme="vice-city-gazette"] .print-story h2{font-size:2.35rem!important}
+ html[data-vcs-theme="vice-city-gazette"] .front-side-right .print-story:nth-child(2) .gazette-identity-photo{
+  float:right;width:37%;margin:0 0 10px 12px
+ }
+ html[data-vcs-theme="vice-city-gazette"] .front-side-right .print-story:nth-child(2) .gazette-identity-photo img{height:auto!important}
+ html[data-vcs-theme="vice-city-gazette"] .front .classified-box h2{font-size:2.8rem}
+ html[data-vcs-theme="vice-city-gazette"] .classified-box .vault-classified-art{max-width:470px;margin-inline:auto}
+ html[data-vcs-theme="vice-city-gazette"] .gazette-issue-line{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px 13px;padding:9px
+ }
+ html[data-vcs-theme="vice-city-gazette"] .gazette-issue-line strong{grid-column:1/-1}
+}
+
+/* Reference polish: the dateline already does the work of a desk heading. */
+html[data-vcs-theme="vice-city-gazette"] .front>.desk-heading{display:none}
+html[data-vcs-theme="vice-city-gazette"] .gazette-identity-photo img{aspect-ratio:173 / 315!important;object-fit:cover!important}
+
+
+/* The Gazette's old fictional notices and City Clerk citation are retired. */
+html[data-vcs-theme="vice-city-gazette"] .front .real-oddities-front .real-oddities-brief .notice:first-child{
+ display:block!important;border:0;border-bottom:1px solid #9f8968!important;padding:0 0 9px!important;margin:0 0 11px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .front .real-oddities-front .real-oddities-brief .notice:nth-child(2){
+ display:block!important;padding:0!important;margin:0!important;border:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-brief::after{content:none!important;display:none!important}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity h3{
+ font:800 clamp(1.22rem,1.58vw,1.7rem)/1.02 "Bodoni Moda",Georgia,serif!important;
+ text-align:left!important;text-transform:uppercase;
+ letter-spacing:-.045em!important;margin:5px 0 6px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity p{
+ font:12px/1.38 Georgia,serif!important;text-align:left!important;hyphens:auto
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .oddity-citation{font-size:10px;color:#724251}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight{
+ background:#e8d8be!important;padding:12px!important;
+ border:3px double #554432!important
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight>.overline{
+ order:0;display:block;border-bottom:1px solid #896e50;padding-bottom:7px;
+ font:700 10px/1.25 "Barlow Condensed",sans-serif;letter-spacing:.13em
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight .oddity-numeral{
+ order:1;color:#805441;font:800 clamp(4rem,5.5vw,6.3rem)/.86 "Bodoni Moda",Georgia,serif;
+ opacity:.75;letter-spacing:-.06em;margin:10px auto 0
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight h2{
+ order:2!important;font:900 clamp(1.35rem,1.8vw,2.05rem)/1.02 "Bodoni Moda",Georgia,serif!important;
+ letter-spacing:-.055em!important;margin:4px 0 12px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight p{
+ order:3!important;font:14px/1.39 Georgia,serif!important;text-align:center
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight .oddity-footnote{
+ order:4!important;font-size:11px;margin-top:11px
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight .vault-classified-art{
+ order:5!important;max-height:170px;margin-top:10px
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-front .real-oddity-spotlight .small-ad-link{
+ order:6!important;font-size:11px;margin-top:15px
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-page .oddity-report{border-color:#aa9373}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-page .oddity-report h2{
+ font-family:"Bodoni Moda",Georgia,serif;line-height:1.0;letter-spacing:-.05em
+}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-page .oddity-report-year{color:#97525a;opacity:.14}
+html[data-vcs-theme="vice-city-gazette"] .real-oddities-page .oddity-report-source{color:#704151}
+
+/* NOVEMBER 2026 / THE DARKER PAPER EDITION
+   Accessibility first: legible headlines, no stretched/condensed pseudo-type. */
+html[data-vcs-theme="vice-city-gazette"]{
+ --paper:#ded0b6;--paper-light:#e9dcc4;--ink:#201a1b;--hair:#927e69;--muted:#62535a;
+ --nov-ink:#241b22;--nov-wine:#67334c;--nov-slate:#293b46;--nov-accent:#8d4865;
+}
+html[data-vcs-theme="vice-city-gazette"] body{background:#110e12;background-image:radial-gradient(ellipse at 28% 0,#35202c,#0a0b10 66%)}
+html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{
+ background:#e0d1ba;color:#251d1d;border:1px solid #6e5751;box-shadow:0 14px 96px #000c
+}
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead img{filter:sepia(.15) saturate(.83) brightness(.91) contrast(1.13)}
+/* Legible newspaper titles sitewide. Disable distortion and excessively thin high-contrast strokes. */
+html[data-vcs-theme="vice-city-gazette"] .front-headline h1,
+html[data-vcs-theme="vice-city-gazette"] .front .print-story h2,
+html[data-vcs-theme="vice-city-gazette"] .november-issue h1,
+html[data-vcs-theme="vice-city-gazette"] .november-issue h2,
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero h1,
+html[data-vcs-theme="vice-city-gazette"] .archive-copy h3,
+html[data-vcs-theme="vice-city-gazette"] .oddity-report h2{
+ font-family:Georgia,"Times New Roman",serif!important;
+ letter-spacing:-.03em!important;transform:none!important;width:auto!important;max-width:none!important;
+ font-weight:700!important;font-stretch:normal!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-issue{padding-top:10px;padding-bottom:23px;display:block;color:var(--nov-ink)}
+html[data-vcs-theme="vice-city-gazette"] .november-issue a{color:inherit;text-decoration:none}
+html[data-vcs-theme="vice-city-gazette"] .november-issue a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+html[data-vcs-theme="vice-city-gazette"] .november-folio{
+ display:flex;justify-content:space-between;gap:12px;border-block:2px solid #352b2b;
+ padding:7px 0;font:700 11px/1.25 "Barlow Condensed",Arial,sans-serif;letter-spacing:.12em
+}
+html[data-vcs-theme="vice-city-gazette"] .november-front-header{padding:18px 0 12px;border-bottom:4px double #44322e}
+html[data-vcs-theme="vice-city-gazette"] .november-edition-label{
+ font:700 12px/1.2 "Barlow Condensed",Arial,sans-serif;color:#793c56;letter-spacing:.24em;margin-bottom:7px
+}
+html[data-vcs-theme="vice-city-gazette"] .november-front-header h1{
+ font-size:clamp(2.7rem,5.25vw,5.3rem)!important;
+ line-height:1.02!important;text-align:left!important;margin:3px 0 15px;text-transform:uppercase
+}
+html[data-vcs-theme="vice-city-gazette"] .november-front-under{
+ display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+ border-top:1px solid #9e8b72;padding:8px 0 0;
+ font:700 11px/1.25 "Barlow Condensed",Arial,sans-serif;letter-spacing:.15em
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story-kicker{
+ display:block;color:#84415c;font:700 11px/1.35 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.15em;text-transform:uppercase;margin:0 0 9px
+}
+html[data-vcs-theme="vice-city-gazette"] .november-top-grid{
+ display:grid;grid-template-columns:minmax(185px,.92fr) minmax(360px,2fr) minmax(220px,1.12fr);
+ border-bottom:4px double #45332e;gap:0
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lead-text{
+ padding:21px 20px 15px 0;border-right:1px solid #88775e;
+ font:17px/1.49 Georgia,serif;text-align:left
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lead-text p{margin:0 0 17px}
+html[data-vcs-theme="vice-city-gazette"] .november-lead-text .november-deck{
+ font:italic 700 clamp(1.14rem,1.65vw,1.62rem)/1.35 Georgia,serif
+}
+html[data-vcs-theme="vice-city-gazette"] .november-rule{height:5px;border-block:1px solid #5e4548;width:60%;margin:14px auto 18px}
+html[data-vcs-theme="vice-city-gazette"] .november-link{
+ display:inline-block;color:#6a344b!important;text-transform:uppercase;
+ font:700 11px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.13em;margin-top:13px
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lead-image{
+ margin:0;padding:18px 15px 16px;border-right:1px solid #88775e
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lead-image a{display:block;overflow:hidden}
+html[data-vcs-theme="vice-city-gazette"] .november-lead-image img{
+ display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;
+ border:1px solid #574655;box-shadow:0 9px 19px #1d16232b
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lead-image figcaption{
+ font:700 10px/1.2 "Barlow Condensed",Arial,sans-serif;letter-spacing:.13em;
+ margin:8px 0 0;color:#685365
+}
+html[data-vcs-theme="vice-city-gazette"] .november-feature-column{padding:0 0 0 15px}
+html[data-vcs-theme="vice-city-gazette"] .november-side-story{
+ padding:18px 0 15px;border-bottom:1px solid #8b775f
+}
+html[data-vcs-theme="vice-city-gazette"] .november-side-story:last-child{border-bottom:0}
+html[data-vcs-theme="vice-city-gazette"] .november-side-story h2{
+ font-size:clamp(1.35rem,2vw,2.15rem)!important;line-height:1.06!important;
+ text-transform:uppercase;margin:0 0 9px
+}
+html[data-vcs-theme="vice-city-gazette"] .november-mini-art{display:block;margin:7px 0}
+html[data-vcs-theme="vice-city-gazette"] .november-mini-art img{
+ display:block;width:100%;height:170px;object-fit:cover;object-position:center 35%;border:1px solid #5d5156
+}
+html[data-vcs-theme="vice-city-gazette"] .november-side-story p{font:14px/1.4 Georgia,serif;margin:8px 0}
+html[data-vcs-theme="vice-city-gazette"] .november-side-story .november-link{margin-top:5px}
+html[data-vcs-theme="vice-city-gazette"] .november-rule-double{height:11px;border-bottom:2px solid #453330;margin-bottom:4px}
+html[data-vcs-theme="vice-city-gazette"] .november-bottom-grid{
+ display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:4px double #453330
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lower-story{
+ display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr);
+ gap:15px;padding:20px 17px 24px 0;border-right:1px solid #8b7762
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lower-story:nth-child(2){border-right:0;padding:20px 0 24px 17px}
+html[data-vcs-theme="vice-city-gazette"] .november-lower-image{display:block}
+html[data-vcs-theme="vice-city-gazette"] .november-lower-image img{
+ display:block;width:100%;height:100%;max-height:280px;object-fit:cover;border:1px solid #594552
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lower-story h2{
+ font-size:clamp(1.5rem,2.2vw,2.45rem)!important;line-height:1.05!important;
+ text-transform:uppercase;margin:0 0 9px
+}
+html[data-vcs-theme="vice-city-gazette"] .november-lower-story p{
+ font:15px/1.45 Georgia,serif;margin:10px 0
+}
+html[data-vcs-theme="vice-city-gazette"] .november-strange-desk{
+ display:flex;align-items:center;justify-content:space-between;gap:36px;
+ padding:18px 0;border-bottom:4px double #453330
+}
+html[data-vcs-theme="vice-city-gazette"] .november-strange-desk>div{max-width:780px}
+html[data-vcs-theme="vice-city-gazette"] .november-strange-desk h2{
+ font-size:clamp(1.6rem,2.7vw,2.6rem)!important;line-height:1.05!important;margin:0 0 8px
+}
+html[data-vcs-theme="vice-city-gazette"] .november-strange-desk p{font:15px/1.5 Georgia,serif;margin:0}
+html[data-vcs-theme="vice-city-gazette"] .november-strange-desk .november-link{white-space:nowrap;flex:none}
+html[data-vcs-theme="vice-city-gazette"] .november-issue-index{
+ display:flex;gap:13px;justify-content:space-between;align-items:center;flex-wrap:wrap;
+ border-bottom:1px solid #7d6b58;padding:9px 0;
+ font:700 11px/1.25 "Barlow Condensed",Arial,sans-serif;letter-spacing:.08em
+}
+html[data-vcs-theme="vice-city-gazette"] .november-issue-index strong{font:italic 700 16px Georgia,serif}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero{border-bottom:4px double #55403a}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero h1{
+ font-size:clamp(2.45rem,4.25vw,4.9rem)!important;line-height:1.05!important;
+ text-transform:none!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-copy .hero-dek{
+ font:italic 20px/1.4 Georgia,serif;
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-image img{
+ display:block;width:100%;height:auto;aspect-ratio:4/5;
+ object-fit:cover;filter:none!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body{
+ max-width:760px;margin:24px auto 40px;font:19px/1.76 Georgia,serif;color:#251d20;
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body h2{
+ font:700 clamp(1.65rem,2.65vw,2.55rem)/1.15 Georgia,serif!important;
+ letter-spacing:-.02em!important;margin:32px 0 13px;
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body h2.announcer-label{
+ font:700 15px/1.3 "Barlow Condensed",Arial,sans-serif!important;
+ letter-spacing:.12em!important;background:#3b2636;color:#f1ddc8;
+ padding:8px 12px;margin-top:24px;max-width:max-content;
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body h2.research-head{
+ border-top:2px solid #615060;padding-top:18px;margin-top:48px;
+ font-size:1.6rem!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body .research-copy{font-size:15px;line-height:1.65}
+html[data-vcs-theme="vice-city-gazette"] .november-story-nav{
+ display:flex;justify-content:space-between;gap:20px;border-block:3px double #564238;
+ padding:16px 0;margin:20px 0 40px;
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story-nav a{
+ font:700 12px/1.45 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.1em;color:#75425b;text-transform:uppercase
+}
+html[data-vcs-theme="vice-city-gazette"] .archive-new-edition-label{
+ font:700 15px/1.25 "Barlow Condensed",Arial,sans-serif;letter-spacing:.14em;
+ background:#3c2938;color:#e9d7c7;padding:10px 14px;border-block:2px solid #392936
+}
+html[data-vcs-theme="vice-city-gazette"] .archive-old-label{background:#e3d5bd;color:#362936}
+html[data-vcs-theme="vice-city-gazette"] .archive-new-issue .archive-copy h3{
+ font-family:Georgia,serif!important;font-size:clamp(1.4rem,2.05vw,2.2rem)!important;line-height:1.1!important
+}
+html[data-vcs-theme="vice-city-gazette"] .archive-new-issue .archive-image img{
+ object-fit:cover;object-position:center 30%;filter:none!important
+}
+@media(max-width:1050px){
+ html[data-vcs-theme="vice-city-gazette"] .november-top-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr)}
+ html[data-vcs-theme="vice-city-gazette"] .november-feature-column{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #8b7762;padding:0}
+ html[data-vcs-theme="vice-city-gazette"] .november-side-story:last-child{border-bottom:1px solid #8b7762}
+ html[data-vcs-theme="vice-city-gazette"] .november-mini-art img{height:230px}
+ html[data-vcs-theme="vice-city-gazette"] .november-lead-image{border-right:0}
+}
+@media(max-width:680px){
+ html[data-vcs-theme="vice-city-gazette"] .november-folio{flex-wrap:wrap;font-size:10px}
+ html[data-vcs-theme="vice-city-gazette"] .november-front-header h1{font-size:clamp(2.25rem,9.5vw,4rem)!important;line-height:1.04!important}
+ html[data-vcs-theme="vice-city-gazette"] .november-front-under{font-size:10px}
+ html[data-vcs-theme="vice-city-gazette"] .november-top-grid{display:flex;flex-direction:column}
+ html[data-vcs-theme="vice-city-gazette"] .november-lead-image{order:0;padding:14px 0 7px}
+ html[data-vcs-theme="vice-city-gazette"] .november-lead-image img{aspect-ratio:5/4;max-height:430px}
+ html[data-vcs-theme="vice-city-gazette"] .november-lead-text{order:1;padding:10px 0 20px;border-right:0;border-bottom:1px solid #7b6b58}
+ html[data-vcs-theme="vice-city-gazette"] .november-lead-text p{font-size:17px}
+ html[data-vcs-theme="vice-city-gazette"] .november-feature-column{order:2;display:block;border-top:0}
+ html[data-vcs-theme="vice-city-gazette"] .november-side-story{padding:18px 0}
+ html[data-vcs-theme="vice-city-gazette"] .november-side-story h2{font-size:2.05rem!important}
+ html[data-vcs-theme="vice-city-gazette"] .november-bottom-grid{display:block}
+ html[data-vcs-theme="vice-city-gazette"] .november-lower-story,
+ html[data-vcs-theme="vice-city-gazette"] .november-lower-story:nth-child(2){
+  grid-template-columns:38% 1fr;padding:18px 0;gap:13px;border-right:0;border-bottom:1px solid #8b7762;
+ }
+ html[data-vcs-theme="vice-city-gazette"] .november-lower-story h2{font-size:1.65rem!important}
+ html[data-vcs-theme="vice-city-gazette"] .november-lower-story p{font-size:13.5px}
+ html[data-vcs-theme="vice-city-gazette"] .november-strange-desk{display:block}
+ html[data-vcs-theme="vice-city-gazette"] .november-strange-desk .november-link{display:block}
+ html[data-vcs-theme="vice-city-gazette"] .november-story .article-body{font-size:17px;line-height:1.68}
+ html[data-vcs-theme="vice-city-gazette"] .november-story-nav{display:block}
+ html[data-vcs-theme="vice-city-gazette"] .november-story-nav a{display:block;margin:7px 0}
+}
+
+/* November proof mobile QA: keep all navigation destinations visible, no offscreen clipping. */
+@media(max-width:680px){
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav{
+   display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
+   gap:8px 15px!important;overflow:visible!important;
+   padding:10px 0!important;white-space:normal!important
+ }
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav a{
+   white-space:nowrap;font-size:11px!important;line-height:1.35!important
+ }
+ html[data-vcs-theme="vice-city-gazette"] .november-folio span{white-space:normal}
+}
+
+
+/* ================================================================
+  VCS / MASTER REFERENCE EDITION · DARK EDITORIAL REBUILD V3
+  Follows the user-approved black masthead and cream newspaper panel
+  mockup. Real HTML, actual five articles, no flat page screenshots.
+================================================================ */
+html[data-vcs-theme="vice-city-gazette"]{
+ --v3-outer:#0b090b;--v3-ink:#241d1d;--v3-cream:#eddcc3;
+ --v3-paper:#e6d5bd;--v3-line:#775c51;--v3-wine:#572739;
+ --v3-plum:#291523;--v3-rose:#bb6e83;--v3-gold:#d7ae88;
+ --v3-teal:#315761;
+}
+html[data-vcs-theme="vice-city-gazette"] body{
+ background:#090709!important;
+ background-image:radial-gradient(ellipse at 50% 0%,#332029 0%,#0b090d 65%)!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{
+ max-width:1510px!important;width:min(1510px,calc(100% - 40px))!important;
+ margin:18px auto 38px!important;background:#0c0b0d!important;
+ box-shadow:0 12px 65px #000b,0 0 0 1px #926b5b!important;
+ border:1px solid #926b5b!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap::after{
+ opacity:.045!important;mix-blend-mode:screen!important;pointer-events:none;
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-header{
+ padding-left:20px!important;padding-right:20px!important;
+ color:#f3e4c8!important;background:#100e10!important
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-header .imprint-strip{display:none!important}
+html[data-vcs-theme="vice-city-gazette"] .paper-header .masthead{
+ display:block!important;border:0!important;min-height:0!important;
+ padding:0!important;margin:0!important;background:#0e0c0e!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .masthead > :not(.reference-masthead){display:none!important}
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead{
+ display:block!important;width:100%!important;line-height:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead img{
+ display:block!important;width:100%!important;height:auto!important;max-height:none!important;
+ object-fit:contain!important;filter:none!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav{
+ display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
+ gap:0!important;border-top:1px solid #8c625a!important;
+ border-bottom:3px double #bb8d74!important;
+ padding:0!important;margin:2px 0 0!important;
+ background:#171116!important
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav a{
+ font:700 13px/1.2 Georgia,serif!important;letter-spacing:.08em!important;
+ color:#e8d6ba!important;padding:12px 16px!important;
+ border-right:1px solid #8c665c!important;text-decoration:none!important;
+ text-transform:uppercase
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav a:first-child{background:#57273a!important}
+html[data-vcs-theme="vice-city-gazette"] .paper-nav a:hover,
+html[data-vcs-theme="vice-city-gazette"] .paper-nav a:focus-visible{
+ background:#763e53!important;color:#fff0ce!important
+}
+html[data-vcs-theme="vice-city-gazette"] .issue-strap{
+ background:#ead9bd!important;color:#261d1c!important;
+ padding:8px 12px!important;margin:8px 0 0!important;
+ border-top:2px solid #ab8b70!important;border-bottom:4px double #503b33!important;
+ font:700 11px/1.3 Georgia,serif!important;
+ letter-spacing:.05em!important;display:grid!important;grid-template-columns:1fr 1fr 1fr!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .issue-strap span:nth-child(2){text-align:center}
+html[data-vcs-theme="vice-city-gazette"] .issue-strap span:last-child{text-align:right}
+html[data-vcs-theme="vice-city-gazette"] .paper-content.vcs-v3-paper{
+ display:block!important;background:#0c0b0d!important;
+ color:var(--v3-ink)!important;
+ padding:14px 20px 18px!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-paper a{
+ text-decoration:none;color:inherit;
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-paper a:hover,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-paper a:focus-visible{
+ text-decoration:underline;text-underline-offset:3px;
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-paper .vcs-v3-issue-meta{
+ display:flex;justify-content:space-between;gap:15px;align-items:center;
+ color:#ead4b9;border-block:1px solid #876757;
+ font:700 11px/1.25 Georgia,serif;letter-spacing:.1em;
+ padding:8px 3px;margin-bottom:12px
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid{
+ display:grid!important;
+ grid-template-columns:minmax(0,1.15fr) minmax(0,1.7fr) minmax(0,.95fr) minmax(0,.95fr)!important;
+ gap:8px!important;align-items:stretch!important;border:0!important;
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card{
+ min-width:0;display:flex;flex-direction:column;
+ background:var(--v3-cream)!important;
+ border:1px solid #ad8d6e!important;padding:16px!important;
+ box-shadow:inset 0 0 0 3px #eee0c8,inset 0 0 0 4px #af9179
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead{
+ padding:24px 19px 19px!important;
+ justify-content:flex-start
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-category{
+ display:block;font:800 10px/1.25 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.19em;color:#8d445a;margin-bottom:14px;text-transform:uppercase;
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-category i{font-style:normal;color:#786459}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead h1{
+ font:800 clamp(1.85rem,3.1vw,4rem)/.99 Georgia,serif!important;
+ letter-spacing:-.047em!important;transform:none!important;width:auto!important;
+ text-transform:uppercase!important;margin:0 0 17px!important;hyphens:none
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead-deck{
+ font:italic 700 clamp(1.12rem,1.38vw,1.55rem)/1.26 Georgia,serif;
+ color:#2f2825;margin:0 0 10px
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-ornament{
+ font:700 28px/1 Georgia,serif;text-align:center;color:#a85f72;
+ margin:4px 0 12px;position:relative
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-ornament::before,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-ornament::after{
+ content:"";display:inline-block;width:23%;height:1px;background:#8d745e;
+ vertical-align:middle;margin:0 9px
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead-summary{
+ font:15px/1.48 Georgia,serif!important;text-align:left;margin:0 0 20px
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-byline{
+ border-top:1px solid #8f735f;padding-top:10px;margin:auto 0 4px;
+ font:700 12px/1.3 Georgia,serif;letter-spacing:.025em
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-cta{
+ display:flex;justify-content:space-between;align-items:center;gap:6px;
+ color:#5d2e3c!important;border-top:1px solid #9a806b;
+ margin-top:auto;padding-top:10px;
+ font:800 12px/1.3 "Barlow Condensed",Arial,sans-serif;
+ letter-spacing:.12em;text-transform:uppercase
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-cta span{font:700 23px/1 Georgia,serif}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead .vcs-v3-feature-link{
+ background:#572739!important;color:#ffe9cd!important;
+ padding:11px 12px!important;border:1px solid #41252d!important;margin-top:15px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead-art{
+ position:relative;display:block;overflow:hidden;min-height:575px;
+ background:#10121b;border:1px solid #ac7564
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead-art img{
+ display:block;width:100%;height:100%;object-fit:cover;object-position:center center;
+ filter:none!important;transition:transform .4s ease
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead-art:hover img{transform:scale(1.035)}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-art-stamp{
+ position:absolute;bottom:0;left:0;right:0;padding:9px 13px;
+ background:linear-gradient(transparent,#110b14ec);color:#f1ddc8;
+ font:700 11px "Barlow Condensed",Arial,sans-serif;letter-spacing:.1em
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card{
+ padding:13px!important;gap:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card h2{
+ font:800 clamp(1.37rem,1.9vw,2.35rem)/1.03 Georgia,serif!important;
+ color:#231b20!important;letter-spacing:-.037em!important;
+ margin:0 0 10px!important;text-transform:uppercase;overflow-wrap:normal
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card .vcs-v3-deck{
+ font:italic 14px/1.4 Georgia,serif!important;margin:0 0 11px;
+ color:#332626
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card-art{
+ display:block;overflow:hidden;margin-top:auto;border-top:1px solid #92705c;
+ border-bottom:1px solid #92705c;min-height:0
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card-art img{
+ display:block;width:100%;height:240px;object-fit:cover;object-position:center 25%;
+ filter:none!important;transition:transform .3s ease
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card-art:hover img{transform:scale(1.04)}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card .vcs-v3-cta{padding-top:10px;margin-top:9px}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid{
+ display:grid!important;grid-template-columns:1.38fr 1.38fr .95fr .95fr!important;
+ gap:8px!important;padding:10px 0 0!important;border:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card{min-height:340px}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card{
+ display:grid;grid-template-columns:1.03fr 1fr;grid-template-rows:1fr auto;
+ column-gap:11px;align-items:stretch
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card .vcs-v3-card-ink{
+ grid-column:1;grid-row:1;min-width:0
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card .vcs-v3-card-art{
+ grid-column:2;grid-row:1;align-self:stretch;margin-top:0;border:0
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card .vcs-v3-card-art img{
+ width:100%;height:100%;min-height:268px;object-fit:cover
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card .vcs-v3-cta{
+ grid-column:1/-1;grid-row:2;margin-top:12px
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card h2{
+ font-size:clamp(1.25rem,1.5vw,1.92rem)!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe{
+ min-width:0;display:flex;flex-direction:column;align-items:flex-start;
+ background:#171013;color:#f0dec6;border:2px double #c99b82;
+ padding:16px 13px;position:relative;overflow:hidden
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange::after,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe::after{
+ content:"";position:absolute;inset:6px;pointer-events:none;
+ border:1px solid #b084744d
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange .vcs-v3-category,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe .vcs-v3-category{color:#cb9e8d}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange h2,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe h2{
+ font:800 clamp(1.4rem,2.05vw,2.65rem)/1 Georgia,serif!important;
+ letter-spacing:-.04em!important;color:#fae9d4!important;
+ text-transform:uppercase;margin:0 0 16px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange p,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe p{
+ font:italic 14px/1.4 Georgia,serif;margin:0 0 18px;
+ color:#ead1bb
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-mini-seal{
+ font:700 50px/.9 Georgia,serif;color:#b46b82;margin:5px auto 13px;
+ align-self:center
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange-link,
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe a{
+ font:800 11px/1.3 "Barlow Condensed",Arial,sans-serif!important;
+ letter-spacing:.1em;color:#f6d7b3!important;
+ border:1px solid #af8570;padding:9px 11px;align-self:stretch;text-align:center;
+ margin-top:auto
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange-bottom{
+ text-align:center;align-self:stretch;border-top:1px solid #9d7966;
+ padding:11px 0 0;margin-top:17px;font:700 11px Georgia,serif;letter-spacing:.14em
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe{
+ background:#100c10
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe::before{
+ content:"✺";font:700 85px Georgia,serif;opacity:.15;position:absolute;right:-8px;bottom:20px
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-issue-index{
+ margin-top:12px!important;padding:13px 5px!important;
+ border-top:3px double #bc907a!important;border-bottom:1px solid #b38b74!important;
+ color:#f3e1c7;background:transparent!important;
+ font:700 11px Georgia,serif!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-issue-index a{color:#f1d9c1!important}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-issue-index strong{font:italic 700 17px Georgia,serif!important}
+html[data-vcs-theme="vice-city-gazette"] .paper-footer{
+ background:#0b090c!important;color:#f4e2ca!important;border-top:2px solid #a57e69!important
+}
+html[data-vcs-theme="vice-city-gazette"] .paper-footer .footer-top strong{color:#f4e2ca}
+html[data-vcs-theme="vice-city-gazette"] .paper-footer a{color:#d8b397!important}
+html[data-vcs-theme="vice-city-gazette"] .paper-footer .footer-bottom{color:#bc9d8f!important}
+/* Article pages: dramatic introduction with a readable light-paper longform body. */
+html[data-vcs-theme="vice-city-gazette"] .full-story-page.november-story{
+ background:#151015!important;color:#f5e5d2!important;
+ padding:18px 20px 45px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .reading-note,
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-edition-bar{
+ color:#d9af9e!important;border-color:#866253!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero{
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr)!important;
+ gap:0!important;align-items:stretch!important;
+ background:#231721!important;border:2px double #957064!important;
+ margin:12px 0 22px!important;padding:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-copy{
+ padding:clamp(20px,4vw,55px)!important;display:flex;flex-direction:column;justify-content:center
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero .kicker{
+ color:#d799ae!important;font:700 13px "Barlow Condensed",Arial,sans-serif!important;letter-spacing:.18em!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero h1{
+ color:#f0ddbf!important;font:700 clamp(2.4rem,4vw,5.3rem)/1.05 Georgia,serif!important;
+ letter-spacing:-.038em!important;text-transform:none!important;transform:none!important;width:auto!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero .hero-dek{
+ color:#e2c7b4!important;font:italic 21px/1.38 Georgia,serif!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-meta{color:#bfa48f!important}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-image{
+ min-height:470px;background:#1a1520!important;margin:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-image img{
+ display:block!important;width:100%!important;height:100%!important;max-height:650px!important;
+ aspect-ratio:auto!important;object-fit:cover!important;filter:none!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body{
+ background:var(--v3-cream)!important;color:#241d1d!important;max-width:930px!important;
+ margin:0 auto!important;padding:clamp(20px,6vw,70px)!important;
+ box-shadow:0 0 0 1px #a78a6c,inset 0 0 0 9px #ebddc6!important;
+ font:18px/1.75 Georgia,serif!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body h2{
+ font:700 clamp(1.8rem,2.2vw,2.6rem)/1.15 Georgia,serif!important;
+ letter-spacing:-.02em!important;color:#3b2432!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .november-story-nav{
+ max-width:930px!important;margin:24px auto!important;background:#160f15!important;
+ color:#f1d7bd!important;border-color:#ba8c75!important
+}
+html[data-vcs-theme="vice-city-gazette"] .november-story .november-story-nav a{color:#f1d7bd!important}
+html[data-vcs-theme="vice-city-gazette"] .archive-page,
+html[data-vcs-theme="vice-city-gazette"] .notices-page{
+ background:#e4d4bd!important;color:#2d2025!important
+}
+html[data-vcs-theme="vice-city-gazette"] .archive-new-issue .archive-image img{
+ filter:none!important;object-position:center 25%!important
+}
+@media(max-width:1180px){
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid{
+  grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr)!important
+ }
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-black{grid-column:3;grid-row:2}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-mullet{grid-column:3;grid-row:1}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-lead{grid-column:1;grid-row:1/3}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-lead-art{grid-column:2;grid-row:1/3}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card-art img{height:160px}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid{grid-template-columns:1fr 1fr!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-strange,
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-subscribe{min-height:230px}
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav a{padding:10px 12px!important;font-size:12px!important}
+}
+@media(max-width:800px){
+ html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{width:calc(100% - 12px)!important;margin:6px auto!important}
+ html[data-vcs-theme="vice-city-gazette"] .paper-header{padding:0 10px!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-paper{padding:11px!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid{
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important
+ }
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-lead{grid-column:1;grid-row:1}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-lead-art{grid-column:2;grid-row:1;min-height:460px}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-mullet{grid-column:1;grid-row:2}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-black{grid-column:2;grid-row:2}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead h1{font-size:clamp(2rem,4vw,3.15rem)!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-paper .vcs-v3-issue-meta{flex-wrap:wrap;font-size:10px!important}
+ html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero{grid-template-columns:1fr!important}
+ html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-image{min-height:280px;max-height:440px}
+ html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-image img{max-height:440px!important}
+}
+@media(max-width:540px){
+ html[data-vcs-theme="vice-city-gazette"] .newspaper-wrap{width:100%!important;margin:0!important;border:0!important}
+ html[data-vcs-theme="vice-city-gazette"] .paper-header{padding:0 6px!important}
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav{justify-content:center!important;gap:0!important}
+ html[data-vcs-theme="vice-city-gazette"] .paper-nav a{
+  font-size:10px!important;letter-spacing:.02em!important;padding:9px 7px!important
+ }
+ html[data-vcs-theme="vice-city-gazette"] .issue-strap{
+  font-size:9px!important;grid-template-columns:1fr auto!important;gap:6px
+ }
+ html[data-vcs-theme="vice-city-gazette"] .issue-strap span:last-child{display:none}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid{grid-template-columns:1fr!important;gap:7px!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-lead{grid-column:1;grid-row:1;padding:22px!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-lead-art{
+  grid-column:1;grid-row:2;min-height:0!important;height:470px
+ }
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-mullet{grid-column:1;grid-row:3}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-black{grid-column:1;grid-row:4}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card{padding:17px!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card .vcs-v3-card-art img{height:240px!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead h1{font-size:clamp(2.4rem,9vw,3.4rem)!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid{display:block!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid>*{margin-bottom:8px!important}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lower-grid .vcs-v3-card .vcs-v3-card-art img{
+  min-height:210px!important;height:100%!important
+ }
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-strange,
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-subscribe{min-height:235px}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-issue-meta span:nth-child(2){width:100%;order:-1}
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-issue-index{justify-content:center!important;gap:10px!important}
+ html[data-vcs-theme="vice-city-gazette"] .november-story .article-body{padding:25px 18px!important;font-size:17px!important}
+ html[data-vcs-theme="vice-city-gazette"] .november-story .article-hero-copy{padding:28px 20px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-lead-art img,
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card-art img{transition:none}
+}
+
+/* Browser QA: story art sits with its headline, not stranded at the foot of a tall column. */
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card{
+ justify-content:flex-start!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-art{
+ margin-top:10px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-art img{
+ height:clamp(250px,25vw,355px)!important;
+ object-position:center 22%!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card .vcs-v3-cta{
+ margin-top:15px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .vcs-v3-card-ink .vcs-v3-deck{
+ margin-bottom:7px!important
+}
+@media(max-width:540px){
+ html[data-vcs-theme="vice-city-gazette"] .vcs-v3-feature-grid .vcs-v3-card-art img{
+  height:295px!important
+ }
+}
+
+
+/* Masthead sizing ONLY. No new logo, fonts, colors or layout components. */
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead {
+  overflow: hidden !important;
+}
+html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
+  display: block !important;
+  width: 124% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  margin-left: -12% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+@media (max-width: 850px) {
+  html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
+    width: 150% !important;
+    margin-left: -25% !important;
+  }
+}
+@media (max-width: 680px) {
+  html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
+    width: 180% !important;
+    margin-left: -40% !important;
+  }
+}
