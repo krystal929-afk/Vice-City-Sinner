@@ -1,0 +1,24 @@
+{
+  "publication": "The Vice City Sinner",
+  "canonical_territory_line": "Surf City to Vice City and all the weird, ugly, filthy and pervy things in between.",
+  "social_bio_introduction": "South Florida culture, sex, music, art, nightlife & strange ideas.",
+  "social_bio_full": "South Florida culture, sex, music, art, nightlife & strange ideas. Surf City to Vice City and all the weird, ugly, filthy and pervy things in between.",
+  "editorial_home": "South Florida",
+  "editorial_geography": "Surf City (Southern California) is an origin; Vice City (South Florida) is home; neither limits editorial curiosity.",
+  "geographic_principle": "South Florida is the lens, not the fence.",
+  "visual_constraints": [
+    "Keep approved illustrated masthead",
+    "Use the existing colors/type/layout",
+    "Use the geographic line as a recurring imprint and brand signature, not repeatedly as article prose",
+    "Never shorten to generic everything in between",
+    "Never rebrand without explicit editorial approval"
+  ],
+  "brand_surfaces": [
+    "Site-wide newspaper imprint",
+    "Website footer",
+    "About editorial geography",
+    "Issue release graphics",
+    "Social media profiles and templates"
+  ],
+  "status": "approved identity / persistent across issues"
+}

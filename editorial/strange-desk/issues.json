@@ -1,0 +1,56 @@
+{
+  "department": "THE STRANGE DESK",
+  "permanent_department_motto": "NO FICTION REQUIRED.",
+  "permanent_landing_page": "notices.html",
+  "inaugural_file": "001",
+  "sourcing_policy": {
+    "freshness": "Generally within 60 days of the issue or genuinely historical (preferably pre-1960)",
+    "geography": "South Florida: Miami-Dade, Broward, Palm Beach, Monroe, Everglades",
+    "truth": "All material is sourced and dated, fictional notices may not masquerade as real news",
+    "attribution": "Criminal allegations must remain explicitly attributed",
+    "artwork": "Existing illustrations stay, Strange Desk typography/ornament and file numbering remain recognizable across months"
+  },
+  "issues": [
+    {
+      "id": "2026-12",
+      "file_number": "001",
+      "display_name": "December 2026",
+      "state": "published",
+      "archive_url": "strange-desk/2026-12.html",
+      "source_manifest": "editorial/oddities.json",
+      "stories": [
+        {
+          "id": "rosie",
+          "event_date": "1927-05-20",
+          "url": "https://www.floridamemory.com/items/show/25689",
+          "source_name": "State Archives of Florida · Florida Memory"
+        },
+        {
+          "id": "birds",
+          "event_date": "2026-10-06",
+          "url": "https://www.nbcmiami.com/news/local/man-returning-from-cuba-arrested-at-mia-after-smuggling-10-birds-in-his-pants-report-says/3869243/",
+          "source_name": "NBC 6 South Florida · October 6, 2026"
+        },
+        {
+          "id": "keys",
+          "event_date": "2026-10-02",
+          "url": "https://www.aol.com/articles/tom-jerry-stamped-kilo-cocaine-002833000.html",
+          "source_name": "Miami Herald reporting · October 2–3, 2026"
+        }
+      ],
+      "freshness_review_required": true
+    }
+  ],
+  "ongoing_rules": [
+    "Never overwrite or delete an earlier numbered file",
+    "Every new monthly issue gets a distinct immutable archive URL",
+    "The current hub lists older files and links to original sources",
+    "No automated fabricated content or invented future issues",
+    "Maintain approved artwork and design DNA while the theme of each issue can vary",
+    "Verify all links and event dates before approving public publication"
+  ],
+  "skipped_issues": [
+    "November 2026"
+  ],
+  "release_note": "November 2026 was skipped. File 001 was never published as a November issue and has been assigned to December. Verify Oct 2026 reports for freshness before public release."
+}

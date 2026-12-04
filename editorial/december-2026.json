@@ -1,0 +1,56 @@
+{
+  "edition": "December 2026",
+  "status": "published",
+  "source": "Vice_City_Sinner_Five_Articles_Final_Drafts.docx (uploaded November 30, 2026; assigned to December issue)",
+  "artwork_status": "five original illustrative proof artworks; replace or approve individually through Art Vault",
+  "date_precision": "month only; no fabricated per-story publication dates",
+  "article_count": 5,
+  "articles": [
+    {
+      "title": "The Sidewalk Is Not a Diagnosis",
+      "slug": "sidewalk",
+      "url": "sidewalk.html",
+      "category": "SOCIETY / CITIES",
+      "wordcount": 1780,
+      "artwork": "assets/november/illustrated-sidewalk.jpg"
+    },
+    {
+      "title": "The Rise and Fall… and Rise of the Mullet",
+      "slug": "mullet",
+      "url": "mullet.html",
+      "category": "STYLE / CULTURE",
+      "wordcount": 1490,
+      "artwork": "assets/november/illustrated-mullet.jpg"
+    },
+    {
+      "title": "Black Is Not a Phase",
+      "slug": "black",
+      "url": "black-is-not-a-phase.html",
+      "category": "STYLE / IDENTITY",
+      "wordcount": 681,
+      "artwork": "assets/november/illustrated-black.jpg"
+    },
+    {
+      "title": "When You Start Making Yourself an Outsider",
+      "slug": "outsider",
+      "url": "outsider.html",
+      "category": "CULTURE / BELONGING",
+      "wordcount": 765,
+      "artwork": "assets/november/illustrated-outsider.jpg"
+    },
+    {
+      "title": "Gen X vs. Millennials: A Generational Death Match",
+      "slug": "genx",
+      "url": "genx-millennials.html",
+      "category": "CULTURE / HUMOR",
+      "wordcount": 1483,
+      "artwork": "assets/november/illustrated-genx.jpg"
+    }
+  ],
+  "preservation": "five previously published original stories remain accessible in the article archive",
+  "release_policy": "staging only; do not deploy to vicecitysinner.com without explicit approval",
+  "publication_month": "2026-12",
+  "notes": "November 2026 was skipped, not published. This is the December edition. Date fields in source articles, quotes and Strange Desk historical reporting are left unchanged.",
+  "published_at": "2026-12-04",
+  "public_url": "https://vicecitysinner.com/"
+}
