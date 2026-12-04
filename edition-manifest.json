@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "issues": [
+    {
+      "id": "2026-12",
+      "title": "December 2026",
+      "published_at": "2026-12-04",
+      "home": "index.html",
+      "theme": "vice-city-gazette",
+      "files": [
+        "sidewalk.html",
+        "mullet.html",
+        "black-is-not-a-phase.html",
+        "outsider.html",
+        "genx-millennials.html"
+      ],
+      "strange_desk": "strange-desk/2026-12.html"
+    }
+  ]
+}

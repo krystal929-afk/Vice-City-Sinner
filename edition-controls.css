@@ -1,0 +1,244 @@
+/* Design controls shared by all publications. Never changes article content. */
+html[data-vcs-headlines="deco"]{
+ --serif:"Bodoni Moda",Didot,Georgia,serif;
+}
+html[data-vcs-headlines="condensed"]{
+ --serif:"Barlow Condensed","Arial Narrow",sans-serif;
+}
+html[data-vcs-headlines="condensed"] .front-headline h1,
+html[data-vcs-headlines="condensed"] .archive-hero h1,
+html[data-vcs-headlines="condensed"] .notices-heading h1{
+ font-weight:700;letter-spacing:.005em;line-height:.9;
+}
+html[data-vcs-density="compact"] .front-broadsheet{gap:0}
+html[data-vcs-density="compact"] .front-center{padding-left:12px;padding-right:12px}
+html[data-vcs-density="compact"] .front-side-left{padding-right:10px}
+html[data-vcs-density="compact"] .front-side-right{padding-left:10px}
+html[data-vcs-density="compact"] .print-copy{font-size:15px;line-height:1.31}
+html[data-vcs-density="compact"] .front-lead-copy .lead-text-columns{font-size:16px;line-height:1.31}
+html[data-vcs-density="compact"] .print-story{margin-bottom:9px;padding-bottom:9px}
+html[data-vcs-density="compact"] .front .subscribe-panel{margin-top:12px}
+html[data-vcs-density="airy"] .front-center{padding-left:36px;padding-right:36px}
+html[data-vcs-density="airy"] .front-broadsheet{padding-top:33px}
+html[data-vcs-density="airy"] .print-story{padding-bottom:30px;margin-bottom:30px}
+html[data-vcs-density="airy"] .print-copy{line-height:1.65}
+html[data-vcs-density="airy"] .front-lead-copy .lead-text-columns{line-height:1.67}
+html[data-vcs-density="airy"] .front .subscribe-panel{margin-top:52px}
+html[data-vcs-layout="folio"] .front-broadsheet{grid-template-columns:1fr 1fr}
+html[data-vcs-layout="folio"] .front-center{grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:1fr 1fr;gap:20px;border-bottom:2px solid currentColor;padding:20px 0}
+html[data-vcs-layout="folio"] .front-center .print-main-photo>a{height:500px}
+html[data-vcs-layout="folio"] .front-side-left{grid-row:2;grid-column:1;border:0;border-right:1px solid;padding:22px 20px 0 0}
+html[data-vcs-layout="folio"] .front-side-right{grid-row:2;grid-column:2;border:0;padding:22px 0 0 20px}
+html[data-vcs-layout="poster"] .front-broadsheet{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(210px,.8fr)}
+html[data-vcs-layout="poster"] .front-center{grid-column:1/3;grid-row:1;padding:19px 25px 28px 0}
+html[data-vcs-layout="poster"] .front-side-right{grid-column:3;grid-row:1;padding:19px 0 10px 20px}
+html[data-vcs-layout="poster"] .front-side-left{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:20px 0 0;border:0;border-top:2px solid}
+html[data-vcs-layout="poster"] .front-side-left .print-story{padding-right:20px}
+html[data-vcs-layout="poster"] .front-side-left .print-story:first-child{border-right:1px solid}
+html[data-vcs-layout="poster"] .front-headline h1{font-size:clamp(4.5rem,8.8vw,9.5rem)}
+@media(max-width:850px){
+ html[data-vcs-layout="poster"] .front-broadsheet,
+ html[data-vcs-layout="folio"] .front-broadsheet{display:flex;flex-direction:column}
+ html[data-vcs-layout="poster"] .front-center,
+ html[data-vcs-layout="folio"] .front-center{display:block;padding:16px 0;border:0;border-bottom:2px solid}
+ html[data-vcs-layout="poster"] .front-side-left,
+ html[data-vcs-layout="folio"] .front-side-left,
+ html[data-vcs-layout="poster"] .front-side-right,
+ html[data-vcs-layout="folio"] .front-side-right{display:block;padding:15px 0;border:0;border-bottom:1px solid}
+ html[data-vcs-layout="poster"] .front-side-left .print-story{border:0}
+ html[data-vcs-layout="poster"] .front-side-left .print-story:first-child{border-right:0;border-bottom:1px solid}
+ html[data-vcs-layout="folio"] .front-center .print-main-photo>a{height:360px}
+ html[data-vcs-density="airy"] .front-center{padding-left:0;padding-right:0}
+}
+@media(max-width:650px){
+ html[data-vcs-density="compact"] .print-copy{font-size:17px}
+ html[data-vcs-layout="poster"] .front-headline h1{font-size:clamp(2.9rem,12vw,5rem)}
+}
+
+/* Historical edition register, without fabricating an unissued issue. */
+.archive-editions{padding-bottom:80px}
+.archive-editions .archive-hero em{font-style:italic;font-weight:500}
+.edition-explainer{display:grid;grid-template-columns:1.5fr 1fr;gap:35px;border-bottom:2px solid;padding:16px 0 20px}
+.edition-explainer p{font:19px/1.45 var(--body);margin:0}
+.edition-explainer a{text-decoration:underline}
+.historical-list{padding:34px 0;font:italic 21px var(--body)}
+.historical-edition{display:block;padding:26px 0;border-bottom:1px solid #868077}
+.historical-edition h2{font:700 clamp(2rem,4vw,4rem)/1.05 var(--serif);margin:10px 0}
+.historical-edition p{font:20px var(--body);margin:0 0 12px}
+@media(max-width:650px){.edition-explainer{grid-template-columns:1fr;gap:13px}}
+
+/* VCS ART DIRECTION v2: standalone toggles, not a global filter or forced rebrand. */
+
+/* New, genuinely different editorial arrangements */
+html[data-vcs-layout="editorial"] .front-broadsheet{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) minmax(230px,.75fr)}
+html[data-vcs-layout="editorial"] .front-center{grid-column:1/3;grid-row:1;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start;padding:24px 22px 24px 0;border-right:1px solid var(--hair)}
+html[data-vcs-layout="editorial"] .front-center .print-main-photo>a{height:560px}
+html[data-vcs-layout="editorial"] .front-center .lead-text-columns{columns:1}
+html[data-vcs-layout="editorial"] .front-side-right{grid-column:3;grid-row:1;padding:20px 0 0 22px}
+html[data-vcs-layout="editorial"] .front-side-left{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:2px solid currentColor;border-right:0;padding:24px 0}
+html[data-vcs-layout="editorial"] .front-side-left .print-story:first-child{border-right:1px solid var(--hair);padding-right:25px}
+html[data-vcs-layout="gallery"] .front-broadsheet{display:grid;grid-template-columns:1fr 1fr;gap:0}
+html[data-vcs-layout="gallery"] .front-center{grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:27px;padding:24px 0;border-bottom:3px double currentColor}
+html[data-vcs-layout="gallery"] .front-center .print-main-photo>a{height:510px}
+html[data-vcs-layout="gallery"] .front-center .lead-text-columns{columns:1;font-size:19px}
+html[data-vcs-layout="gallery"] .front-side-left{grid-column:1;grid-row:2;border-right:1px solid var(--hair);padding:24px 27px 0 0}
+html[data-vcs-layout="gallery"] .front-side-right{grid-column:2;grid-row:2;border-left:0;padding:24px 0 0 27px}
+html[data-vcs-layout="gallery"] .front-side .print-story{display:grid;grid-template-columns:145px 1fr;column-gap:15px}
+html[data-vcs-layout="gallery"] .front-side .print-story .print-label{grid-column:1/-1}
+html[data-vcs-layout="gallery"] .front-side .print-story h2{grid-column:1/-1}
+html[data-vcs-layout="gallery"] .front-side .print-story .print-thumb{grid-column:1;grid-row:3 / 5}
+html[data-vcs-layout="gallery"] .front-side .print-story .print-copy{grid-column:2;grid-row:3}
+html[data-vcs-layout="gallery"] .front-side .print-story .print-jump{grid-column:2}
+html[data-vcs-layout="gallery"] .front-side .print-story:not(:has(.print-thumb)) .print-copy{grid-column:1/-1}
+
+/* Masthead is a separate creative decision from article typography. */
+html[data-vcs-masthead="deco"] .masthead-name{font-family:"Barlow Condensed","Arial Narrow",sans-serif!important;letter-spacing:.04em!important;line-height:.82!important}
+html[data-vcs-masthead="deco"] .masthead-name span{letter-spacing:.06em!important;font-size:clamp(4.5rem,9.4vw,10rem)!important;font-weight:500!important;font-style:normal!important}
+html[data-vcs-masthead="deco"] .masthead-name strong{letter-spacing:.035em!important;font-size:clamp(5.6rem,11.7vw,12.7rem)!important;font-weight:700!important;font-style:normal!important}
+html[data-vcs-masthead="whisper"] .masthead-name{font-family:"Newsreader",Georgia,serif!important;line-height:.92!important}
+html[data-vcs-masthead="whisper"] .masthead-name span{font-size:clamp(3.1rem,6.5vw,7rem)!important;font-style:italic!important;font-weight:400!important;letter-spacing:.015em!important}
+html[data-vcs-masthead="whisper"] .masthead-name strong{font-size:clamp(4.7rem,10vw,11rem)!important;font-weight:500!important;letter-spacing:-.04em!important}
+html[data-vcs-masthead="brutalist"] .masthead-name{font-family:Impact,"Arial Black",sans-serif!important;line-height:.79!important;text-transform:uppercase!important}
+html[data-vcs-masthead="brutalist"] .masthead-name span{font-size:clamp(4.8rem,10.1vw,11rem)!important;letter-spacing:-.005em!important;font-weight:900!important;font-style:normal!important}
+html[data-vcs-masthead="brutalist"] .masthead-name strong{font-size:clamp(6rem,13vw,14rem)!important;letter-spacing:-.015em!important;font-weight:900!important;font-style:normal!important}
+html[data-vcs-masthead="stacked"] .masthead-name{font-family:"Newsreader",Georgia,serif!important;line-height:.94!important}
+html[data-vcs-masthead="stacked"] .masthead-name span{font-size:clamp(3rem,6vw,6.4rem)!important;letter-spacing:.24em!important;font-weight:400!important;font-style:normal!important}
+html[data-vcs-masthead="stacked"] .masthead-name strong{font-size:clamp(5rem,11vw,12rem)!important;letter-spacing:-.06em!important;font-weight:800!important;font-style:normal!important}
+
+/* Type personalities */
+html[data-vcs-headlines="slab"]{--serif:Georgia,"Times New Roman",serif}
+html[data-vcs-headlines="slab"] :is(.front-headline h1,.print-story h2,.archive-copy h3,.dispatch h3,.article-body h2){font-weight:700!important;letter-spacing:-.045em!important}
+html[data-vcs-headlines="italic"]{--serif:"Newsreader",Georgia,serif}
+html[data-vcs-headlines="italic"] :is(.front-headline h1,.print-story h2,.archive-copy h3,.dispatch h3,.article-body h2){font-weight:600!important;font-style:italic!important;letter-spacing:-.03em!important}
+
+/* Readability and density */
+html[data-vcs-copy-size="small"] :is(.print-copy,.lead-text-columns,.article-body){font-size:16px!important;line-height:1.37!important}
+html[data-vcs-copy-size="large"] :is(.print-copy,.lead-text-columns,.article-body){font-size:21px!important;line-height:1.52!important}
+html[data-vcs-copy-size="oversize"] :is(.print-copy,.lead-text-columns,.article-body){font-size:24px!important;line-height:1.56!important}
+html[data-vcs-copy-size="oversize"] .lead-text-columns{columns:1!important}
+
+/* Image finishing never replaces or fabricates original real photography. */
+html[data-vcs-photos="truecolor"] :is(.print-main-photo img,.print-thumb img,.archive-image img,.article-hero-image img,.lead-photo img){filter:none!important}
+html[data-vcs-photos="washed"] :is(.print-main-photo img,.print-thumb img,.archive-image img,.article-hero-image img,.lead-photo img){filter:grayscale(.35) sepia(.2) saturate(.7) contrast(.83)!important}
+html[data-vcs-photos="contrast"] :is(.print-main-photo img,.print-thumb img,.archive-image img,.article-hero-image img,.lead-photo img){filter:grayscale(1) contrast(1.75)!important}
+html[data-vcs-photos="tint"] :is(.print-main-photo img,.print-thumb img,.archive-image img,.article-hero-image img,.lead-photo img){filter:grayscale(1) sepia(.8) hue-rotate(270deg) saturate(.65) contrast(1.15)!important}
+
+/* Paper texture as editorial tactility, independent of light/dark theme */
+html[data-vcs-paper="clean"] .newspaper-wrap::after{opacity:0!important}
+html[data-vcs-paper="weathered"] .newspaper-wrap::after{opacity:.4!important;mix-blend-mode:multiply!important}
+html[data-vcs-paper="folded"] .newspaper-wrap{background-image:linear-gradient(90deg,transparent 49.86%,#7772 50%,transparent 50.14%)!important;background-blend-mode:multiply}
+html[data-vcs-paper="folded"] .newspaper-wrap::after{opacity:.16!important}
+
+/* Visible hierarchy of the actual newspaper's rules */
+html[data-vcs-rules="hairline"] :is(.front-headline,.front-broadsheet,.front-ledger,.archive-hero,.notices-heading){border-bottom:1px solid currentColor!important}
+html[data-vcs-rules="hairline"] :is(.print-story,.ledger-entries a,.archive-row,.front-side){border-color:#8886!important}
+html[data-vcs-rules="heavy"] :is(.front-headline,.front-broadsheet,.front-ledger,.archive-hero,.notices-heading){border-bottom:6px solid currentColor!important}
+html[data-vcs-rules="heavy"] :is(.print-story,.ledger-entries a,.archive-row){border-bottom:3px solid currentColor!important}
+html[data-vcs-rules="dashed"] :is(.front-headline,.front-broadsheet,.front-ledger,.archive-hero,.notices-heading,.ledger-entries a,.archive-row,.print-story){border-bottom-style:dashed!important}
+
+/* Accent ink is expressive, but kept subordinate to editorial content. */
+html .masthead-under .tiny-crest,
+html .print-jump,
+html .ledger-archive,
+html .archive-hero h1 span{color:var(--vcs-accent)}
+html .fine-print-trigger{color:var(--vcs-accent)}
+html[data-vcs-theme="acid-riviera"] .fine-print-trigger,
+html[data-vcs-theme="acid-riviera"] .masthead-under .tiny-crest{color:var(--vcs-accent)}
+
+/* All compositions collapse into readable story order on small screens. */
+@media(max-width:880px){
+ html[data-vcs-layout="editorial"] .front-broadsheet,
+ html[data-vcs-layout="gallery"] .front-broadsheet{display:flex;flex-direction:column}
+ html[data-vcs-layout="editorial"] .front-center,
+ html[data-vcs-layout="gallery"] .front-center{display:block;padding:16px 0;border:0;border-bottom:2px solid;order:0}
+ html[data-vcs-layout="editorial"] .front-side-left,
+ html[data-vcs-layout="gallery"] .front-side-left{display:block;order:1;padding:16px 0;border:0;border-bottom:1px solid}
+ html[data-vcs-layout="editorial"] .front-side-right,
+ html[data-vcs-layout="gallery"] .front-side-right{display:block;order:2;padding:16px 0;border:0}
+ html[data-vcs-layout="gallery"] .front-side .print-story{display:block}
+ html[data-vcs-layout="editorial"] .front-center .print-main-photo>a,
+ html[data-vcs-layout="gallery"] .front-center .print-main-photo>a{height:360px}
+}
+@media(max-width:650px){
+ html[data-vcs-masthead="deco"] .masthead-name span{font-size:clamp(2.8rem,12vw,4.7rem)!important}
+ html[data-vcs-masthead="deco"] .masthead-name strong{font-size:clamp(3.5rem,14vw,5.4rem)!important}
+ html[data-vcs-masthead="whisper"] .masthead-name span{font-size:clamp(2.2rem,9vw,4.1rem)!important}
+ html[data-vcs-masthead="whisper"] .masthead-name strong{font-size:clamp(3.2rem,12vw,5.3rem)!important}
+ html[data-vcs-masthead="brutalist"] .masthead-name span{font-size:clamp(3rem,12vw,5rem)!important}
+ html[data-vcs-masthead="brutalist"] .masthead-name strong{font-size:clamp(3.9rem,15vw,6.2rem)!important}
+ html[data-vcs-masthead="stacked"] .masthead-name span{font-size:clamp(1.9rem,7.5vw,3.5rem)!important}
+ html[data-vcs-masthead="stacked"] .masthead-name strong{font-size:clamp(3.4rem,12vw,5.4rem)!important}
+ html[data-vcs-copy-size="oversize"] :is(.print-copy,.lead-text-columns,.article-body){font-size:21px!important}
+}
+
+/* Illustrated Gazette-specific markup remains invisible in other design editions. */
+.gazette-ornament,.gazette-kicker,.gazette-the,.gazette-tagline,.gazette-lead-deck,.gazette-identity-photo{display:none}
+html:not([data-vcs-theme="vice-city-gazette"]) .vault-classified-art:not(.vault-replaced){display:none}
+
+/* Exact approved Gazette graphics and printed furniture stay exclusive to the Gazette theme. */
+.reference-masthead,.gazette-issue-line,.gazette-address,.gazette-ad-line,.gazette-municipal-title{display:none}
+
+
+/* THE STRANGE DESK / verified, dated South Florida reportage */
+.real-oddities-front .oddity-citation,.real-oddities-page .oddity-report-source{
+ display:inline-block;text-decoration:underline;text-underline-offset:3px;
+ font:700 11px/1.4 "Barlow Condensed","Arial Narrow",sans-serif;
+ letter-spacing:.055em;margin-top:10px
+}
+.real-oddities-front .oddity-citation:hover,.real-oddities-page .oddity-report-source:hover{color:var(--vcs-accent)}
+.real-oddities-front .real-oddity .overline{font-size:10px;letter-spacing:.08em;line-height:1.2}
+.real-oddities-front .real-oddity p{margin-top:4px}
+.real-oddities-front .oddity-numeral{font:800 clamp(4rem,8vw,7.5rem)/.85 "Newsreader",Georgia,serif;letter-spacing:-.08em;opacity:.18}
+.real-oddities-front .real-oddity-spotlight .oddity-footnote{
+ font:700 10px/1.3 "Barlow Condensed",sans-serif;letter-spacing:.16em;border-top:1px solid var(--hair);padding-top:8px
+}
+.real-oddities-front .real-oddity-spotlight .small-ad-link{text-decoration:underline;text-underline-offset:3px}
+.real-oddities-page .notices-heading h1{font-size:clamp(3.5rem,8vw,8rem)}
+.real-oddities-page .notices-heading p{max-width:780px;font:italic 21px/1.4 Georgia,serif}
+.real-oddities-page .oddities-edition-rule{
+ display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;
+ border-bottom:3px double currentColor;padding:11px 0;
+ font:700 11px/1.3 "Barlow Condensed",sans-serif;letter-spacing:.12em
+}
+.real-oddities-page .oddities-report-grid{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;
+ border-bottom:3px double currentColor;padding:22px 0 26px
+}
+.real-oddities-page .oddity-report{
+ position:relative;min-width:0;padding:18px 23px 16px;border-right:1px solid var(--hair);
+ display:flex;flex-direction:column;gap:0
+}
+.real-oddities-page .oddity-report:first-child{padding-left:0}
+.real-oddities-page .oddity-report:last-child{padding-right:0;border-right:0}
+.real-oddities-page .oddity-report .overline{position:relative;z-index:1;font-size:11px;letter-spacing:.1em}
+.real-oddities-page .oddity-report h2{
+ position:relative;z-index:1;font:800 clamp(2rem,3.2vw,3.35rem)/1.01 "Newsreader",Georgia,serif;
+ letter-spacing:-.045em;margin:25px 0 16px;text-transform:uppercase
+}
+.real-oddities-page .oddity-report p{position:relative;z-index:1;font:18px/1.5 Georgia,serif;margin:0 0 14px}
+.real-oddities-page .oddity-report .oddity-report-source{
+ position:relative;z-index:1;margin-top:auto;border-top:1px solid var(--hair);
+ padding:12px 0 0;display:block;font-size:12px
+}
+.real-oddities-page .oddity-report-year{
+ position:absolute;right:10px;top:48px;pointer-events:none;
+ font:800 clamp(5rem,9.1vw,10rem)/.85 "Newsreader",Georgia,serif;
+ color:var(--vcs-accent);opacity:.14;letter-spacing:-.09em
+}
+.real-oddities-page .editors-note{max-width:900px;padding:30px 0}
+.real-oddities-page .editors-note p{font:19px/1.58 Georgia,serif;margin-bottom:13px}
+.real-oddities-page .oddities-illustration-slot:not(:has(img:not([hidden]))){display:none}
+.real-oddities-page .oddities-illustration-slot img:not([hidden]){width:100%;max-height:360px;object-fit:cover;margin-top:18px}
+@media(max-width:850px){
+ .real-oddities-page .oddities-report-grid{grid-template-columns:1fr 1fr}
+ .real-oddities-page .oddity-report:first-child{grid-column:1/-1;padding:18px 0 20px;border-right:0;border-bottom:1px solid var(--hair)}
+ .real-oddities-page .oddity-report:nth-child(2){padding-left:0}
+}
+@media(max-width:620px){
+ .real-oddities-page .oddities-report-grid{display:block}
+ .real-oddities-page .oddity-report,.real-oddities-page .oddity-report:first-child,
+ .real-oddities-page .oddity-report:last-child{border-right:0;border-bottom:1px solid var(--hair);padding:20px 0}
+ .real-oddities-page .oddity-report h2{font-size:2.25rem;margin:16px 0}
+ .real-oddities-page .oddity-report p{font-size:17px}
+ .real-oddities-page .oddities-edition-rule{gap:7px}
+}
