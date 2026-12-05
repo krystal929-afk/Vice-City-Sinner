@@ -1,115 +1,104 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-vcs-theme="vice-city-gazette">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#07040C">
+<meta name="theme-color" content="#171713">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>Sinner of the Month · Goddess Loretta · The Vice City Sinner</title>
-<meta name="description" content="A private Sinner of the Month interview for Goddess Loretta, presented by The Vice City Sinner.">
-<link rel="icon" href="../../favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="48x48" href="../../assets/favicon.png">
-<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../../site.css?v=20261101a">
-<link rel="stylesheet" href="interview.css?v=20261022a">
-<link rel="stylesheet" href="interview-photo.css?v=20261022a">
-<script defer src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
-<script defer src="../interview-delivery.js?v=20261103c"></script>
-<script defer src="interview.js?v=20261103c"></script>
+<title>Interview Archive | The Vice City Sinner</title>
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Bodoni+Moda:opsz,wght@6..96,600;6..96,800;6..96,900&family=Newsreader:opsz,wght@6..72,400;6..72,700;6..72,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../portal.css?v=20261205a">
 </head>
 <body>
-<div class="interview-page">
-  <header class="interview-top">
-    <a class="interview-brand" href="https://vicecitysinner.com/" aria-label="The Vice City Sinner home">
-      <img src="../../assets/vcs-lock-banner-web.webp" alt="The Vice City Sinner by Satanica Lux">
-    </a>
-  </header>
-
-  <main class="interview-main">
-    <section class="screen intro" id="intro">
-      <div>
-        <div class="eyebrow">Sinner of the Month · Private Interview</div>
-        <h1>Goddess <span>Loretta</span></h1>
-      </div>
-
-      <figure class="intro-portrait">
-        <img src="assets/loretta-hero.webp" alt="Goddess Loretta in a red pin-up look" width="320" height="400" fetchpriority="high">
-        <figcaption class="intro-caption"><span>Sinner of the Month</span> · Goddess Loretta</figcaption>
-      </figure>
-
-      <div class="intro-rule"></div>
-      <p class="intro-dek"><strong>16 questions.</strong> Type, talk, or do both. Take your time. Be honest. Be dangerous.</p>
-      <div class="intro-meta">
-        <div class="meta-card"><b>Voice answers</b><span>Record, play back, delete, and re-record before moving on.</span></div>
-        <div class="meta-card"><b>Autosave</b><span>Written answers and recordings stay on this device while you work.</span></div>
-      </div>
-      <button class="primary" id="begin">Enter the interview →</button>
-      <p class="privacy-note">Your answers stay on this device while you work. Automatic email delivery is being connected. Until then, Submit downloads a ZIP backup for you to email to satanica.lux@vicecitysinner.com.</p>
-    </section>
-
-    <section class="screen" id="quiz" hidden>
-      <div class="progress-wrap">
-        <div class="progress-row"><div class="progress-copy">Sinner of the Month / <strong>Goddess Loretta</strong></div><div class="progress-copy" id="count">01 / 16</div></div>
-        <div class="progress" aria-hidden="true"><i id="fill"></i></div>
-      </div>
-      <div class="question-number" id="number">01</div>
-      <h1 class="question" id="question"></h1>
-
-      <div class="evolution-note" id="evolutionNote" hidden>
-        <div class="evolution-copy">Not a before-and-after. A little visual timeline of becoming.</div>
-        <div class="evolution-strip" aria-label="A visual timeline of Goddess Loretta's evolving look">
-          <figure class="evolution-frame"><img src="assets/evolution-01.webp" alt="Goddess Loretta in an earlier blonde look" loading="lazy"><figcaption>Earlier era</figcaption></figure>
-          <figure class="evolution-frame"><img src="assets/evolution-02.webp" alt="Goddess Loretta with red hair and black glasses" loading="lazy"><figcaption>Finding the red</figcaption></figure>
-          <figure class="evolution-frame"><img src="assets/evolution-03.webp" alt="Goddess Loretta with her bright red-orange bob and bangs" loading="lazy"><figcaption>Goddess Loretta</figcaption></figure>
-        </div>
-      </div>
-
-      <label class="answer-label" for="answer">Write your answer</label>
-      <textarea id="answer" placeholder="Type here…" autocomplete="off"></textarea>
-      <div class="autosave" id="autosave">Autosaved on this device.</div>
-
-      <section class="voice-card" aria-labelledby="voiceHeading">
-        <div class="voice-head">
-          <div><h3 id="voiceHeading">Or answer out loud</h3><p>Microphone permission is requested only when you press record.</p></div>
-          <button class="record-button" id="record"><span class="record-dot"></span><span id="recordLabel">Record voice</span></button>
-        </div>
-        <div class="rec-meta" id="recordMeta">No recording yet.</div>
-        <div class="audio-wrap" id="audioWrap" hidden>
-          <audio id="audio" controls preload="metadata"></audio>
-          <button class="ghost" id="deleteAudio">Delete recording</button>
-        </div>
-      </section>
-
-      <div class="question-nav">
-        <button class="secondary" id="prev">← Previous</button>
-        <button class="primary" id="next">Save &amp; next →</button>
-      </div>
-    </section>
-
-    <section class="screen review" id="review" hidden>
-      <div class="eyebrow">Final review</div>
-      <h2>One last look.</h2>
-      <p>Nothing is locked yet. Tap any question to go back and change the written answer or recording.</p>
-      <div class="review-rule"></div>
-      <div class="review-list" id="reviewList"></div>
-      <div class="review-actions">
-        <button class="secondary" id="backToLast">← Back to question 16</button>
-        <button class="primary" id="submit">Save your sins →</button>
-      </div>
-      <p class="submit-note" id="deliveryStatus" role="status" aria-live="polite">Automatic email delivery is temporarily unavailable. Submit downloads your ZIP, including any voice recordings, so you can email it to satanica.lux@vicecitysinner.com. Your answers stay saved on this device.</p>
-    </section>
-
-    <section class="screen success" id="success" hidden>
-      <div class="success-mark"><img src="../../assets/vcs-star-icon.png" alt=""></div>
-      <div class="eyebrow">Sinner of the Month</div>
-      <h2>Interview submitted to the form service.</h2>
-      <p>Thank you, Goddess Loretta. The form service accepted your submission. The Vice City Sinner will receive the notification when email delivery is active.</p>
-      <button class="primary" id="shareAgain">Download your ZIP backup →</button>
-      <button class="ghost" id="editAgain">Return to interview</button>
-      <p class="microcopy">Your working copy remains on this device unless you clear site data. If you need a copy, download the ZIP backup.</p>
-    </section>
-  </main>
+<div class="paper-shell">
+ <header class="editorial-top">
+  <div class="pressbar"><span>THE SOUTHERN COAST / INDEPENDENT PRESS</span><strong>ARCHIVE NOTICE</strong></div>
+  <a class="approved-masthead" href="../../index.html"><img src="../../assets/november/illustrated-masthead.jpg" alt="The Vice City Sinner approved illustrated newspaper masthead"></a>
+  <div class="folio"><span>EDITORIAL ARCHIVES</span><span class="folio-mid">Interview closed</span><span>UNLISTED · NOINDEX</span></div>
+ </header>
+ <main class="article">
+  <section class="retired">
+   <p class="overline">The files are closed</p>
+   <h1>This interview has been retired.</h1>
+   <div class="ornament-rule" aria-hidden="true"></div>
+   <p>The Goddess Loretta interview is no longer accepting responses. No answers are displayed here or stored in the public site.</p>
+   <p>If you previously answered on <strong>this same browser and device</strong>, your local draft and any saved recordings have not been erased. You may export a private backup below.</p>
+   <button class="button alt" id="archiveDownload" type="button">Download any saved draft</button>
+   <div class="delivery-status" id="archiveStatus" role="status" aria-live="polite"></div>
+   <p class="privacy-note">Your draft is never uploaded from this archive page. Any browser storage that has already been cleared cannot be recovered by the website.</p>
+  </section>
+ </main>
+ <footer class="footer"><p>THE VICE CITY SINNER · EDITORIAL ARCHIVE</p><p class="footer-motto">An independent newspaper of the South Florida coast.</p></footer>
 </div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+'use strict';
+const key='vcs-goddess-loretta-interview-v1',dbName='vcs-goddess-loretta-audio',store='audio';
+const button=document.getElementById('archiveDownload'),status=document.getElementById('archiveStatus');
+function download(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000);}
+function pad(n){return String(n).padStart(2,'0');}
+function crc32(bytes){let crc=-1;for(let j=0;j<bytes.length;j++){crc^=bytes[j];for(let k=0;k<8;k++)crc=(crc>>>1)^(-(crc&1)&0xEDB88320);}return(crc^-1)>>>0;}
+function u16(v,i,n){v.setUint16(i,n,true);}function u32(v,i,n){v.setUint32(i,n>>>0,true);}
+async function zip(entries){
+ const encoder=new TextEncoder(),local=[],central=[];let offset=0,centralSize=0;
+ for(const entry of entries){
+  const n=encoder.encode(entry.name),bytes=entry.blob instanceof Blob?new Uint8Array(await entry.blob.arrayBuffer()):encoder.encode(String(entry.blob));
+  const crc=crc32(bytes),size=bytes.length;
+  const l=new Uint8Array(30+n.length),lv=new DataView(l.buffer);
+  u32(lv,0,0x04034b50);u16(lv,4,20);u16(lv,6,2048);u32(lv,14,crc);u32(lv,18,size);u32(lv,22,size);u16(lv,26,n.length);l.set(n,30);
+  local.push(l,bytes);
+  const c=new Uint8Array(46+n.length),cv=new DataView(c.buffer);
+  u32(cv,0,0x02014b50);u16(cv,4,20);u16(cv,6,20);u16(cv,8,2048);u32(cv,16,crc);u32(cv,20,size);u32(cv,24,size);u16(cv,28,n.length);u32(cv,42,offset);c.set(n,46);
+  central.push(c);offset+=l.length+size;centralSize+=c.length;
+ }
+ const end=new Uint8Array(22),view=new DataView(end.buffer);
+ u32(view,0,0x06054b50);u16(view,8,entries.length);u16(view,10,entries.length);u32(view,12,centralSize);u32(view,16,offset);
+ return new Blob([...local,...central,end],{type:'application/zip'});
+}
+async function getAudio(i){
+ return new Promise(resolve=>{
+  if(!window.indexedDB){resolve(null);return;}
+  const req=indexedDB.open(dbName);
+  req.onerror=()=>resolve(null);
+  req.onsuccess=()=>{
+   const db=req.result;
+   if(!db.objectStoreNames.contains(store)){db.close();resolve(null);return;}
+   const r=db.transaction(store,'readonly').objectStore(store).get('q-'+(i+1));
+   r.onsuccess=()=>{db.close();resolve(r.result||null);};
+   r.onerror=()=>{db.close();resolve(null);};
+  };
+ });
+}
+button.addEventListener('click',async()=>{
+ button.disabled=true;status.textContent='Checking this browser for your saved answers…';
+ try{
+  const raw=localStorage.getItem(key);
+  if(!raw){status.textContent='No saved interview was found in this browser.';return;}
+  const data=JSON.parse(raw),answers=Array.isArray(data.answers)?data.answers:[];
+  if(!answers.length){status.textContent='No saved answers were found.';return;}
+  const entries=[{name:'Goddess-Loretta-private-draft.json',blob:JSON.stringify(data,null,2)}];
+  const lines=['GODDESS LORETTA / PRIVATE DRAFT RECOVERY','Saved in this browser only','',''];
+  for(let i=0;i<answers.length;i++){
+    const a=answers[i]||{};
+    lines.push('QUESTION '+pad(i+1),'',typeof a==='string'?a:(a.text||''),'');
+    if(a.audio){
+      const blob=await getAudio(i);
+      if(blob){
+       const ext=(blob.type||'').includes('mp4')?'m4a':(blob.type||'').includes('ogg')?'ogg':'webm';
+       entries.push({name:'audio/question-'+pad(i+1)+'.'+ext,blob});
+      }
+    }
+  }
+  entries.push({name:'Goddess-Loretta-private-draft.txt',blob:lines.join('\n')});
+  const archive=await zip(entries);
+  download(archive,'Goddess-Loretta-private-draft.zip');
+  status.textContent='Private draft downloaded. Your original browser records remain untouched.';
+ }catch(error){console.error(error);status.textContent='Could not export the saved draft. No local records were deleted.';}
+ finally{button.disabled=false;}
+});
+})();
+</script>
 </body>
 </html>
