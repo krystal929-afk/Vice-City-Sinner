@@ -224,13 +224,6 @@ window.VCS_ART_SLOTS = [
     "kind": "image"
   },
   {
-    "id": "nov-home-black",
-    "page": "index.html",
-    "label": "Black Is Not a Phase / original illustrated art",
-    "src": "assets/november/illustrated-black.jpg",
-    "kind": "image"
-  },
-  {
     "id": "nov-archive-black",
     "page": "archive.html",
     "label": "Black Is Not a Phase / original illustrated art",

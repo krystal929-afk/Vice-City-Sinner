@@ -10,11 +10,26 @@
       "files": [
         "sidewalk.html",
         "mullet.html",
-        "black-is-not-a-phase.html",
         "outsider.html",
         "genx-millennials.html"
       ],
-      "strange_desk": "strange-desk/2026-12.html"
+      "strange_desk": "strange-desk/2026-12.html",
+      "status": "published"
+    }
+  ],
+  "archives": [
+    {
+      "id": "2026-09",
+      "title": "September 2026",
+      "home": "archive.html#september-2026",
+      "files": [
+        "foxhole.html",
+        "hair-metal.html",
+        "real-name.html",
+        "dungeon.html",
+        "black-is-not-a-phase.html"
+      ],
+      "status": "article archive"
     }
   ]
 }

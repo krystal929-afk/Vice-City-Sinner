@@ -2,9 +2,9 @@
   "edition": "December 2026",
   "status": "published",
   "source": "Vice_City_Sinner_Five_Articles_Final_Drafts.docx (uploaded November 30, 2026; assigned to December issue)",
-  "artwork_status": "five original illustrative proof artworks; replace or approve individually through Art Vault",
+  "artwork_status": "four original illustrative proof artworks; replace or approve individually through Art Vault",
   "date_precision": "month only; no fabricated per-story publication dates",
-  "article_count": 5,
+  "article_count": 4,
   "articles": [
     {
       "title": "The Sidewalk Is Not a Diagnosis",
@@ -23,14 +23,6 @@
       "artwork": "assets/november/illustrated-mullet.jpg"
     },
     {
-      "title": "Black Is Not a Phase",
-      "slug": "black",
-      "url": "black-is-not-a-phase.html",
-      "category": "STYLE / IDENTITY",
-      "wordcount": 681,
-      "artwork": "assets/november/illustrated-black.jpg"
-    },
-    {
       "title": "When You Start Making Yourself an Outsider",
       "slug": "outsider",
       "url": "outsider.html",
@@ -47,7 +39,7 @@
       "artwork": "assets/november/illustrated-genx.jpg"
     }
   ],
-  "preservation": "five previously published original stories remain accessible in the article archive",
+  "preservation": "Six previously published original stories remain accessible in the article archive, including Black Is Not a Phase (September 2026).",
   "release_policy": "staging only; do not deploy to vicecitysinner.com without explicit approval",
   "publication_month": "2026-12",
   "notes": "November 2026 was skipped, not published. This is the December edition. Date fields in source articles, quotes and Strange Desk historical reporting are left unchanged.",
