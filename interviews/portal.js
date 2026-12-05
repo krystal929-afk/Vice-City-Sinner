@@ -17,7 +17,7 @@ const textareas=new Map();
 const controls=new Map();
 let state=load();
 let recorder=null,stream=null,recordIndex=-1,recordStarted=0,recordChunks=[];
-let recordingTimer=null,audioUrl=null,dbPromise=null,saveTimeout=null;
+let recordingTimer=null,dbPromise=null,saveTimeout=null;
 let packageInFlight=false;
 
 function pad(n){return String(n).padStart(2,'0');}
@@ -145,6 +145,7 @@ async function updateVoice(i){
  const c=controls.get(i);
  if(!c)return;
  c.record.textContent='Record voice';
+ if(c.objectUrl){URL.revokeObjectURL(c.objectUrl);c.objectUrl=null;}
  c.audio.hidden=true;c.remove.hidden=true;
  c.audio.removeAttribute('src');
  c.meta.textContent=state.answers[i].audio?'Loading recorded answer…':'No recording';
@@ -152,9 +153,9 @@ async function updateVoice(i){
  try{
    const blob=await storageAudio('get',i);
    if(!blob){c.meta.textContent='Audio missing on this device';return;}
-   if(audioUrl){URL.revokeObjectURL(audioUrl);audioUrl=null;}
-   audioUrl=URL.createObjectURL(blob);
-   c.audio.src=audioUrl;c.audio.hidden=false;c.remove.hidden=false;
+   if(c.objectUrl){URL.revokeObjectURL(c.objectUrl);c.objectUrl=null;}
+   c.objectUrl=URL.createObjectURL(blob);
+   c.audio.src=c.objectUrl;c.audio.hidden=false;c.remove.hidden=false;
    c.record.textContent='Record again';
    c.meta.textContent='Saved · '+humanBytes(blob.size);
  }catch(err){c.meta.textContent='Audio storage unavailable';}
@@ -206,7 +207,7 @@ async function deleteRecord(i){
  try{await storageAudio('delete',i);}catch(err){}
  state.answers[i].audio=null;save();updateProgress();await updateVoice(i);
 }
-function clearDisplayedQuestions(){if(audioUrl){URL.revokeObjectURL(audioUrl);audioUrl=null;}controls.clear();textareas.clear();$('interviewQuestions').textContent='';}
+function clearDisplayedQuestions(){for(const item of controls.values()){if(item.objectUrl)URL.revokeObjectURL(item.objectUrl);}controls.clear();textareas.clear();$('interviewQuestions').textContent='';}
 function render(){
  clearDisplayedQuestions();
  const target=$('interviewQuestions');
