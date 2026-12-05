@@ -1,66 +1,53 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#07040C">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<title>VCS Interview Delivery Setup · The Vice City Sinner</title>
-<link rel="stylesheet" href="../../site.css?v=20261101a">
-<script defer src="../interview-delivery.js?v=20261103c"></script>
-<style>
-.test-shell{width:min(700px,calc(100% - 32px));margin:24px auto 70px}
-.test-shell .logo{display:block;width:min(500px,100%);margin:0 auto 30px}
-.test-shell h1{font:700 clamp(2.4rem,9vw,4rem)/.99 var(--serif);letter-spacing:-.03em}
-.test-shell p,.test-shell li{font:400 1.12rem/1.5 var(--serif)}
-.test-shell label{font:800 .76rem/1.5 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--green);display:block;margin-bottom:8px}
-.test-shell input{display:block;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:13px;width:100%;font:400 1rem var(--sans);margin:0 0 15px}
-.test-shell input:focus{outline:1px solid var(--green)}
-.test-shell button{border:2px solid var(--green);background:var(--bg);color:var(--green);padding:15px 24px;font:800 .85rem var(--sans);letter-spacing:.12em;text-transform:uppercase}
-.test-shell button:disabled{opacity:.5}
-.test-shell .status{border-top:1px solid var(--line);padding-top:16px;margin-top:24px;color:var(--ink)}
-.test-shell .micro{font:700 .7rem/1.5 var(--sans);letter-spacing:.07em;color:var(--muted)}
-</style>
-</head>
-<body>
-<main class="test-shell">
-<img class="logo" src="../../assets/vcs-lock-banner-web.webp" alt="The Vice City Sinner">
-<div class="section-kicker">Private editor setup</div>
-<h1>Interview delivery test</h1>
-<p>FormSubmit is unavailable, so VCS is moving interview email delivery to <a href="https://usebasin.com/" target="_blank" rel="noopener noreferrer"><u>Basin</u></a>. This is a setup test only. No interview responses are included.</p>
-<ol>
-<li>Create one free Basin form for VCS Interviews.</li>
-<li>In that form's <strong>Emails</strong> settings, set the recipient to <strong>satanica.lux@vicecitysinner.com</strong>, then verify the email link you receive.</li>
-<li>Copy your Basin form endpoint (it looks like <code>https://usebasin.com/f/abc123</code>) and paste it below.</li>
-</ol>
-<form id="testForm">
-<label for="endpoint">Basin form endpoint</label>
-<input id="endpoint" type="url" required spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="https://usebasin.com/f/your-form-id">
-<button id="test" type="submit">Send harmless test</button>
-</form>
-<p class="status" id="status" role="status" aria-live="polite">The test sends a small text attachment. It will not download a file or navigate to another site.</p>
-<p class="micro">A successful test means Basin accepted the request. Confirm the test appears in your Basin dashboard and your email inbox. Then send the endpoint to Corvus so the live interview pages can be connected for every guest.</p>
-</main>
+<html lang="en" data-vcs-theme="vice-city-gazette">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171713"><meta name="robots" content="noindex,nofollow,noarchive">
+<title>Interview Delivery Test | The Vice City Sinner</title>
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Bodoni+Moda:opsz,wght@6..96,600;6..96,800;6..96,900&family=Newsreader:opsz,wght@6..72,400;6..72,700;6..72,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../portal.css?v=20261205a">
+<script defer src="../interview-delivery.js?v=20261205a"></script>
+</head><body><div class="paper-shell">
+<header class="editorial-top"><div class="pressbar"><span>THE SOUTHERN COAST / INDEPENDENT PRESS</span><strong>EDITOR'S DESK / INTERNAL TEST</strong></div>
+<a class="approved-masthead" href="../../index.html"><img src="../../assets/november/illustrated-masthead.jpg" alt="Approved The Vice City Sinner illustrated newspaper masthead"></a>
+<div class="folio"><span>DELIVERY DIAGNOSTICS</span><span class="folio-mid">Private test file</span><span>NOINDEX · UNLISTED</span></div></header>
+<main class="article">
+<section class="intro-grid"><div class="intro-heading"><p class="overline">Back-office correspondence</p>
+<h1>Test the Post.</h1><p class="intro-subtitle">Verify the route before guests send anything.</p>
+<p class="intro-dek">This form sends a harmless sample attachment to a Basin endpoint. It does not use real interview responses, change guest drafts or navigate away.</p></div>
+<aside class="editorial-docket"><b>Delivery checklist</b><dl>
+<div><dt>1.</dt><dd>Create Basin form</dd></div>
+<div><dt>2.</dt><dd>Verify editor's inbox</dd></div>
+<div><dt>3.</dt><dd>Run harmless test</dd></div>
+<div><dt>4.</dt><dd>Check actual email</dd></div>
+</dl></aside></section>
+<div class="ornament-rule"></div>
+<section class="delivery-panel">
+<h3>Submission route</h3>
+<p>Enter your Basin endpoint and run this test. An accepted request is <strong>not</strong> proof of notification delivery. Verify the submission in Basin and the message in satanica.lux@vicecitysinner.com.</p>
+<label class="overline" for="endpoint">Basin form URL</label>
+<input class="answer-field" style="min-height:48px;height:48px" type="url" id="endpoint" spellcheck="false" autocapitalize="off" placeholder="https://usebasin.com/f/your-form-id">
+<div class="action-row"><button class="button" type="button" id="testButton">Send harmless test</button></div>
+<div class="delivery-status" id="status" role="status" aria-live="polite">No verified backend is configured in the live guest pages yet.</div>
+</section>
+</main><footer class="footer"><p>THE VICE CITY SINNER · DELIVERY DIAGNOSTICS</p><p class="footer-motto">This page does not list or publish guest submissions.</p></footer>
+</div>
 <script>
-document.addEventListener('DOMContentLoaded',()=>{
- const form=document.getElementById('testForm');
- const button=document.getElementById('test');
- const status=document.getElementById('status');
- form.addEventListener('submit',async e=>{
-   e.preventDefault();
-   const url=document.getElementById('endpoint').value.trim();
-   if(!window.VCSInterviewDelivery){status.textContent='Delivery helper unavailable. Try opening the site in Chrome.';return;}
-   if(!window.VCSInterviewDelivery.validEndpoint(url)){status.textContent='Please paste a Basin endpoint beginning with https://usebasin.com/f/';return;}
-   const text='VCS delivery test from '+new Date().toISOString()+'. No personal responses included.';
-   const file=new File([text+'\n'],'vcs-email-delivery-test.txt',{type:'text/plain'});
-   button.disabled=true;status.textContent='Contacting Basin and checking its response…';
-   try{
-     const result=await window.VCSInterviewDelivery.submit(file,'VCS interview delivery TEST',text,{endpoint:url,backup:false});
-     status.textContent=result.accepted?'Basin accepted the test. Now check the Basin dashboard and your email inbox. Once received, share your endpoint with Corvus.':'No confirmed submission.';
-   }catch(err){status.textContent=(err.message||'The test failed.')+' Verify the endpoint and check your Basin dashboard.';}
-   finally{button.disabled=false;}
+window.addEventListener('DOMContentLoaded',()=>{
+ const button=document.getElementById('testButton'),input=document.getElementById('endpoint'),status=document.getElementById('status');
+ button.addEventListener('click',async()=>{
+  if(!window.VCSInterviewDelivery){status.textContent='The email helper failed to load.';return;}
+  const endpoint=input.value.trim();
+  if(!window.VCSInterviewDelivery.validEndpoint(endpoint)){status.textContent='Enter a valid Basin endpoint beginning with https://usebasin.com/f/';return;}
+  button.disabled=true;status.textContent='Sending harmless test file…';
+  const content='VICE CITY SINNER / INTERVIEW DELIVERY TEST\n'+new Date().toISOString()+'\nNo guest data.\n';
+  const file=new File([content],'vcs-delivery-test.txt',{type:'text/plain'});
+  try{
+   const result=await window.VCSInterviewDelivery.submit(file,'VCS Interview Delivery TEST',content,{endpoint,backup:false});
+   status.textContent=result.accepted?'Form service accepted the file. Now verify the attached file appears in Basin AND a notification reaches your email inbox.':'No accepted delivery reported.';
+  }catch(error){status.textContent=(error.message||'Test failed.')+' Do not use this endpoint for guests until corrected.';}
+  finally{button.disabled=false;}
  });
 });
 </script>
-</body>
-</html>
+</body></html>
