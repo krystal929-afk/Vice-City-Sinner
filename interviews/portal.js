@@ -249,7 +249,7 @@ function review(){
    body.appendChild(button);item.appendChild(body);list.appendChild(item);
  });
  $('activeForm').hidden=true;$('reviewPanel').hidden=false;
- const configured=window.VCSInterviewDelivery&&window.VCSInterviewDelivery.ready&&window.VCSInterviewDelivery.ready();
+ const configured=!cfg.testOnly&&window.VCSInterviewDelivery&&window.VCSInterviewDelivery.ready&&window.VCSInterviewDelivery.ready();
  $('sendInterview').disabled=!configured;
  $('sendInterview').textContent=configured?'Submit completed interview':'Email delivery not connected';
  $('deliveryNote').textContent=configured
@@ -338,7 +338,7 @@ async function exportLocally(){
 }
 async function sendToEditor(){
  if(packageInFlight)return;
- if(!window.VCSInterviewDelivery||!window.VCSInterviewDelivery.ready()){report('Email service not configured. Download your file and send it manually.');return;}
+ if(cfg.testOnly||!window.VCSInterviewDelivery||!window.VCSInterviewDelivery.ready()){report('Email service not configured for this interview. Download your file.');return;}
  packageInFlight=true;$('sendInterview').disabled=true;
  try{
    report('Sending your completed interview…');
@@ -359,10 +359,12 @@ $('reviewBack').addEventListener('click',()=>{
 $('downloadInterview').addEventListener('click',exportLocally);
 $('sendInterview').addEventListener('click',sendToEditor);
 $('prevQuestion').addEventListener('click',()=>{
+ if(recorder&&recorder.state==='recording'){setVoiceStatus(recordIndex,'Stop your recording before leaving this question.');return;}
  flushInputs();if(state.step>0)state.step--;save();render();
  const item=$('activeForm');item.scrollIntoView({behavior:'smooth'});
 });
 $('nextQuestion').addEventListener('click',()=>{
+ if(recorder&&recorder.state==='recording'){setVoiceStatus(recordIndex,'Stop your recording before continuing.');return;}
  flushInputs();
  if(state.step<questions.length-1){state.step++;save();render();$('activeForm').scrollIntoView({behavior:'smooth'});}
  else review();
