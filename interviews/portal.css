@@ -1,12 +1,12 @@
 /* THE VICE CITY SINNER | INTERVIEW DESK
    December 2026 newspaper identity. Scoped to interview documents only.
-   Uses the publication's approved Gazette masthead and print palette. */
+   Takes source-of-truth tokens from the user-supplied December 2026 VCS Complete Brand Kit.\n   Identity artwork is never redrawn, recolored, or regenerated. */
 :root{
-  --paper:#ede0c8; --paper-soft:#f5e9d3; --ink:#25221d; --ink-light:#51483c;
-  --rule:#a18f77; --oxblood:#704151; --teal:#34534d; --hibiscus:#b46b72;
-  --night:#171713; --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --display:"Bodoni Moda",Georgia,serif; --body:Georgia,"Times New Roman",serif;
-  --sans:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --paper:#EBD0A4; --paper-soft:#F2DEBB; --ink:#191A17; --ink-light:#3F423A;
+  --rule:#927F69; --oxblood:#801C2C; --teal:#28565A; --hibiscus:#C66B70;
+  --night:#191A17; --serif:"Noto Serif Display",Georgia,"Times New Roman",serif;
+  --display:"Noto Serif Display",Georgia,serif; --body:"EB Garamond",Georgia,"Times New Roman",serif;
+  --sans:"PT Sans Narrow","Arial Narrow",Arial,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -176,3 +176,15 @@ a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid va
  .answer-field{border:1px solid #777;min-height:80px}
  .article{padding:10px}
 }
+
+/* December 2026 official kit / updated typography and restrained embellishment */
+.intro-heading h1{color:var(--ink)}
+.intro-heading h1::first-letter{color:var(--oxblood)}
+.approved-masthead{border-color:var(--ink);background:var(--paper)}
+.pressbar,.folio,.editorial-docket b,.desk-label,.overline{font-family:var(--sans)}
+.intro-subtitle{font-family:var(--body);font-style:italic;color:var(--oxblood)}
+.intro-dek,.explainer,.review-note,.retired p{font-family:var(--body)}
+.answer-field{font-family:var(--body);background:var(--paper-soft)}
+.button.alt{background:var(--teal);color:#fff8ed}
+.button{background:var(--oxblood);color:#fff8ed}
+.button.plain{background:transparent;color:var(--ink)}
