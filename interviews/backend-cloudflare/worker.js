@@ -66,7 +66,7 @@ async function handleSubmission(request, env, origin) {
   try { form = await request.formData(); }
   catch (_) { return response({ accepted: false, error: "Could not read uploaded interview." }, 400, origin); }
   const slug = String(form.get("slug") || "");
-  const name = String(form.get("guest") || "").slice(0, 90);
+  const name = String(form.get("guest") || "").replace(/[\r\n\t]+/g, " ").slice(0, 90);
   const invite = String(form.get("invite_token") || "");
   const requestId = String(form.get("request_id") || "");
   const secrets = loadInviteTokens(env);
@@ -166,7 +166,20 @@ export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
     const pathname = new URL(request.url).pathname;
-    if (request.method === "OPTIONS") return response({}, 204, origin);
+    if (request.method === "OPTIONS") {
+      if (!ALLOWED_ORIGINS.has(origin)) return response({ error: "Origin not authorized." }, 403, origin);
+      return new Response(null, {
+        status: 204,
+        headers: {
+          "Access-Control-Allow-Origin": origin,
+          "Access-Control-Allow-Methods": "POST, OPTIONS, GET",
+          "Access-Control-Allow-Headers": "Content-Type",
+          "Access-Control-Max-Age": "600",
+          "Vary": "Origin",
+          "Cache-Control": "no-store"
+        }
+      });
+    }
     if (pathname === "/health" && request.method === "GET") {
       return response({
         service: "vcs-interview-receiver",
