@@ -1,54 +1,97 @@
 <!doctype html>
 <html lang="en" data-vcs-theme="vice-city-gazette">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#191A17"><meta name="robots" content="noindex,nofollow,noarchive">
-<title>Interview Delivery Test | The Vice City Sinner</title>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#191A17">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Interview Delivery Diagnostics | The Vice City Sinner</title>
 <link rel="icon" type="image/x-icon" href="../assets/VCS_Favicon.ico">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Serif+Display:wght@500;600;700;800;900&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../portal.css?v=20261205kit">
-<script defer src="../interview-delivery.js?v=20261205a"></script>
-
-</head><body><div class="paper-shell">
-<header class="editorial-top"><div class="pressbar"><span>THE SOUTHERN COAST / INDEPENDENT PRESS</span><strong>EDITOR'S DESK / INTERNAL TEST</strong></div>
-<a class="approved-masthead" href="../../index.html"><img src="../assets/VCS_Original_Masthead_Crop.png" alt="Approved The Vice City Sinner illustrated newspaper masthead"></a>
-<div class="folio"><span>DELIVERY DIAGNOSTICS</span><span class="folio-mid">Private test file</span><span>NOINDEX · UNLISTED</span></div></header>
+<script defer src="../interview-delivery.js?v=20261206backend1"></script>
+</head>
+<body><div class="paper-shell">
+<header class="editorial-top">
+<div class="pressbar"><span>THE SOUTHERN COAST / INDEPENDENT PRESS</span><strong>EDITOR'S DESK · INTERNAL TEST</strong></div>
+<a class="approved-masthead" href="../../index.html"><img src="../assets/VCS_Original_Masthead_Crop.png" alt="The Vice City Sinner original approved masthead"></a>
+<div class="folio"><span>DELIVERY DIAGNOSTICS</span><span class="folio-mid">Private test file</span><span>NOINDEX · UNLISTED</span></div>
+</header>
 <main class="article">
-<section class="intro-grid"><div class="intro-heading"><p class="overline">Back-office correspondence</p>
-<h1>Test the Post.</h1><p class="intro-subtitle">Verify the route before guests send anything.</p>
-<p class="intro-dek">This form sends a harmless sample attachment to a Basin endpoint. It does not use real interview responses, change guest drafts or navigate away.</p></div>
-<aside class="editorial-docket"><b>Delivery checklist</b><dl>
-<div><dt>1.</dt><dd>Create Basin form</dd></div>
-<div><dt>2.</dt><dd>Verify editor's inbox</dd></div>
-<div><dt>3.</dt><dd>Run harmless test</dd></div>
-<div><dt>4.</dt><dd>Check actual email</dd></div>
-</dl></aside></section>
-<div class="ornament-rule"></div>
+<div class="intro-grid">
+  <section class="intro-heading">
+    <p class="overline">Back-office correspondence</p>
+    <h1>Test the Post.</h1>
+    <p class="intro-subtitle">An interview deserves a real receiving address.</p>
+    <p class="intro-dek">This sends a harmless test attachment to the dedicated Cloudflare receiver. It contains no real interview answers.</p>
+  </section>
+  <aside class="editorial-docket">
+    <b>Delivery checklist</b>
+    <dl>
+      <div><dt>01</dt><dd>Connect private R2</dd></div>
+      <div><dt>02</dt><dd>Verify editor's inbox</dd></div>
+      <div><dt>03</dt><dd>Send test attachment</dd></div>
+      <div><dt>04</dt><dd>Confirm inbox receipt</dd></div>
+    </dl>
+  </aside>
+</div>
+<div class="ornament-rule" aria-hidden="true"></div>
 <section class="delivery-panel">
-<h3>Submission route</h3>
-<p>Enter your Basin endpoint and run this test. An accepted request is <strong>not</strong> proof of notification delivery. Verify the submission in Basin and the message in satanica.lux@vicecitysinner.com.</p>
-<label class="overline" for="endpoint">Basin form URL</label>
-<input class="answer-field" style="min-height:48px;height:48px" type="url" id="endpoint" spellcheck="false" autocapitalize="off" placeholder="https://usebasin.com/f/your-form-id">
-<div class="action-row"><button class="button" type="button" id="testButton">Send harmless test</button></div>
-<div class="delivery-status" id="status" role="status" aria-live="polite">No verified backend is configured in the live guest pages yet.</div>
+  <h3>Backend test</h3>
+  <p>Enter the deployed receiver URL, a guest slug configured in Cloudflare, and its private invite token. A successful response only confirms the file was archived and the sending service accepted the message. <strong>Check the actual inbox attachment before using this with guests.</strong></p>
+  <label class="overline" for="endpoint">Cloudflare Worker URL</label>
+  <input class="answer-field" style="min-height:48px;height:48px" type="url" id="endpoint" spellcheck="false" autocomplete="off" placeholder="https://your-worker.workers.dev/submit">
+  <label class="overline" for="slug">Test interview slug</label>
+  <input class="answer-field" style="min-height:48px;height:48px" type="text" id="slug" spellcheck="false" autocomplete="off" value="mr-satan">
+  <label class="overline" for="invite">Private guest token</label>
+  <input class="answer-field" style="min-height:48px;height:48px" type="password" id="invite" autocomplete="off" placeholder="Token configured only in Cloudflare">
+  <div class="action-row"><button class="button" type="button" id="testButton">Send harmless test</button></div>
+  <div class="delivery-status" id="status" role="status" aria-live="polite">No live email test has been confirmed yet. This page will not store your token.</div>
 </section>
-</main><footer class="footer"><p>THE VICE CITY SINNER · DELIVERY DIAGNOSTICS</p><p class="footer-motto">This page does not list or publish guest submissions.</p></footer>
+</main>
+<footer class="footer"><p>THE VICE CITY SINNER · DELIVERY DIAGNOSTICS</p><p class="footer-motto">This page contains no participant responses.</p></footer>
 </div>
 <script>
-window.addEventListener('DOMContentLoaded',()=>{
- const button=document.getElementById('testButton'),input=document.getElementById('endpoint'),status=document.getElementById('status');
- button.addEventListener('click',async()=>{
-  if(!window.VCSInterviewDelivery){status.textContent='The email helper failed to load.';return;}
-  const endpoint=input.value.trim();
-  if(!window.VCSInterviewDelivery.validEndpoint(endpoint)){status.textContent='Enter a valid Basin endpoint beginning with https://usebasin.com/f/';return;}
-  button.disabled=true;status.textContent='Sending harmless test file…';
-  const content='VICE CITY SINNER / INTERVIEW DELIVERY TEST\n'+new Date().toISOString()+'\nNo guest data.\n';
-  const file=new File([content],'vcs-delivery-test.txt',{type:'text/plain'});
-  try{
-   const result=await window.VCSInterviewDelivery.submit(file,'VCS Interview Delivery TEST',content,{endpoint,backup:false});
-   status.textContent=result.accepted?'Form service accepted the file. Now verify the attached file appears in Basin AND a notification reaches your email inbox.':'No accepted delivery reported.';
-  }catch(error){status.textContent=(error.message||'Test failed.')+' Do not use this endpoint for guests until corrected.';}
-  finally{button.disabled=false;}
- });
+window.addEventListener("DOMContentLoaded", () => {
+  const button = document.getElementById("testButton");
+  const input = document.getElementById("endpoint");
+  const slugInput = document.getElementById("slug");
+  const inviteInput = document.getElementById("invite");
+  const status = document.getElementById("status");
+  button.addEventListener("click", async () => {
+    const delivery = window.VCSInterviewDelivery;
+    if (!delivery) { status.textContent = "The delivery script did not load."; return; }
+    const endpoint = input.value.trim(), slug = slugInput.value.trim();
+    const inviteToken = inviteInput.value.trim();
+    if (!delivery.validEndpoint(endpoint)) {
+      status.textContent = "Enter a valid HTTPS Cloudflare Worker URL ending in /submit.";
+      return;
+    }
+    if (!/^[a-z0-9][a-z0-9-]{1,49}$/.test(slug) || inviteToken.length < 24) {
+      status.textContent = "Enter the guest slug and its private invitation token.";
+      return;
+    }
+    button.disabled = true;
+    status.textContent = "Testing storage and email acceptance…";
+    const content = "VCS PRIVATE INTERVIEW EMAIL TEST\n" + new Date().toISOString() + "\nNo real participant answers.\n";
+    const file = new File([content], "vcs-delivery-test.txt", { type: "text/plain" });
+    try {
+      const result = await delivery.submit(
+        file, "VCS Interview Delivery TEST", content,
+        { endpoint, slug, inviteToken, guest: "VCS Test", backup: false }
+      );
+      if (result.accepted) {
+        status.textContent = "Receiver accepted the file. Receipt: " + result.receiptId +
+          ". Now verify that the exact attachment arrived in satanica.lux@vicecitysinner.com.";
+      } else status.textContent = "Receiver did not confirm email acceptance.";
+    } catch (error) {
+      status.textContent = (error.message || "Test failed.") + " Do not enable guest submissions yet.";
+    } finally {
+      button.disabled = false;
+    }
+  });
 });
 </script>
-</body></html>
+</body>
+</html>
