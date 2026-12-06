@@ -250,12 +250,20 @@ function review(){
    body.appendChild(button);item.appendChild(body);list.appendChild(item);
  });
  $('activeForm').hidden=true;$('reviewPanel').hidden=false;
- const configured=!cfg.testOnly&&window.VCSInterviewDelivery&&window.VCSInterviewDelivery.ready&&window.VCSInterviewDelivery.ready();
+ const svc=window.VCSInterviewDelivery;
+ const connected=!!(svc&&svc.configured&&svc.configured());
+ const configured=!cfg.testOnly&&svc&&svc.ready&&svc.ready();
  $('sendInterview').disabled=!configured;
- $('sendInterview').textContent=configured?'Submit completed interview':'Email delivery not connected';
+ $('sendInterview').textContent=configured?'Submit completed interview':
+   cfg.testOnly?'Test mode: submission disabled':
+   connected?'Personal invitation required':'Email delivery not connected';
  $('deliveryNote').textContent=configured
- ?'Submit sends your completed interview to the VCS delivery service. A form-service acknowledgment is not proof of email receipt.'
- :'Email delivery is not connected. Download your completed interview and email it to satanica.lux@vicecitysinner.com. No answers are uploaded automatically.';
+ ?'Submit privately archives your interview and sends its attachment to the editor. The receiver will issue a receipt when the email provider accepts it. Inbox delivery is confirmed separately.'
+ :cfg.testOnly
+ ?'This is a harmless QA page: submission is disabled. Download a local test export to verify file packaging.'
+ :connected
+ ?'Only personal invitation links can submit. Open the complete link sent by the editor, including the invitation token, or download your interview and email it manually.'
+ :'Automatic email delivery is awaiting verified setup. Download your interview and email it to satanica.lux@vicecitysinner.com. No answers are uploaded automatically.';
  window.scrollTo({top:0,behavior:'smooth'});
 }
 function makeText(){
@@ -346,7 +354,7 @@ async function sendToEditor(){
    const file=await createExport();
    const result=await window.VCSInterviewDelivery.submit(file,'Sinner of the Month: '+cfg.name,'Completed interview for '+cfg.name,{backup:false});
    if(result&&result.accepted){
-     report('The form service accepted your submission. Final email delivery is subject to inbox verification.',true);
+     report('Your interview was privately archived and the mail service accepted the attachment. Receipt: '+(result.receiptId||'available in archive')+'. This is not proof of final inbox delivery.',true);
    }else report('Delivery was not accepted. Your local answers are safe. Download your file.',false);
  }catch(err){console.error(err);report('Delivery was not confirmed. '+(err.message||'Please download your file.'),false);}
  finally{packageInFlight=false;$('sendInterview').disabled=false;}

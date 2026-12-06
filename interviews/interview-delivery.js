@@ -1,75 +1,116 @@
-/* Vice City Sinner interview delivery. GitHub Pages has no server-side email.
-   Basin is the delivery provider once an owner-created endpoint is configured.
-   Until then a local download is provided, without claiming the email was sent.
-   Endpoint URLs are intended for inclusion in public form HTML; no secret keys. */
-(function(){
-  'use strict';
+/* VCS private interview delivery adapter.
+ * Production gateway is a private R2 Cloudflare Worker, NOT mailto or Basin.
+ * Configure ENDPOINT after Worker deployment + actual inbox confirmation.
+ * Invite tokens belong in private guest URLs and Worker secrets, never source code.
+ */
+(function () {
+  "use strict";
+  const ENDPOINT = "";
+  const DESTINATION = "satanica.lux@vicecitysinner.com";
+  const MAX_BYTES = 12 * 1024 * 1024;
+  const TOKEN = /^[a-zA-Z0-9_-]{24,160}$/;
 
-  // Paste the exact Basin form endpoint here after owner setup and successful test.
-  const BASIN_ENDPOINT='';
-  const TO='satanica.lux@vicecitysinner.com';
-  const MAX_BYTES=100*1024*1024;
-
-  function validEndpoint(value){
-    if(typeof value!=='string')return false;
-    try{
-      const u=new URL(value);
-      const parts=u.pathname.split('/').filter(Boolean);
-      return u.protocol==='https:'&&u.hostname==='usebasin.com'&&parts.length===2&&parts[0]==='f'&&/^[A-Za-z0-9_-]+$/.test(parts[1])&&!u.search&&!u.hash;
-    }catch(e){return false;}
+  function validEndpoint(value) {
+    if (typeof value !== "string" || !value) return false;
+    try {
+      const u = new URL(value);
+      const hostOK = u.hostname.endsWith(".workers.dev") ||
+        u.hostname === "interviews.vicecitysinner.com";
+      return u.protocol === "https:" && hostOK && u.pathname === "/submit" &&
+        !u.hash && !u.search && !u.username && !u.password;
+    } catch (_) { return false; }
   }
-
-  function download(file){
-    const url=URL.createObjectURL(file);
-    const link=document.createElement('a');
-    link.href=url;
-    link.download=file.name;
+  function tokenFor(slug) {
+    if (!slug) return "";
+    const candidate = new URLSearchParams(location.search).get("invite") || "";
+    const key = "vcs-interview-invite:" + slug;
+    if (TOKEN.test(candidate)) {
+      try { sessionStorage.setItem(key, candidate); } catch (_) {}
+      return candidate;
+    }
+    try {
+      const stored = sessionStorage.getItem(key) || "";
+      return TOKEN.test(stored) ? stored : "";
+    } catch (_) { return ""; }
+  }
+  function configured() { return validEndpoint(ENDPOINT); }
+  function ready() {
+    const cfg = window.VCS_INTERVIEW;
+    return configured() && !!cfg && TOKEN.test(tokenFor(cfg.slug));
+  }
+  function download(file) {
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = file.name;
     document.body.appendChild(link);
     link.click();
     link.remove();
-    setTimeout(()=>URL.revokeObjectURL(url),30000);
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
   }
-
-  function ready(){return validEndpoint(BASIN_ENDPOINT);}
-
-  async function submit(file,subject,description,options){
-    options=options||{};
-    if(!(file instanceof File))throw new Error('Could not prepare the interview file.');
-    const endpoint=options.endpoint||BASIN_ENDPOINT;
-    const backup=options.backup!==false;
-    if(!validEndpoint(endpoint)){
-      if(backup)download(file);
-      return {accepted:false,reason:'not-configured',backup};
+  async function submit(file, subject, description, options) {
+    const opts = options || {};
+    if (!(file instanceof File)) throw new Error("Interview file could not be prepared.");
+    const cfg = window.VCS_INTERVIEW || {};
+    const endpoint = opts.endpoint || ENDPOINT;
+    const slug = opts.slug || cfg.slug || "";
+    const invite = opts.inviteToken || tokenFor(slug);
+    const backup = opts.backup !== false;
+    if (!validEndpoint(endpoint)) {
+      if (backup) download(file);
+      return { accepted: false, reason: "backend-not-configured", backup };
     }
-    if(file.size>MAX_BYTES){
-      if(backup)download(file);
-      throw new Error('The file is too large for this form service. A backup was downloaded; email it to '+TO+'.');
+    if (!TOKEN.test(invite) || !/^[a-z0-9][a-z0-9-]{1,49}$/.test(slug)) {
+      throw new Error("Your private interview invitation link is missing or invalid. Request a fresh link from the editor.");
     }
+    if (!file.size || file.size > MAX_BYTES) {
+      if (backup) download(file);
+      throw new Error("File exceeds the 12 MB submission limit. Download and send it manually to " + DESTINATION + ".");
+    }
+    const fields = new FormData();
+    fields.append("slug", slug);
+    fields.append("guest", cfg.name || opts.guest || slug);
+    fields.append("invite_token", invite);
+    fields.append("request_id", opts.requestId || crypto.randomUUID());
+    fields.append("subject", subject);
+    fields.append("message", description || "Completed VCS interview.");
+    fields.append("attachment", file, file.name);
 
-    const body=new FormData();
-    body.append('name','Vice City Sinner interview');
-    body.append('subject',subject);
-    body.append('message',description||'Completed interview attached.');
-    body.append('source_page',location.href);
-    body.append('attachment',file,file.name);
-
-    const controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort(),90000);
-    try{
-      const response=await fetch(endpoint,{method:'POST',body,headers:{Accept:'application/json'},signal:controller.signal});
-      const data=await response.json().catch(()=>null);
-      if(!response.ok||data&&data.success===false){
-        throw new Error(data&&data.message?data.message:'The form service did not accept this submission.');
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 90000);
+    try {
+      const result = await fetch(endpoint, {
+        method: "POST",
+        body: fields,
+        headers: { Accept: "application/json" },
+        signal: controller.signal,
+        cache: "no-store"
+      });
+      const data = await result.json().catch(() => null);
+      if (!result.ok || !data || data.accepted !== true || data.emailAccepted !== true) {
+        const note = data && data.error ? data.error : "The receiving service could not confirm acceptance.";
+        throw new Error(note);
       }
-      return {accepted:true};
-    }catch(error){
-      if(backup)download(file);
-      throw new Error('Delivery could not be confirmed. '+(backup?'A backup was downloaded. ':'')+
-        'Keep your answers and contact '+TO+' before retrying. '+(error.name==='AbortError'?'The request timed out.':''));
-    }finally{
-      clearTimeout(timeout);
+      return {
+        accepted: true,
+        archived: data.archived === true,
+        emailAccepted: true,
+        receiptId: data.receiptId || "",
+        emailMessageId: data.emailMessageId || ""
+      };
+    } catch (error) {
+      if (backup) download(file);
+      throw new Error(
+        "Submission could not be confirmed. Your browser draft is still saved. " +
+        (backup ? "A backup was downloaded. " : "") +
+        (error.name === "AbortError" ? "The request timed out." : error.message)
+      );
+    } finally {
+      clearTimeout(timer);
     }
   }
-
-  window.VCSInterviewDelivery={submit,download,ready,validEndpoint,destination:TO};
+  window.VCSInterviewDelivery = {
+    submit, download, ready, configured, validEndpoint,
+    destination: DESTINATION, maxFileBytes: MAX_BYTES
+  };
 })();
