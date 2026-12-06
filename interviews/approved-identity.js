@@ -8,6 +8,14 @@
    const probe=new Image();
    probe.onload=()=>{img.src=url;img.removeAttribute('data-vcs-approved-src');};
    probe.src=url;
+   const faviconUrl=url.replace('VCS_Original_Masthead_Crop.png','VCS_Favicon.ico');
+   fetch(faviconUrl,{method:'HEAD',cache:'no-cache'}).then(response=>{
+     if(!response.ok)return;
+     document.querySelectorAll('link[rel~="icon"]').forEach(link=>{
+       link.href=faviconUrl;
+       link.type='image/x-icon';
+     });
+   }).catch(()=>{});
   });
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',useApproved,{once:true});
