@@ -22,10 +22,23 @@
   }
   function tokenFor(slug) {
     if (!slug) return "";
-    const candidate = new URLSearchParams(location.search).get("invite") || "";
+    // Prefer URL fragments (#invite=TOKEN), which browsers never send to GitHub Pages.
+    // Query-string invites are accepted for backwards compatibility.
+    const fragmentToken = new URLSearchParams(location.hash.slice(1)).get("invite") || "";
+    const queryToken = new URLSearchParams(location.search).get("invite") || "";
+    const candidate = fragmentToken || queryToken;
     const key = "vcs-interview-invite:" + slug;
     if (TOKEN.test(candidate)) {
       try { sessionStorage.setItem(key, candidate); } catch (_) {}
+      // Remove the token from the visible URL after capturing it for this session.
+      if (location.hash.includes("invite=") || queryToken) {
+        try {
+          const clean = new URL(location.href);
+          clean.hash = "";
+          clean.searchParams.delete("invite");
+          history.replaceState(null, "", clean.pathname + clean.search + clean.hash);
+        } catch (_) {}
+      }
       return candidate;
     }
     try {
