@@ -31,9 +31,9 @@ Unlisted/noindex is NOT password protection. Anyone with the link can read the q
 
 ## Automatic delivery
 Intended recipient: satanica.lux@vicecitysinner.com.
-GitHub Pages cannot send email itself. A valid owner-created Basin form endpoint and verified notification recipient are required in interview-delivery.js. No verified endpoint is currently configured; automatic email is intentionally disabled.
+GitHub Pages cannot send email itself. A valid owner-created Cloudflare / Resend form endpoint and verified notification recipient are required in interview-delivery.js. No verified endpoint is currently configured; automatic email is intentionally disabled.
 
-Confirm a harmless test is accepted in the Basin submission dashboard AND that the notification email arrived in the intended inbox before calling email delivery verified. A successful fetch response alone does NOT prove inbox delivery. Basin attachment links may be accessible to anyone holding a link unless restricted by account settings.
+Confirm a harmless test is accepted in the Cloudflare / Resend submission dashboard AND that the notification email arrived in the intended inbox before calling email delivery verified. A successful fetch response alone does NOT prove inbox delivery. Cloudflare / Resend attachment links may be accessible to anyone holding a link unless restricted by account settings.
 
 ## Loretta retirement
 Loretta's URL is now an archive notice; it is not accepting new responses. The original interview source and approved photos remain in repository history; no response records were ever uploaded to GitHub. Existing answers/voice recordings may still exist in localStorage/IndexedDB on the original device. The archive page offers a private ZIP export without contacting any backend. Data on a different device or in cleared browser storage cannot be recovered by this site.
