@@ -1,31 +1,43 @@
-# VCS interview receiving service
+# VCS interview receiver (Cloudflare KV + Resend)
 
-Source: `interviews/backend-cloudflare/worker.js`. This is a **separate Cloudflare Worker**. The publication itself stays on GitHub Pages. Do not route the website through this Worker or change website DNS.
+A private receiver for the existing GitHub Pages interview forms. VCS hosting and BusinessIdentity DNS/MX are **not** moved or modified. The server code is `worker.js`.
 
-## One-time deployment requirements
+## Verified resources
 
-1. Connect the editor's Cloudflare account. Confirm the appropriate account and that the sender domain `vicecitysinner.com` can be onboarded to Cloudflare Email Service. Email sender: `interviews@vicecitysinner.com`. Destination: `satanica.lux@vicecitysinner.com`.
-2. Verify the destination address with Cloudflare Email Service. On Workers Free, outgoing mail is limited to verified destination addresses. Sender domain must be onboarded.
-3. Create **private** R2 bucket `vcs-private-interviews`. Do not enable a public bucket URL or custom public domain.
-4. Deploy Worker `vcs-interview-receiver`, using `worker.js` and `wrangler.jsonc` (or equivalent tool bindings). Add R2 binding `PRIVATE_ARCHIVE`, send_email binding `EMAIL` restricted to recipient, and sender text variable `SENDER_ADDRESS`.
-5. Create cryptographically random guest tokens, minimum 24 characters, and set `INVITE_TOKENS_JSON` **as a Worker secret**, e.g. JSON dictionary mapping `mr-satan` to a token. Never commit token to GitHub. Add future guest slugs the same way, rotate or revoke retired guests.
-6. Verify `GET https://<worker>.workers.dev/health` shows `ready: true`; not proof of email delivery.
-7. Set `ENDPOINT` in `interviews/interview-delivery.js` to the exact Worker URL ending `/submit`, and bump the script cache query parameter on interview pages.
-8. Share each guest's personalized, unlisted URL `https://vicecitysinner.com/interviews/<slug>/?invite=<private-token>`. Guests with bare URLs may still download answers but cannot submit, by design.
-9. Test on a real browser with a harmless TXT and ZIP submission. Confirm an object appears in private R2 storage, the Worker returns a receipt and Email Service returns a messageId, AND the recipient sees the actual message **with attachment** in their inbox. Only after the inbox check mark delivery verified.
+- Cloudflare account: Krystal.content.co@gmail.com's Account.
+- Worker: `vcs-interview-receiver`, deployed at `https://vcs-interview-receiver.krystal-content-co.workers.dev/`.
+- Private Workers KV namespace: `vcs-private-interview-archive`, bound as `PRIVATE_ARCHIVE`.
+- R2 is not used; it was unavailable in this Cloudflare account.
+- The live `/health` route reports `archiveReady`, `mailConfigured`, `invitationsConfigured`, and `ready`; it never exposes secrets.
 
-## Protections
-- Restricts browsers to `https://vicecitysinner.com` and `https://www.vicecitysinner.com`.
-- Validates unique per-guest invite token against Worker secret.
-- Accepts `.txt` and `.zip` attachments up to 12 MiB, with a ZIP signature check.
-- Writes the exact file to private R2 before attempting to email it as an attachment.
-- Server-generated email recipient is fixed to `satanica.lux@vicecitysinner.com`; guest input cannot change recipients.
-- An accepted Email Service messageId is **not** equivalent to proof that the inbox received mail. Cloudflare activity events and actual inbox test close that gap.
-- A failed email send returns 502 with `archived: true` and leaves the browser's saved copy available. Do not claim success.
-- The public Worker has no guest download, admin listing, or public file retrieval endpoint.
+## Outstanding mail-provider setup
 
-## Current release gate
-Until Cloudflare authorization, private R2, sender-domain verification and a test receipt are completed, leave the client `ENDPOINT` blank and the public Submit button disabled. The existing ZIP/TXT download is the safe fallback.
+VCS currently uses DNS/MX hosted at BusinessIdentity. Cloudflare Email Service requires Cloudflare DNS, so instead use Resend (HTTPS API). Resend does not require changing nameservers or existing incoming MX; a verified **sending subdomain** can use additional DNS verification records.
 
-## QA
-Do not reuse real participant responses for backend testing. Use `interviews/test-email/` with a dummy file, a temporary guest token, and confirm actual inbox delivery. Run a real-device microphone test separately on `interviews/qa-voice/`. Do not mark the interview process 100% complete until microphone, recovery, ZIP audio and real email receipt all pass.
+1. Create/authorize a Resend account dedicated to VCS.
+2. Add a domain such as `send.vicecitysinner.com` in Resend. Copy the exact TXT/CNAME records Resend displays into the existing authoritative BusinessIdentity DNS manager; do **not** change root NS or existing MX records. Follow Resend's specific guidance if it requests a bounce MX for that subdomain, not the root domain.
+3. Confirm Resend marks the sending subdomain **verified**. Set Cloudflare Worker `SENDER_ADDRESS` to `interviews@send.vicecitysinner.com` (or another verified sender on that subdomain).
+4. Set Cloudflare Worker secret `RESEND_API_KEY` to a send-only API key from the same verified Resend account, through the Cloudflare dashboard or secrets API. Never commit secrets.
+5. Set Worker secret `INVITE_TOKENS_JSON` as a JSON object of guest slugs to cryptographically random secrets (minimum 24 characters), for example `{"mr-satan":"<generated-private-token>"}`. Never put tokens in source control.
+6. Confirm `GET /health` shows `ready:true`. This proves configuration, **not** inbox delivery.
+7. From a VCS-origin browser, use `/interviews/test-email/` to send a harmless `.txt` with a valid guest invite token to `https://vcs-interview-receiver.krystal-content-co.workers.dev/submit`.
+8. Verify the response receipt and stored KV file; also verify **actual receipt with matching attachment** in `satanica.lux@vicecitysinner.com` (inbox or spam). Check sender verification and Resend email activity logs.
+9. Only after live inbox evidence is confirmed, change `const ENDPOINT = ""` in `interviews/interview-delivery.js` to the live Worker `/submit` URL, bump cache versions in active guest pages, and re-test.
+10. Share a private guest URL with fragment token, e.g. `https://vicecitysinner.com/interviews/mr-satan/#invite=<guest-token>`. The browser stores the token only in sessionStorage and removes it from the displayed URL.
+
+## Security and recovery
+
+- Invite tokens are checked in the Worker, not the website JavaScript; all interview URLs remain noindex and unlisted.
+- Only VCS browser origins are allowed for submissions. This is *not* sufficient access control on its own; secret guest invite tokens are required too.
+- Maximum file 12 MiB; accepts TXT or ZIP, validates ZIP header, and archives exact uploaded bytes to private KV.
+- The public Worker never lists or downloads private archives.
+- A failed email API request produces an explicit error, retains the private archive and the user's browser draft, and does not claim delivery.
+- Mail API acceptance is **not** proof of arrival in the editor inbox.
+- A stable `request_id` is used as Resend's Idempotency-Key. Resend deduplicates matching requests within 24 hours; KV itself is eventually consistent across locations.
+- Workers KV Free has 1 GiB total storage and a 25 MiB per-value limit. Monitor usage. Consider R2 later if archive volume or consistency needs increase.
+- Store interview drafts only in the original guest's browser until sent. Clear or export archives only with a documented retention decision.
+- Loretta remains retired. No existing guest responses are published or migrated.
+
+## Tests
+
+The backend requires mocked tests of allowed/denied origins, valid/invalid tokens, text/ZIP accept/reject, private archive success/failure, repeated receipts, Resend API success/failure, and public /health not disclosing secrets. Final real inbox attachment and physical device microphone tests are still required; do not report 100% completion before those pass.
