@@ -1,21 +1,15 @@
 {
   "name": "vcs-interview-receiver",
   "main": "worker.js",
-  "compatibility_date": "2026-12-06",
+  "compatibility_date": "2026-12-08",
   "workers_dev": true,
-  "r2_buckets": [
+  "kv_namespaces": [
     {
       "binding": "PRIVATE_ARCHIVE",
-      "bucket_name": "vcs-private-interviews"
+      "id": "438af1cf8f914d74a2e50e411e2ae816"
     }
   ],
-  "send_email": [
-    {
-      "name": "EMAIL",
-      "destination_address": "satanica.lux@vicecitysinner.com"
-    }
-  ],
-  "vars": {
-    "SENDER_ADDRESS": "interviews@vicecitysinner.com"
+  "observability": {
+    "enabled": false
   }
 }
