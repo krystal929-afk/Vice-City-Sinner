@@ -14,7 +14,7 @@
     if (typeof value !== "string" || !value) return false;
     try {
       const u = new URL(value);
-      const hostOK = u.hostname.endsWith(".workers.dev") ||
+      const hostOK = u.hostname === "vcs-interview-receiver.krystal-content-co.workers.dev" ||
         u.hostname === "interviews.vicecitysinner.com";
       return u.protocol === "https:" && hostOK && u.pathname === "/submit" &&
         !u.hash && !u.search && !u.username && !u.password;
@@ -122,6 +122,8 @@
       clearTimeout(timer);
     }
   }
+  // Capture a private invite immediately, even while mail delivery is not enabled.
+  if (window.VCS_INTERVIEW && window.VCS_INTERVIEW.slug) tokenFor(window.VCS_INTERVIEW.slug);
   window.VCSInterviewDelivery = {
     submit, download, ready, configured, validEndpoint,
     destination: DESTINATION, maxFileBytes: MAX_BYTES
