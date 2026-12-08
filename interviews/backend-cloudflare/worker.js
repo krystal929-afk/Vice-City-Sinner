@@ -1,6 +1,6 @@
 /**
  * The Vice City Sinner / private interview receiving service
- * Cloudflare Worker + private R2 + Email Service (Workers binding).
+ * Cloudflare Worker + private Workers KV + Resend email HTTPS API.
  * Never place INVITE_TOKENS_JSON in a static webpage or public repository.
  * This is ONLY a backend; GitHub Pages remains the website host.
  */
@@ -46,7 +46,14 @@ function loadInviteTokens(env) {
   } catch (_) { return {}; }
 }
 function configurationReady(env) {
-  return !!(env.PRIVATE_ARCHIVE && env.EMAIL && env.SENDER_ADDRESS && env.INVITE_TOKENS_JSON);
+  return !!(env.PRIVATE_ARCHIVE && env.RESEND_API_KEY && env.SENDER_ADDRESS && env.INVITE_TOKENS_JSON);
+}
+function base64Encode(bytes) {
+  const parts = [];
+  for (let i = 0; i < bytes.byteLength; i += 24576) {
+    parts.push(String.fromCharCode(...bytes.subarray(i, i + 24576)));
+  }
+  return btoa(parts.join(""));
 }
 async function handleSubmission(request, env, origin) {
   if (!ALLOWED_ORIGINS.has(origin)) {
@@ -93,9 +100,8 @@ async function handleSubmission(request, env, origin) {
   }
   const prefix = "submissions/" + slug + "/" + requestId;
   const receiptName = "receipts/" + slug + "/" + requestId + ".json";
-  const savedReceipt = await env.PRIVATE_ARCHIVE.get(receiptName);
-  if (savedReceipt) {
-    const previous = await savedReceipt.json();
+  const previous = await env.PRIVATE_ARCHIVE.get(receiptName, "json");
+  if (previous) {
     if (previous.emailAccepted === true) {
       return response({
         accepted: true, archived: true, emailAccepted: true,
@@ -110,45 +116,58 @@ async function handleSubmission(request, env, origin) {
   };
   try {
     await env.PRIVATE_ARCHIVE.put(objectKey, bytes, {
-      httpMetadata: { contentType: ext === "zip" ? "application/zip" : "text/plain" },
-      customMetadata: { slug, receiptId: requestId }
+      metadata: { slug, receiptId: requestId, contentType: ext === "zip" ? "application/zip" : "text/plain" }
     });
     await env.PRIVATE_ARCHIVE.put(receiptName, JSON.stringify({
       ...metadata, objectKey, emailAccepted: false
-    }), { httpMetadata: { contentType: "application/json" } });
+    }));
   } catch (error) {
     console.error("VCS archive write failed", error && error.name);
     return response({ accepted: false, archived: false, error: "Private storage failed. Your browser copy is unchanged." }, 503, origin);
   }
-  // The email attachment is the exact file received; private R2 is a redundant archive.
-  // A messageId means the send API accepted the message, not guaranteed inbox delivery.
+  // The email attachment is the exact file received; Workers KV is the private archive.
+  // Resend HTTP success confirms acceptance, not inbox delivery.
   try {
-    const mail = await env.EMAIL.send({
-      to: EDITOR,
+    const details = [
+      "The Vice City Sinner / Interview Desk",
+      "Guest: " + (name || slug),
+      "Interview slug: " + slug,
+      "Received: " + metadata.receivedAt,
+      "File: " + filename + " (" + upload.size + " bytes)",
+      "Receipt: " + requestId,
+      "",
+      "The completed interview file is attached; a private backup is retained."
+    ].join("\n");
+    const emailPayload = {
+      to: [EDITOR],
       from: env.SENDER_ADDRESS,
       subject: "VCS interview received: " + (name || slug),
-      text: [
-        "The Vice City Sinner / Interview Desk",
-        "Guest: " + (name || slug),
-        "Interview slug: " + slug,
-        "Received: " + metadata.receivedAt,
-        "File: " + filename + " (" + upload.size + " bytes)",
-        "Receipt: " + requestId,
-        "",
-        "The interview file is attached. A redundant copy is in your private R2 archive.",
-        "This is an automated message, not a public guest submission page."
-      ].join("\n"),
-      attachments: [{
-        content: view,
-        filename,
-        type: ext === "zip" ? "application/zip" : "text/plain",
-        disposition: "attachment"
-      }]
+      text: details,
+      attachments: [{ filename, content: base64Encode(view) }]
+    };
+    const sent = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: "Bearer " + env.RESEND_API_KEY,
+        "Content-Type": "application/json",
+        "Idempotency-Key": "vcs-interview-" + requestId
+      },
+      body: JSON.stringify(emailPayload)
     });
-    const emailId = String(mail && mail.messageId || "");
-    await env.PRIVATE_ARCHIVE.put(receiptName, JSON.stringify({
-      ...metadata, objectKey, emailAccepted: true, emailMessageId: emailId
-    }), { httpMetadata: { contentType: "application/json" } });
+    const result = await sent.json().catch(() => null);
+    if (!sent.ok || !result || typeof result.id !== "string") {
+      throw new Error("Mail API rejected request (" + sent.status + ")");
+    }
+    const emailId = result.id;
+    try {
+      await env.PRIVATE_ARCHIVE.put(receiptName, JSON.stringify({
+        ...metadata, objectKey, emailAccepted: true, emailMessageId: emailId
+      }));
+    } catch (receiptError) {
+      console.error("VCS delivery receipt update failed", receiptError && receiptError.name);
+      return response({ accepted: false, archived: true, emailAccepted: true, receiptId: requestId,
+        error: "Email accepted but receipt could not be saved; contact editor to verify." }, 503, origin);
+    }
     return response({
       accepted: true, archived: true, emailAccepted: true,
       receiptId: requestId, emailMessageId: emailId
@@ -184,8 +203,10 @@ export default {
       return response({
         service: "vcs-interview-receiver",
         ready: configurationReady(env),
-        maxAttachmentBytes: MAX_FILE_BYTES,
-        inbox: EDITOR
+        archiveReady: !!env.PRIVATE_ARCHIVE,
+        mailConfigured: !!(env.RESEND_API_KEY && env.SENDER_ADDRESS),
+        invitationsConfigured: !!env.INVITE_TOKENS_JSON,
+        maxAttachmentBytes: MAX_FILE_BYTES
       }, 200, origin);
     }
     if (pathname !== "/submit" || request.method !== "POST") {
