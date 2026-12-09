@@ -4,7 +4,8 @@
     "id": "001",
     "title": "Dressed to Disturb",
     "department": "The Closet",
-    "status": "draft for review (feature/vice-list-editorial-v2); not approved for production"
+    "status": "draft for review (feature/vice-list-editorial-v2); not approved for production",
+    "deck": "For the beautifully overdressed, the nocturnal and those who consider black a neutral."
   },
   "promotional_hold": true,
   "rules": [
@@ -21,7 +22,8 @@
       "verified": true,
       "method": "Followed https://hardnheavy.style/VICE_CITYSINNER (301 to /discount/VICE_CITYSINNER?dt_id=3562575), added one in-stock item to an anonymous cart: Shopify cart applied discount_code VICE_CITYSINNER, percentage 10.0, target all line items (6100 to 5490 cents USD).",
       "date_checked": "2026-12-09",
-      "caveat": "Expiry, minimums and exclusions not visible; recheck before any promotion."
+      "caveat": "Expiry, minimums and exclusions not visible; recheck before any promotion.",
+      "code_casing": "Live page note shows lowercase 'vice_citysinner'; the tracking URL path is uppercase '/VICE_CITYSINNER'. Shopify applied the code case-insensitively (discount/vice_citysinner applied 'VICE_CITYSINNER', 10%). Proposed copy uses the live lowercase note and leaves the URL unchanged."
     }
   ],
   "items": [
@@ -39,7 +41,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/gothdress_7d65a374-2187-483a-99cc-12b97c83695d.jpg",
       "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
     },
     {
       "id": "c001-02",
@@ -55,7 +57,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/chaintop_b5c33dcc-60d2-4416-a885-81cbb537de12.jpg",
       "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
     },
     {
       "id": "c001-03",
@@ -71,7 +73,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/regal-wine-red-gothic-cloak-with-faux-fur-collar-and-trim-010.png",
       "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
     },
     {
       "id": "c001-04",
@@ -87,7 +89,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/black-gothic-lace-corset-top-with-silver-tone-fasteners-008.png",
       "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
     },
     {
       "id": "c001-05",
@@ -103,7 +105,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/S276fe99578d14acaa6144edd45ab43eeU.webp",
       "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
     },
     {
       "id": "c001-06",
@@ -119,7 +121,51 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/Sad098c8de8fb46a59024f6813382a3a4C.webp",
       "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
+    }
+  ],
+  "departments": [
+    {
+      "order": 1,
+      "name": "The Closet",
+      "scope": "Fashion and accessories exclusively from the three affiliates.",
+      "state": "first collection, in review (Collection 001)"
+    },
+    {
+      "order": 2,
+      "name": "The Vanity",
+      "scope": "Beauty, makeup and fragrance.",
+      "state": "internal preview, no products"
+    },
+    {
+      "order": 3,
+      "name": "The Cabinet of Curiosities",
+      "scope": "Oddities, art and collectibles.",
+      "state": "internal preview, no products"
+    },
+    {
+      "order": 4,
+      "name": "Creature Comforts",
+      "scope": "Dark interiors and unconventional home decor.",
+      "state": "internal preview, no products"
+    },
+    {
+      "order": 5,
+      "name": "Guilty Pleasures",
+      "scope": "Luxuries, indulgences and little obsessions.",
+      "state": "internal preview, no products"
+    },
+    {
+      "order": 6,
+      "name": "Shop Small",
+      "scope": "Independent artists, makers and businesses, subject to the fashion restriction.",
+      "state": "internal preview, no products"
+    },
+    {
+      "order": 7,
+      "name": "The Editor's Obsessions",
+      "scope": "Rotating selection across categories, always honoring the fashion restriction.",
+      "state": "internal preview, no selection"
     }
   ]
 }

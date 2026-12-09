@@ -194,3 +194,21 @@
 .vice-list-reading nav a small{display:block;font:700 10px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.16em;color:#d4a0a7;margin-bottom:4px}
 @media(max-width:950px){.vl-item-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.vl-item-grid,.vl-dept-grid{grid-template-columns:1fr}.vice-list-closet{padding:24px 19px}.vl-item-ph{aspect-ratio:16/9}}
+/* Vice List 2.0 round 2: Editor's Obsessions treatment + approved department directory (internal preview) */
+.vice-list-obsessions{margin-top:10px;padding:clamp(20px,3vw,36px);border:2px dashed #ab8071;background:radial-gradient(ellipse at 80% 20%,#3a1d2c 0%,#1b1219 60%)}
+.vice-list-obsessions .vice-list-section-caption{color:#d4a0a7;border-color:#8f6a68}
+.vl-obs-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:stretch;padding-top:18px}
+.vl-obs-copy .vice-list-eyebrow{color:#d4a0a7}
+.vl-obs-copy h2{font:800 clamp(2rem,3.4vw,4rem)/1 Georgia,serif!important;color:#f2dcc0!important;margin:11px 0!important;letter-spacing:-.04em}
+.vl-obs-copy p{font:16px/1.5 Georgia,serif;color:#e2c5b7;margin:0 0 10px}
+.vl-obs-copy .vl-obs-rule{font:italic 14px/1.5 Georgia,serif;color:#d4a0a7;border-left:2px solid #8f6a68;padding-left:12px}
+.vl-obs-slot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:28px 18px;border:1px dashed #a47b74;color:#f5d9bf}
+.vl-obs-slot strong{font:800 clamp(1.3rem,2vw,2rem)/1.1 Georgia,serif;letter-spacing:-.02em}
+.vl-obs-slot small{font:italic 13px/1.4 Georgia,serif;color:#d4a0a7}
+.vl-dept-grid{list-style:none;margin:0;padding:0;grid-template-columns:repeat(4,minmax(0,1fr))}
+.vl-dept em{font:700 10px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.14em;font-style:normal;text-transform:uppercase;color:#c78798;margin-top:6px}
+.vl-dept strong{text-transform:none}
+.vl-dept-current{border-style:solid;border-color:#c78798}
+@media(max-width:950px){.vl-dept-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.vl-obs-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.vl-dept-grid{grid-template-columns:1fr}}
