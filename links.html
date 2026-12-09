@@ -39,11 +39,19 @@
   <span class="vice-list-eyebrow">A COLLECTION OF QUESTIONABLY GOOD TASTE</span>
   <h1 id="vice-list-title">THE<br><em>VICE</em> LIST.</h1>
   <div class="vice-list-rule" aria-hidden="true">✳</div>
-  <p class="vice-list-lead">Things we like. Things we wear. Things that deserve a little attention.</p>
+  <p class="vice-list-lead">Things we like. Things we'd wear. Things that deserve a little attention.</p>
   <p>From black-on-black wardrobes to pieces with enough personality to clear a room, this is where Vice City Sinner keeps its shopping recommendations.</p>
   <a class="vice-list-jump" href="#the-closet">SEE COLLECTION 001 ↘</a>
  </div>
- <div class="vice-list-hero-art" aria-hidden="true"><img class="vl-flower vl-flower-left" src="assets/gazette/masthead-left.svg" alt=""><img class="vl-flower vl-flower-right" src="assets/gazette/masthead-right.svg" alt=""><div class="vice-list-art-frame">
+ <!--
+ DEPARTMENT ARTWORK SLOT (Vice List original artwork, to be supplied by Corvus; not yet approved).
+ Default: the decorative panel below. To swap in approved artwork:
+   1. Save the file in assets/vice-list/ (never use the held Vice List artwork or shopping-bag icon without written clearance).
+   2. Add class "has-art" to the div below and put, as its first child:
+      <img class="vl-dept-art" src="assets/vice-list/FILE.webp" alt="describe the artwork" width="W" height="H">
+   The CSS hides the default panel and ornaments when has-art is present. Remove aria-hidden from the div when an image with alt text is used.
+-->
+<div class="vice-list-hero-art" data-art-slot="department-artwork" aria-hidden="true"><img class="vl-flower vl-flower-left" src="assets/gazette/masthead-left.svg" alt=""><img class="vl-flower vl-flower-right" src="assets/gazette/masthead-right.svg" alt=""><div class="vice-list-art-frame">
    <span class="vice-list-art-top">THE VICE CITY SINNER</span>
    <div class="vice-list-art-star">✳</div>
    <strong>CURATED<br>AFTER<br>DARK.</strong>
@@ -53,57 +61,69 @@
 </section>
 <aside class="vl-disclosure" aria-label="Affiliate disclosure"><p class="vice-list-disclosure"><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links. If you shop through them, The Vice City Sinner may earn a commission, at no additional cost to you.</p></aside>
 <section class="vl-closet" id="the-closet" aria-labelledby="vice-closet-heading">
- <div class="vl-folio"><strong>THE VICE LIST · THE CLOSET · COLLECTION 001</strong><span>DECEMBER 2026</span><span>SIX PROVISIONAL PICKS</span></div>
+ <!--
+ COLLECTION 001: HOW TO SWAP PHOTOS AND LINKS (generated from vice-list-catalog.json by the helper vl-apply-catalog.py, kept outside the repo)
+ Each <article> carries its own hooks:
+   data-image-src      = repo path of the product photo (blank = placeholder shown)
+   data-affiliate-url  = URL used by that card's "SHOP ..." link (a.vl-shop)
+ To add a photo by hand: replace the <div class="vl-ph">...</div> inside <figure class="vl-fig"> with
+   <img src="assets/vice-list/collection-001/FILE.jpg" alt="meaningful description" width="W" height="H" loading="lazy">
+ (the figure already holds the correct aspect ratio; CSS makes the image fill it).
+ To change an affiliate link: edit href on a.vl-shop (keep rel="sponsored noopener noreferrer") and data-affiliate-url.
+ a.vl-prod is the ordinary product-page link: never make it sponsored.
+ Only use merchant-authorized photos; record permission in vice-list-catalog.json.
+-->
+ <div class="vl-folio"><strong>THE VICE LIST · THE CLOSET · COLLECTION 001</strong><span>DECEMBER 2026</span><span>SIX PICKS</span></div>
  <div class="vl-title"><div><span class="vl-eyebrow">THE CLOSET / ALTERNATIVE FASHION &amp; ACCESSORIES</span><h2 id="vice-closet-heading">DRESSED TO DISTURB.</h2></div>
  <p>For the beautifully overdressed, the nocturnal and those who consider black a neutral.</p></div>
  <div class="vl-top">
- <article class="vl-lead" data-item="c001-01" data-status="provisional">
+ <article class="vl-lead" data-item="c001-01" data-merchant="Vampire Freaks" data-image-src="" data-affiliate-url="https://vampirefreaks.com/?ref=qbkqmdko">
   <div class="vl-lead-copy">
    <span class="vl-pick-label">VAMPIRE FREAKS <i>/ HARNESS</i></span>
    <h3>Black Throne Chained Harness</h3>
-   <p class="vl-lead-deck">A chain harness that works over a plain tee or a slip dress. One piece, and the whole outfit changes.</p>
+   <p class="vl-lead-deck">Industrial hardware that transforms an otherwise simple black outfit. Layer it over a fitted shirt, dress or jacket.</p>
    <div class="vl-ornament" aria-hidden="true">✦</div>
    <p class="vl-pick-price">$79.99 USD <span>· as listed December 9, 2026</span></p>
-   <p class="vl-pick-links"><a class="vl-shop" aria-label="Shop Vampire Freaks through our affiliate link (store front page)" href="https://vampirefreaks.com/?ref=qbkqmdko" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" aria-label="View the Black Throne Chained Harness product page (not an affiliate link)" href="https://vampirefreaks.com/products/black-throne-chained-harness" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Black Throne Chained Harness at Vampire Freaks (affiliate link)" href="https://vampirefreaks.com/?ref=qbkqmdko" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Black Throne Chained Harness product page (not an affiliate link)" href="https://vampirefreaks.com/products/black-throne-chained-harness" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
   </div>
-  <div class="vl-ph vl-ph-lead" style="aspect-ratio:1000 / 1500" role="img" aria-label="Photo placeholder for the Black Throne Chained Harness; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div>
+  <figure class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><div class="vl-ph" role="img" aria-label="Photo placeholder for Black Throne Chained Harness; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div></figure>
  </article>
  <div class="vl-side">
- <article class="vl-pick" data-item="c001-02" data-status="provisional">
-   <div class="vl-ph vl-ph-thumb" style="aspect-ratio:1024 / 1024" role="img" aria-label="Photo placeholder for the Gothic 90&#x27;s Goth PU Leather Lace Patchwork Zipper Mini Dress; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div>
-   <div class="vl-pick-head"><span class="vl-pick-label">ROCK N DOLL <i>/ MINI DRESS</i></span><h3>Gothic 90&#x27;s Goth PU Leather Lace Patchwork Zipper Mini Dress</h3><p class="vl-pick-price">$59.99 USD <span>· as listed December 9, 2026</span></p></div>
-   <p class="vl-pick-note">Faux leather and lace in one mini dress, zipped up the front. Clubwear that still works with boots and a jacket.</p>
-   <p class="vl-pick-links"><a class="vl-shop" aria-label="Shop Rock N Doll through our affiliate link (store front page)" href="https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" aria-label="View the Gothic 90&#x27;s Goth PU Leather Lace Patchwork Zipper Mini Dress product page (not an affiliate link)" href="https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+ <article class="vl-pick" data-item="c001-02" data-merchant="Rock N Doll" data-image-src="" data-affiliate-url="https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx">
+   <figure class="vl-fig" style="aspect-ratio:1024 / 1024" data-slot="image"><div class="vl-ph" role="img" aria-label="Photo placeholder for Gothic 90&#x27;s Lace Patchwork Mini Dress; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div></figure>
+   <div class="vl-pick-head"><span class="vl-pick-label">ROCK N DOLL <i>/ MINI DRESS</i></span><h3>Gothic 90&#x27;s Lace Patchwork Mini Dress</h3><p class="vl-pick-price">$59.99 USD <span>· as listed December 9, 2026</span></p></div>
+   <p class="vl-pick-note">A combination of faux leather and lace with unmistakable underground nightclub energy.</p>
+   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Gothic 90&#x27;s Lace Patchwork Mini Dress at Rock N Doll (affiliate link)" href="https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Gothic 90&#x27;s Lace Patchwork Mini Dress product page (not an affiliate link)" href="https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
   </article>
- <article class="vl-pick" data-item="c001-03" data-status="provisional">
-   <div class="vl-ph vl-ph-thumb" style="aspect-ratio:1000 / 1500" role="img" aria-label="Photo placeholder for the Spike-Adorned Metal Bracelet - Fashion Accessory; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div>
+ <article class="vl-pick" data-item="c001-03" data-merchant="Hard N Heavy" data-image-src="" data-affiliate-url="https://hardnheavy.style/VICE_CITYSINNER">
+   <figure class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><div class="vl-ph" role="img" aria-label="Photo placeholder for Spike-Adorned Metal Bracelet; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div></figure>
    <div class="vl-pick-head"><span class="vl-pick-label">HARD N HEAVY <i>/ BRACELET</i></span><h3>Spike-Adorned Metal Bracelet</h3><p class="vl-pick-price">$43.00 USD <span>· as listed December 9, 2026</span></p></div>
-   <p class="vl-pick-note">A spiked metal cuff and the easiest way into the collection. Simple to wear every day.</p>
-   <p class="vl-pick-links"><a class="vl-shop" aria-label="Shop Hard N Heavy through our affiliate link (store front page)" href="https://hardnheavy.style/VICE_CITYSINNER" target="_blank" rel="sponsored noopener noreferrer">SHOP HARD N HEAVY <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" aria-label="View the Spike-Adorned Metal Bracelet - Fashion Accessory product page (not an affiliate link)" href="https://hardnheavy.style/products/spike-adorned-metal-bracelet-fashion-accessory" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+   <p class="vl-pick-note">A little hardware goes a long way. An accessible statement accessory with unmistakable alternative roots.</p>
+   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Spike-Adorned Metal Bracelet at Hard N Heavy (affiliate link)" href="https://hardnheavy.style/VICE_CITYSINNER" target="_blank" rel="sponsored noopener noreferrer">SHOP HARD N HEAVY <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Spike-Adorned Metal Bracelet product page (not an affiliate link)" href="https://hardnheavy.style/products/spike-adorned-metal-bracelet-fashion-accessory" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
   </article>
  </div>
  </div>
  <div class="vl-row">
- <article class="vl-pick" data-item="c001-04" data-status="provisional">
-   <div class="vl-ph vl-ph-thumb" style="aspect-ratio:1000 / 1500" role="img" aria-label="Photo placeholder for the Crimson Manor Gothic Gown; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div>
+ <article class="vl-pick" data-item="c001-04" data-merchant="Vampire Freaks" data-image-src="" data-affiliate-url="https://vampirefreaks.com/?ref=qbkqmdko">
+   <figure class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><div class="vl-ph" role="img" aria-label="Photo placeholder for Crimson Manor Gothic Gown; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div></figure>
    <div class="vl-pick-head"><span class="vl-pick-label">VAMPIRE FREAKS <i>/ GOWN</i></span><h3>Crimson Manor Gothic Gown</h3><p class="vl-pick-price">$149.99 USD <span>· as listed December 9, 2026</span></p></div>
-   <p class="vl-pick-note">The collection&#x27;s one formal piece: a full-length gown for the nights that call for one.</p>
-   <p class="vl-pick-links"><a class="vl-shop" aria-label="Shop Vampire Freaks through our affiliate link (store front page)" href="https://vampirefreaks.com/?ref=qbkqmdko" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" aria-label="View the Crimson Manor Gothic Gown product page (not an affiliate link)" href="https://vampirefreaks.com/products/crimson-manor-gothic-gown" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+   <p class="vl-pick-note">Dark romanticism in full-length form. Reserved for occasions that deserve a little ceremony.</p>
+   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Crimson Manor Gothic Gown at Vampire Freaks (affiliate link)" href="https://vampirefreaks.com/?ref=qbkqmdko" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Crimson Manor Gothic Gown product page (not an affiliate link)" href="https://vampirefreaks.com/products/crimson-manor-gothic-gown" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
   </article>
- <article class="vl-pick" data-item="c001-05" data-status="provisional">
-   <div class="vl-ph vl-ph-thumb" style="aspect-ratio:810 / 810" role="img" aria-label="Photo placeholder for the Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div>
-   <div class="vl-pick-head"><span class="vl-pick-label">ROCK N DOLL <i>/ PLATFORM BOOTS</i></span><h3>Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots</h3><p class="vl-pick-price">$119.99 USD <span>· as listed December 9, 2026</span></p></div>
-   <p class="vl-pick-note">Square-toe platforms with laces and double buckles. They anchor everything else here.</p>
-   <p class="vl-pick-links"><a class="vl-shop" aria-label="Shop Rock N Doll through our affiliate link (store front page)" href="https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" aria-label="View the Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots product page (not an affiliate link)" href="https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+ <article class="vl-pick" data-item="c001-05" data-merchant="Rock N Doll" data-image-src="" data-affiliate-url="https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx">
+   <figure class="vl-fig" style="aspect-ratio:810 / 810" data-slot="image"><div class="vl-ph" role="img" aria-label="Photo placeholder for Double Buckle Platform Boots; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div></figure>
+   <div class="vl-pick-head"><span class="vl-pick-label">ROCK N DOLL <i>/ PLATFORM BOOTS</i></span><h3>Double Buckle Platform Boots</h3><p class="vl-pick-price">$119.99 USD <span>· as listed December 9, 2026</span></p></div>
+   <p class="vl-pick-note">A substantial silhouette with square toes, laces and buckle detailing. The foundation of a well-built alternative wardrobe.</p>
+   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Double Buckle Platform Boots at Rock N Doll (affiliate link)" href="https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Double Buckle Platform Boots product page (not an affiliate link)" href="https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
   </article>
- <article class="vl-pick" data-item="c001-06" data-status="provisional">
-   <div class="vl-ph vl-ph-thumb" style="aspect-ratio:1000 / 1500" role="img" aria-label="Photo placeholder for the Black Gothic Lace Corset Top with Silver-Tone Fasteners; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div>
-   <div class="vl-pick-head"><span class="vl-pick-label">HARD N HEAVY <i>/ CORSET TOP</i></span><h3>Black Gothic Lace Corset Top with Silver-Tone Fasteners</h3><p class="vl-pick-price">$61.00 USD <span>· as listed December 9, 2026</span></p></div>
-   <p class="vl-pick-note">Black lace and silver-tone fasteners. Wear it with wide-leg trousers or a long skirt.</p>
-   <p class="vl-pick-links"><a class="vl-shop" aria-label="Shop Hard N Heavy through our affiliate link (store front page)" href="https://hardnheavy.style/VICE_CITYSINNER" target="_blank" rel="sponsored noopener noreferrer">SHOP HARD N HEAVY <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" aria-label="View the Black Gothic Lace Corset Top with Silver-Tone Fasteners product page (not an affiliate link)" href="https://hardnheavy.style/products/black-gothic-lace-corset-top-with-silver-tone-fasteners" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+ <article class="vl-pick" data-item="c001-06" data-merchant="Hard N Heavy" data-image-src="" data-affiliate-url="https://hardnheavy.style/VICE_CITYSINNER">
+   <figure class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><div class="vl-ph" role="img" aria-label="Photo placeholder for Black Gothic Lace Corset Top; product photography pending merchant permission"><span>Product photo<br>pending permission</span></div></figure>
+   <div class="vl-pick-head"><span class="vl-pick-label">HARD N HEAVY <i>/ CORSET TOP</i></span><h3>Black Gothic Lace Corset Top</h3><p class="vl-pick-price">$61.00 USD <span>· as listed December 9, 2026</span></p></div>
+   <p class="vl-pick-note">Romantic lace meets industrial fasteners. Style it with tailored trousers or a long black skirt.</p>
+   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Black Gothic Lace Corset Top at Hard N Heavy (affiliate link)" href="https://hardnheavy.style/VICE_CITYSINNER" target="_blank" rel="sponsored noopener noreferrer">SHOP HARD N HEAVY <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Black Gothic Lace Corset Top product page (not an affiliate link)" href="https://hardnheavy.style/products/black-gothic-lace-corset-top-with-silver-tone-fasteners" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
   </article>
  </div>
- <div class="vl-note"><strong>REVIEW DRAFT:</strong> Product notes are provisional. Prices and stock were checked on the merchant sites on December 9, 2026 and can change. Shop links go to each store through our affiliate link; product-page links are ordinary links and earn nothing.</div>
+ <div class="vl-note">Prices and availability were checked on the merchants' sites on December 9, 2026 and can change. Shop links go to each store through our affiliate link; product-page links are ordinary links and earn nothing.</div>
 </section>
 <section class="vl-shops" id="the-shops" aria-labelledby="vice-shops-heading">
  <div class="vl-shops-intro"><span class="vl-eyebrow">THE MERCHANT DIRECTORY / CURRENT PARTNERS</span><h2 id="vice-shops-heading">THE SHOPS.</h2></div>

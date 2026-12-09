@@ -188,7 +188,7 @@
 .vl-title h2{font:800 clamp(2.1rem,3.5vw,4.3rem)/.98 Georgia,serif!important;letter-spacing:-.052em!important;text-transform:uppercase!important;margin:8px 0 0!important;color:#2b1e27!important}
 .vl-title p{font:italic 700 clamp(1.07rem,1.4vw,1.45rem)/1.42 Georgia,serif!important;margin:0 0 5px!important;color:#58424a!important}
 .vl-top{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);border-bottom:1px solid #aa9279}
-.vl-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,290px);gap:28px;align-items:center;padding:25px 26px 26px 0;border-right:1px solid #99816a}
+.vl-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,400px);gap:28px;align-items:start;padding:25px 26px 26px 0;border-right:1px solid #99816a}
 .vl-pick-label{display:block;font:800 11px/1.35 "Barlow Condensed",Arial,sans-serif;letter-spacing:.13em;color:var(--vl-label);margin:0 0 12px;text-transform:uppercase}
 .vl-pick-label i{font-style:normal;color:#786459}
 .vl-lead h3{font:800 clamp(1.7rem,2.6vw,2.85rem)/1.02 Georgia,serif!important;letter-spacing:-.04em!important;text-transform:uppercase!important;margin:0 0 14px!important;color:#291d25!important}
@@ -253,7 +253,7 @@
  .vl-side{grid-template-columns:1fr}
  .vl-side .vl-pick,.vl-side .vl-pick:last-child{padding:22px 0;border-right:0;border-bottom:1px solid #987d67}
  .vl-shops{grid-template-columns:1fr;gap:14px}
- .vl-lead{grid-template-columns:minmax(0,1fr) 210px}
+ .vl-lead{grid-template-columns:minmax(0,1fr) 250px}
 }
 @media(max-width:600px){
  .vl-closet{padding:21px 16px}
@@ -276,3 +276,49 @@
 /* Touch targets (CR003 mobile standard: links at least 44px tall) */
 .vice-list-page .vice-list-jump{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
 .vice-list-page .vice-list-bottom a{display:inline-flex;align-items:center;min-height:44px}
+
+/* ===== Creative Review 004 refinements ===== */
+/* Photo slot: figure holds the real aspect ratio; placeholder or <img> fills it */
+.vl-fig{margin:0;padding:0;width:100%;min-width:0;background:#dcc6a5;border:1px solid #9c7c68;box-shadow:inset 0 0 0 3px #e6d3b4,inset 0 0 0 4px #b39478;overflow:hidden}
+.vl-fig img{display:block;width:100%;height:100%;object-fit:cover}
+.vl-fig .vl-ph{height:100%;border:0;box-shadow:none;background:transparent repeating-linear-gradient(135deg,transparent 0 10px,#cfb793 10px 11px)}
+.vl-lead .vl-fig{max-width:400px;justify-self:end}
+/* Supporting pick: larger photo beside head + note, links full width */
+.vl-pick{--vl-thumb:168px;grid-template-columns:var(--vl-thumb) minmax(0,1fr);column-gap:18px}
+.vl-pick{grid-template-rows:auto 1fr auto}
+.vl-pick .vl-fig{grid-column:1;grid-row:1/3;align-self:start}
+.vl-pick .vl-pick-note{align-self:start}
+.vl-pick .vl-pick-note{grid-column:2;grid-row:2;margin:0!important}
+.vl-pick .vl-pick-head{grid-column:2;grid-row:1}
+.vl-pick .vl-pick-links{grid-row:3}
+/* Department artwork slot */
+.vice-list-hero-art .vl-dept-art{position:absolute;inset:0;z-index:2;width:100%;height:100%;object-fit:cover;display:block}
+.vice-list-hero-art.has-art .vice-list-art-frame,.vice-list-hero-art.has-art .vl-flower{display:none}
+@media(max-width:1100px){.vl-pick{--vl-thumb:150px}}
+@media(max-width:860px){.vl-pick{--vl-thumb:176px}.vl-pick .vl-pick-note{grid-row:2}}
+@media(max-width:600px){
+ .vl-pick,.vl-row .vl-pick,.vl-side .vl-pick{--vl-thumb:132px;column-gap:14px}
+ .vl-pick .vl-pick-note{grid-column:1/-1;grid-row:auto;margin-top:12px!important}
+ .vl-pick .vl-pick-links{grid-row:auto}
+ .vl-lead .vl-fig{max-width:min(58%,230px);justify-self:start;order:-1}
+ .vl-pick{grid-template-rows:none}
+ /* tighter mobile introduction */
+ .vice-list-topline{padding:7px 0}
+ .vice-list-page .vice-list-hero{gap:8px;margin:8px 0}
+ .vice-list-page .vice-list-hero-copy{padding:20px 17px 20px}
+ .vice-list-page .vice-list-hero h1{font-size:clamp(3rem,13.5vw,4.4rem)!important;margin:6px 0 10px!important}
+ .vice-list-page .vice-list-rule{margin:6px 0 10px}
+ .vice-list-page .vice-list-hero-copy .vice-list-lead{font-size:1.15rem!important;margin:0 0 8px!important}
+ .vice-list-page .vice-list-hero-copy p{margin-bottom:10px}
+ .vice-list-page .vice-list-hero-art,.vice-list-page .vice-list-art-frame{min-height:0}
+ .vice-list-page .vice-list-art-frame{padding:16px 14px;justify-content:center}
+ .vice-list-page .vice-list-art-star{font-size:34px;margin:4px 0}
+ .vice-list-page .vice-list-art-frame strong{font-size:clamp(1.9rem,9vw,2.6rem);line-height:.95}
+ .vice-list-page .vice-list-art-stars{font-size:22px;margin:6px 0}
+ .vice-list-page .vice-list-art-foot{display:none}
+ .vl-flower{width:36%}
+}
+@media(max-width:380px){.vl-pick,.vl-row .vl-pick,.vl-side .vl-pick{--vl-thumb:112px;column-gap:12px}}
+@media(min-width:861px){.vl-lead{align-items:stretch}.vl-lead-copy{display:flex;flex-direction:column}.vl-lead-copy .vl-pick-links{margin-top:auto!important}.vl-lead .vl-fig{align-self:start}}
+@media(min-width:861px){.vl-lead h3{font-size:clamp(2rem,3.1vw,3.4rem)!important;line-height:1}.vl-lead-deck{font-size:clamp(1.2rem,1.55vw,1.6rem)!important}.vl-lead-copy .vl-pick-price{font-size:17px!important}}
+@media(max-width:600px){.vl-note{font-size:16px}}
