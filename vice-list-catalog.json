@@ -1,0 +1,125 @@
+{
+  "name": "The Vice List",
+  "collection": {
+    "id": "001",
+    "title": "Dressed to Disturb",
+    "department": "The Closet",
+    "status": "draft for review (feature/vice-list-editorial-v2); not approved for production"
+  },
+  "promotional_hold": true,
+  "rules": [
+    "Fashion merchants limited to Vampire Freaks, Hard N Heavy, Rock N Doll",
+    "Merchant tracking URLs copied exactly from affiliate-list.json; no invented deep links or params",
+    "A product URL is not an affiliate link unless product-level tracking is verified",
+    "No product photos republished or hotlinked without clear authorization",
+    "No claim the editor owns or wore any item"
+  ],
+  "merchant_checks": [
+    {
+      "merchant": "Hard N Heavy",
+      "claim": "10% off via VICE_CITYSINNER",
+      "verified": true,
+      "method": "Followed https://hardnheavy.style/VICE_CITYSINNER (301 to /discount/VICE_CITYSINNER?dt_id=3562575), added one in-stock item to an anonymous cart: Shopify cart applied discount_code VICE_CITYSINNER, percentage 10.0, target all line items (6100 to 5490 cents USD).",
+      "date_checked": "2026-12-09",
+      "caveat": "Expiry, minimums and exclusions not visible; recheck before any promotion."
+    }
+  ],
+  "items": [
+    {
+      "id": "c001-01",
+      "merchant": "Vampire Freaks",
+      "product_name": "Crimson Manor Gothic Gown",
+      "piece": "Gown",
+      "product_url": "https://vampirefreaks.com/products/crimson-manor-gothic-gown",
+      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "merchant_tracking_url": "https://vampirefreaks.com/?ref=qbkqmdko",
+      "price": "149.99",
+      "currency": "USD",
+      "availability": "In stock: 6/8 variants available (XS, S, M, L, XL, 2XL)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/gothdress_7d65a374-2187-483a-99cc-12b97c83695d.jpg",
+      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
+      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+    },
+    {
+      "id": "c001-02",
+      "merchant": "Vampire Freaks",
+      "product_name": "Black Throne Chained Harness",
+      "piece": "Harness",
+      "product_url": "https://vampirefreaks.com/products/black-throne-chained-harness",
+      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "merchant_tracking_url": "https://vampirefreaks.com/?ref=qbkqmdko",
+      "price": "79.99",
+      "currency": "USD",
+      "availability": "In stock: 2/2 variants available (XS-M, L-2XL)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/chaintop_b5c33dcc-60d2-4416-a885-81cbb537de12.jpg",
+      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
+      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+    },
+    {
+      "id": "c001-03",
+      "merchant": "Hard N Heavy",
+      "product_name": "Regal Wine Red Gothic Cloak with Faux Fur Collar and Trim",
+      "piece": "Cloak",
+      "product_url": "https://hardnheavy.style/products/regal-wine-red-gothic-cloak-with-faux-fur-collar-and-trim",
+      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "merchant_tracking_url": "https://hardnheavy.style/VICE_CITYSINNER",
+      "price": "242.00",
+      "currency": "USD",
+      "availability": "In stock: 1/1 variants available (Red / One Size)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/regal-wine-red-gothic-cloak-with-faux-fur-collar-and-trim-010.png",
+      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
+      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+    },
+    {
+      "id": "c001-04",
+      "merchant": "Hard N Heavy",
+      "product_name": "Black Gothic Lace Corset Top with Silver-Tone Fasteners",
+      "piece": "Corset top",
+      "product_url": "https://hardnheavy.style/products/black-gothic-lace-corset-top-with-silver-tone-fasteners",
+      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "merchant_tracking_url": "https://hardnheavy.style/VICE_CITYSINNER",
+      "price": "61.00",
+      "currency": "USD",
+      "availability": "In stock: 3/6 variants available (Black / L, Black / XL, Black / XXL)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/black-gothic-lace-corset-top-with-silver-tone-fasteners-008.png",
+      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
+      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+    },
+    {
+      "id": "c001-05",
+      "merchant": "Rock N Doll",
+      "product_name": "Gothic 90's Goth PU Leather Lace Patchwork Zipper Mini Dress",
+      "piece": "Mini dress",
+      "product_url": "https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress",
+      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "merchant_tracking_url": "https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx",
+      "price": "59.99",
+      "currency": "USD",
+      "availability": "In stock: 6/6 variants available (black / S, black / M, black / L, black / XL, black / XXL, black / XXXL)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/S276fe99578d14acaa6144edd45ab43eeU.webp",
+      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
+      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+    },
+    {
+      "id": "c001-06",
+      "merchant": "Rock N Doll",
+      "product_name": "Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots",
+      "piece": "Platform boots",
+      "product_url": "https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots",
+      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "merchant_tracking_url": "https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx",
+      "price": "119.99",
+      "currency": "USD",
+      "availability": "In stock: 20/20 variants available (Patent Leather / 35, Patent Leather / 36, Patent Leather / 37, Patent Leather / 38, Patent Leather / 39, Patent Leather / 40, Patent Leather / 41, Patent Leather / 42…)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/Sad098c8de8fb46a59024f6813382a3a4C.webp",
+      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
+      "blurb_status": "PROVISIONAL, pending Corvus / Satanica Lux review"
+    }
+  ]
+}
