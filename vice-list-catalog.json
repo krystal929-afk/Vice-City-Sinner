@@ -4,8 +4,9 @@
     "id": "001",
     "title": "Dressed to Disturb",
     "department": "The Closet",
-    "status": "draft for review (feature/vice-list-editorial-v2); not approved for production",
-    "deck": "For the beautifully overdressed, the nocturnal and those who consider black a neutral."
+    "status": "draft for review (feature/vice-list-editorial-v2, PR #54); not approved for production",
+    "deck": "For the beautifully overdressed, the nocturnal and those who consider black a neutral.",
+    "hero_item": "c001-01"
   },
   "promotional_hold": true,
   "rules": [
@@ -29,99 +30,129 @@
   "items": [
     {
       "id": "c001-01",
+      "slot": "hero",
       "merchant": "Vampire Freaks",
-      "product_name": "Crimson Manor Gothic Gown",
-      "piece": "Gown",
-      "product_url": "https://vampirefreaks.com/products/crimson-manor-gothic-gown",
-      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
-      "merchant_tracking_url": "https://vampirefreaks.com/?ref=qbkqmdko",
-      "price": "149.99",
-      "currency": "USD",
-      "availability": "In stock: 6/8 variants available (XS, S, M, L, XL, 2XL)",
-      "date_checked": "2026-12-09",
-      "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/gothdress_7d65a374-2187-483a-99cc-12b97c83695d.jpg",
-      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
-    },
-    {
-      "id": "c001-02",
-      "merchant": "Vampire Freaks",
-      "product_name": "Black Throne Chained Harness",
       "piece": "Harness",
+      "product_name": "Black Throne Chained Harness",
       "product_url": "https://vampirefreaks.com/products/black-throne-chained-harness",
-      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "product_url_tracking": "untracked: plain product URL, labeled non-affiliate on page. Product-level link must come from the merchant dashboard generator (see tracking report).",
       "merchant_tracking_url": "https://vampirefreaks.com/?ref=qbkqmdko",
+      "affiliate_platform": "GoAffPro (script loaded for vampirefreaksstore.myshopify.com); merchant-level link uses ?ref=",
       "price": "79.99",
       "currency": "USD",
+      "sale_price": null,
       "availability": "In stock: 2/2 variants available (XS-M, L-2XL)",
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/chaintop_b5c33dcc-60d2-4416-a885-81cbb537de12.jpg",
-      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
+      "image_aspect": "1000x1500",
+      "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
+      "blurb": "A chain harness that works over a plain tee or a slip dress. One piece, and the whole outfit changes.",
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
     },
     {
-      "id": "c001-03",
-      "merchant": "Hard N Heavy",
-      "product_name": "Regal Wine Red Gothic Cloak with Faux Fur Collar and Trim",
-      "piece": "Cloak",
-      "product_url": "https://hardnheavy.style/products/regal-wine-red-gothic-cloak-with-faux-fur-collar-and-trim",
-      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
-      "merchant_tracking_url": "https://hardnheavy.style/VICE_CITYSINNER",
-      "price": "242.00",
-      "currency": "USD",
-      "availability": "In stock: 1/1 variants available (Red / One Size)",
-      "date_checked": "2026-12-09",
-      "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/regal-wine-red-gothic-cloak-with-faux-fur-collar-and-trim-010.png",
-      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
-    },
-    {
-      "id": "c001-04",
-      "merchant": "Hard N Heavy",
-      "product_name": "Black Gothic Lace Corset Top with Silver-Tone Fasteners",
-      "piece": "Corset top",
-      "product_url": "https://hardnheavy.style/products/black-gothic-lace-corset-top-with-silver-tone-fasteners",
-      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
-      "merchant_tracking_url": "https://hardnheavy.style/VICE_CITYSINNER",
-      "price": "61.00",
-      "currency": "USD",
-      "availability": "In stock: 3/6 variants available (Black / L, Black / XL, Black / XXL)",
-      "date_checked": "2026-12-09",
-      "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/black-gothic-lace-corset-top-with-silver-tone-fasteners-008.png",
-      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
-    },
-    {
-      "id": "c001-05",
+      "id": "c001-02",
+      "slot": "look-02",
       "merchant": "Rock N Doll",
-      "product_name": "Gothic 90's Goth PU Leather Lace Patchwork Zipper Mini Dress",
       "piece": "Mini dress",
+      "product_name": "Gothic 90's Goth PU Leather Lace Patchwork Zipper Mini Dress",
       "product_url": "https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress",
-      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "product_url_tracking": "untracked: plain product URL, labeled non-affiliate on page. Product-level link must come from the merchant dashboard generator (see tracking report).",
       "merchant_tracking_url": "https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx",
+      "affiliate_platform": "UpPromote (Secomapp); merchant-level link uses ?sca_ref=",
       "price": "59.99",
       "currency": "USD",
+      "sale_price": null,
       "availability": "In stock: 6/6 variants available (black / S, black / M, black / L, black / XL, black / XXL, black / XXXL)",
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/S276fe99578d14acaa6144edd45ab43eeU.webp",
-      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
+      "image_aspect": "1024x1024",
+      "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
+      "blurb": "Faux leather and lace in one mini dress, zipped up the front. Clubwear that still works with boots and a jacket.",
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
     },
     {
-      "id": "c001-06",
+      "id": "c001-03",
+      "slot": "look-03",
+      "merchant": "Hard N Heavy",
+      "piece": "Bracelet",
+      "product_name": "Spike-Adorned Metal Bracelet - Fashion Accessory",
+      "product_url": "https://hardnheavy.style/products/spike-adorned-metal-bracelet-fashion-accessory",
+      "product_url_tracking": "untracked: plain product URL, labeled non-affiliate on page. Product-level link must come from the merchant dashboard generator (see tracking report).",
+      "merchant_tracking_url": "https://hardnheavy.style/VICE_CITYSINNER",
+      "affiliate_platform": "GoAffPro (portal https://hardnheavy.goaffpro.com); merchant-level link is a Shopify discount redirect /VICE_CITYSINNER -> /discount/VICE_CITYSINNER?dt_id=3562575 (coupon-code attribution)",
+      "price": "43.00",
+      "currency": "USD",
+      "sale_price": null,
+      "availability": "In stock: 2/2 variants available (Silver / One Size (female), Silver / One Size (male))",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/spike-adorned-metal-bracelet-fashion-accessory-008.png",
+      "image_aspect": "1000x1500",
+      "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
+      "blurb": "A spiked metal cuff and the easiest way into the collection. Simple to wear every day.",
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+    },
+    {
+      "id": "c001-04",
+      "slot": "look-04",
+      "merchant": "Vampire Freaks",
+      "piece": "Gown",
+      "product_name": "Crimson Manor Gothic Gown",
+      "product_url": "https://vampirefreaks.com/products/crimson-manor-gothic-gown",
+      "product_url_tracking": "untracked: plain product URL, labeled non-affiliate on page. Product-level link must come from the merchant dashboard generator (see tracking report).",
+      "merchant_tracking_url": "https://vampirefreaks.com/?ref=qbkqmdko",
+      "affiliate_platform": "GoAffPro (script loaded for vampirefreaksstore.myshopify.com); merchant-level link uses ?ref=",
+      "price": "149.99",
+      "currency": "USD",
+      "sale_price": null,
+      "availability": "In stock: 6/8 variants available (XS, S, M, L, XL, 2XL)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/gothdress_7d65a374-2187-483a-99cc-12b97c83695d.jpg",
+      "image_aspect": "1000x1500",
+      "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
+      "blurb": "The collection's one formal piece: a full-length gown for the nights that call for one.",
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+    },
+    {
+      "id": "c001-05",
+      "slot": "look-05",
       "merchant": "Rock N Doll",
-      "product_name": "Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots",
       "piece": "Platform boots",
+      "product_name": "Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots",
       "product_url": "https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots",
-      "product_url_tracking": "untracked (plain product URL; product-level affiliate tracking not verified)",
+      "product_url_tracking": "untracked: plain product URL, labeled non-affiliate on page. Product-level link must come from the merchant dashboard generator (see tracking report).",
       "merchant_tracking_url": "https://rockndollstore.com?sca_ref=12452568.Ie44fIAcCjGx",
+      "affiliate_platform": "UpPromote (Secomapp); merchant-level link uses ?sca_ref=",
       "price": "119.99",
       "currency": "USD",
+      "sale_price": null,
       "availability": "In stock: 20/20 variants available (Patent Leather / 35, Patent Leather / 36, Patent Leather / 37, Patent Leather / 38, Patent Leather / 39, Patent Leather / 40, Patent Leather / 41, Patent Leather / 42…)",
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/Sad098c8de8fb46a59024f6813382a3a4C.webp",
-      "image_rights": "NOT CLEARED. Merchant product photo; no license to republish. Neutral placeholder used on page; image not hotlinked.",
-      "blurb_status": "PROVISIONAL (written by GB, not supplied by the editor), pending Corvus / Satanica Lux review"
+      "image_aspect": "810x810",
+      "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
+      "blurb": "Square-toe platforms with laces and double buckles. They anchor everything else here.",
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+    },
+    {
+      "id": "c001-06",
+      "slot": "look-06",
+      "merchant": "Hard N Heavy",
+      "piece": "Corset top",
+      "product_name": "Black Gothic Lace Corset Top with Silver-Tone Fasteners",
+      "product_url": "https://hardnheavy.style/products/black-gothic-lace-corset-top-with-silver-tone-fasteners",
+      "product_url_tracking": "untracked: plain product URL, labeled non-affiliate on page. Product-level link must come from the merchant dashboard generator (see tracking report).",
+      "merchant_tracking_url": "https://hardnheavy.style/VICE_CITYSINNER",
+      "affiliate_platform": "GoAffPro (portal https://hardnheavy.goaffpro.com); merchant-level link is a Shopify discount redirect /VICE_CITYSINNER -> /discount/VICE_CITYSINNER?dt_id=3562575 (coupon-code attribution)",
+      "price": "61.00",
+      "currency": "USD",
+      "sale_price": null,
+      "availability": "In stock: 3/6 variants available (Black / L, Black / XL, Black / XXL)",
+      "date_checked": "2026-12-09",
+      "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/black-gothic-lace-corset-top-with-silver-tone-fasteners-008.png",
+      "image_aspect": "1000x1500",
+      "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
+      "blurb": "Black lace and silver-tone fasteners. Wear it with wide-leg trousers or a long skirt.",
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
     }
   ],
   "departments": [
@@ -135,37 +166,59 @@
       "order": 2,
       "name": "The Vanity",
       "scope": "Beauty, makeup and fragrance.",
-      "state": "internal preview, no products"
+      "state": "unpublished (architecture only; removed from links.html markup per Creative Review 002)"
     },
     {
       "order": 3,
       "name": "The Cabinet of Curiosities",
       "scope": "Oddities, art and collectibles.",
-      "state": "internal preview, no products"
+      "state": "unpublished (architecture only; removed from links.html markup per Creative Review 002)"
     },
     {
       "order": 4,
       "name": "Creature Comforts",
       "scope": "Dark interiors and unconventional home decor.",
-      "state": "internal preview, no products"
+      "state": "unpublished (architecture only; removed from links.html markup per Creative Review 002)"
     },
     {
       "order": 5,
       "name": "Guilty Pleasures",
       "scope": "Luxuries, indulgences and little obsessions.",
-      "state": "internal preview, no products"
+      "state": "unpublished (architecture only; removed from links.html markup per Creative Review 002)"
     },
     {
       "order": 6,
       "name": "Shop Small",
       "scope": "Independent artists, makers and businesses, subject to the fashion restriction.",
-      "state": "internal preview, no products"
+      "state": "unpublished (architecture only; removed from links.html markup per Creative Review 002)"
     },
     {
       "order": 7,
       "name": "The Editor's Obsessions",
       "scope": "Rotating selection across categories, always honoring the fashion restriction.",
-      "state": "internal preview, no selection"
+      "state": "unpublished (architecture only; removed from links.html markup per Creative Review 002)"
     }
+  ],
+  "investigated_not_included": [
+    {
+      "merchant": "Vampire Freaks",
+      "product_name": "Elvira Sunglasses",
+      "product_url": "https://vampirefreaks.com/products/elvira-sunglasses",
+      "price": "19.99",
+      "currency": "USD",
+      "availability": "SOLD OUT (0/1 variants)",
+      "date_checked": "2026-12-09",
+      "decision": "Excluded: real product but not in stock. Gown and harness retained."
+    },
+    {
+      "merchant": "Hard N Heavy",
+      "product_name": "Regal Wine Red Gothic Cloak with Faux Fur Collar and Trim",
+      "price": "242.00",
+      "currency": "USD",
+      "decision": "Removed per Corvus Creative Review 002 (price); replaced by Spike-Adorned Metal Bracelet ($43)."
+    }
+  ],
+  "departments_public": [
+    "The Closet"
   ]
 }
