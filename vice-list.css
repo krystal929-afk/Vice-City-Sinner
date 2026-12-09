@@ -166,75 +166,113 @@
  .vice-list-bottom{display:block}
  .vice-list-bottom a{display:inline-block;margin-top:19px}
 }
-/* Vice List 2.0 (Creative Review 002): disclosure strip, Collection 001 editorial spread, compact shops directory.
-   Uses existing tokens (--vl-*) and shared font variables (--masthead, --serif, --sans). */
-.vl-flag{display:inline-block;background:var(--vl-wine);color:#f6e3c9;font:800 9px/1.2 var(--sans,"Barlow Condensed"),Arial,sans-serif;letter-spacing:.12em;padding:3px 6px;vertical-align:2px;font-style:normal}
-.vl-disclosure-strip{margin:0 0 10px;padding:14px 18px;border-block:1px solid #9c796b;background:#120d12}
-.vl-disclosure-strip p{margin:0;font:14px/1.5 var(--serif,Georgia),serif;color:#e6ccb8}
-.vl-disclosure-strip strong{color:#f2dcc0;font-family:var(--sans,"Barlow Condensed"),Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;font-size:12px;margin-right:4px}
-/* Collection: black spread, ivory type, restrained wine */
-.vice-list-closet{background:#0b090c;color:#f0dcc3;border:1px solid #6e5550;padding:clamp(22px,3.6vw,52px)}
-.vice-list-closet .vice-list-section-caption{color:#c78798;border-color:#6e5550}
-.vl-coll-head{padding-bottom:clamp(18px,3vw,34px);border-bottom:1px solid #6e5550;margin-bottom:clamp(20px,3vw,36px)}
-.vl-coll-head h2{margin:clamp(16px,2.4vw,28px) 0 10px!important;font:400 clamp(3rem,8.2vw,8.6rem)/.9 var(--masthead,"Bodoni Moda"),Didot,serif!important;letter-spacing:-.035em!important;color:#f3e2c9!important;text-transform:none!important}
-.vl-coll-head h2 em{font-style:italic;color:#c78798}
-.vl-coll-deck{max-width:640px;margin:0;font:italic 400 clamp(1.1rem,1.6vw,1.45rem)/1.45 var(--serif,Georgia),serif;color:#d9bfae}
-.vl-ed-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(18px,2.4vw,34px);align-items:start}
-.vl-ed-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(14px,1.8vw,24px);align-items:start}
-.vl-ed-side .vl-look:first-child{grid-column:1/3}
-.vl-ed-side .vl-look:last-child{grid-column:1/2}
-.vl-ed-row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:clamp(18px,2.4vw,34px);align-items:start;margin-top:clamp(26px,3.6vw,52px);padding-top:clamp(22px,3vw,40px);border-top:1px solid #3d2f30}
-.vl-ed-row .vl-look-b{margin-top:clamp(30px,6vw,90px)}
-.vl-look{min-width:0}
-.vl-look-ph{position:relative;display:flex;align-items:flex-end;width:100%;background:repeating-linear-gradient(135deg,#1c1419 0 16px,#171015 16px 32px);border:1px solid #4a3a3c}
-.vl-look-no{position:absolute;top:10px;left:12px;font:400 clamp(1.6rem,2.6vw,2.6rem)/1 var(--masthead,"Bodoni Moda"),serif;color:#c78798}
-.vl-look-ph-label{display:block;width:100%;padding:8px 10px;font:700 10px/1.3 var(--sans,"Barlow Condensed"),Arial,sans-serif;letter-spacing:.16em;color:#a98d86;background:rgba(10,8,10,.7);text-align:center}
-.vl-look-hero .vl-look-no{font-size:clamp(3rem,5vw,5rem)}
-.vl-look-cap{padding:14px 0 0}
-.vl-look-kicker{display:block;font:700 10px/1.3 var(--sans,"Barlow Condensed"),Arial,sans-serif;letter-spacing:.16em;color:#c78798}
-.vl-look-cap h3{margin:7px 0 8px!important;font:600 clamp(1.05rem,1.4vw,1.3rem)/1.2 var(--serif,Georgia),serif!important;color:#f3e2c9!important;letter-spacing:-.01em}
-.vl-look-hero .vl-look-cap h3{font:400 clamp(1.6rem,2.6vw,2.5rem)/1.08 var(--masthead,"Bodoni Moda"),serif!important;letter-spacing:-.02em}
-.vl-look-blurb{margin:0 0 9px;font:15px/1.5 var(--serif,Georgia),serif;color:#dcc6b4}
-.vl-look-hero .vl-look-blurb{font-size:17px;max-width:520px}
-.vl-look-price{margin:0 0 10px;font:600 14px/1.3 var(--serif,Georgia),serif;color:#f0dcc3}
-.vl-look-price span{font-weight:400;font-style:italic;color:#a98d86;margin-left:6px}
-.vl-look-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0}
-.vice-list-page .vl-look-shop{display:inline-flex;gap:8px;align-items:center;min-height:40px;padding:9px 14px;border:1px solid #c78798;color:#f6e3c9!important;font:800 11px/1.2 var(--sans,"Barlow Condensed"),Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
-.vice-list-page .vl-look-shop:hover,.vice-list-page .vl-look-shop:focus-visible{background:var(--vl-wine);text-decoration:none}
-.vice-list-page .vl-look-product{display:inline-block;padding:6px 0;font:italic 13px/1.3 var(--serif,Georgia),serif;color:#cdb2a3!important;text-decoration:underline;text-underline-offset:3px}
-.vice-list-page a:focus-visible{outline:2px solid #e3a9b6;outline-offset:3px}
-.vl-closet-note{margin:clamp(24px,3vw,40px) 0 0;padding-top:16px;border-top:1px solid #3d2f30;font:italic 14px/1.5 var(--serif,Georgia),serif;color:#b89e92}
-/* The Shops: compact directory */
-.vl-shops-compact{margin-top:10px;padding:clamp(20px,3vw,36px)!important}
-.vl-shops-title{margin:16px 0 6px!important;font:400 clamp(2rem,3.6vw,3.4rem)/1 var(--masthead,"Bodoni Moda"),serif!important;color:#271c24!important;letter-spacing:-.03em!important}
-.vl-shop-list{list-style:none;margin:0;padding:0;border-top:3px double #937762}
-.vl-shop-list li{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid #b39a81}
-.vl-shop-list li div{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);column-gap:22px;row-gap:3px;min-width:0}
-.vl-shop-list strong{grid-row:1/3;font:800 clamp(1.15rem,1.6vw,1.5rem)/1.1 var(--serif,Georgia),serif;color:#271d22;text-transform:uppercase;letter-spacing:-.02em}
-.vl-shop-list li div span{font:15px/1.45 var(--serif,Georgia),serif;color:#352b2e}
-.vl-shop-list em{font:italic 13px/1.4 var(--serif,Georgia),serif;color:#6d4553}
-.vice-list-page .vl-shop-list a{flex:none;display:inline-flex;gap:8px;align-items:center;min-height:42px;padding:10px 16px;background:#1a1218;color:#f4e1c6!important;font:800 11px/1.2 var(--sans,"Barlow Condensed"),Arial,sans-serif;letter-spacing:.14em}
-.vice-list-page .vl-shop-list a:hover,.vice-list-page .vl-shop-list a:focus-visible{background:var(--vl-wine);text-decoration:none}
+/* Vice List 2.0 / Creative Review 003: newspaper supplement.
+   Values are taken from the live approved theme: strange-desk.css (--sd-*), themes/vice-city-gazette.css (--v3-*),
+   brand-identity.css. Scoped to links.html (.vice-list-page). No global theme changes. */
+.vice-list-page{--vl-panel:#ebd9bb;--vl-note-ink:#6d4b53;--vl-link:#682d45;--vl-link-hover:#9e4b69;--vl-label:#85455a;--vl-hairline:#987f68;--vl-cream:#f0dfc6;--vl-plum:#21151e}
+/* Hibiscus ornaments on the existing art plate (same asset + treatment as the Strange Desk cover) */
+.vice-list-hero-art{position:relative;overflow:hidden}
+.vice-list-art-frame{position:relative;z-index:1}
+.vl-flower{position:absolute;z-index:0;pointer-events:none;width:44%;height:auto;opacity:.75;filter:sepia(.25) saturate(.8) brightness(.85)}
+.vl-flower-left{left:-3%;bottom:-1%}
+.vl-flower-right{right:-2%;top:0}
+/* Affiliate disclosure: parchment source-note */
+.vl-disclosure{margin:0 0 10px;padding:13px 18px;background:var(--vl-panel);border:1px solid #a68a6c;box-shadow:inset 0 0 0 3px #eee0c8,inset 0 0 0 4px #af9179}
+.vl-disclosure p{margin:0!important;font:15px/1.5 Georgia,serif!important;color:var(--vl-note-ink)!important}
+.vl-disclosure strong{font:800 11px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.13em;color:var(--vl-label);text-transform:uppercase;margin-right:4px}
+/* Collection panel (pattern: Strange Desk case file) */
+.vl-closet{background:var(--vl-panel);color:#281f22;border:1px solid #a68a6c;padding:clamp(21px,3vw,42px)}
+.vl-folio{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;font:700 11px/1.25 "Barlow Condensed",Arial,sans-serif;letter-spacing:.12em;color:#2c2128;border-top:2px solid #6d5452;border-bottom:3px double #6d5452;padding:8px 4px;margin:0 0 25px}
+.vl-eyebrow{display:block;font:800 11px/1.25 "Barlow Condensed",Arial,sans-serif;letter-spacing:.17em;color:#88475e;text-transform:uppercase}
+.vl-title{display:grid;grid-template-columns:1.45fr 1fr;gap:35px;align-items:end;border-bottom:1px solid #a18a70;padding-bottom:19px;margin-bottom:0}
+.vl-title h2{font:800 clamp(2.1rem,3.5vw,4.3rem)/.98 Georgia,serif!important;letter-spacing:-.052em!important;text-transform:uppercase!important;margin:8px 0 0!important;color:#2b1e27!important}
+.vl-title p{font:italic 700 clamp(1.07rem,1.4vw,1.45rem)/1.42 Georgia,serif!important;margin:0 0 5px!important;color:#58424a!important}
+.vl-top{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);border-bottom:1px solid #aa9279}
+.vl-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,290px);gap:28px;align-items:center;padding:25px 26px 26px 0;border-right:1px solid #99816a}
+.vl-pick-label{display:block;font:800 11px/1.35 "Barlow Condensed",Arial,sans-serif;letter-spacing:.13em;color:var(--vl-label);margin:0 0 12px;text-transform:uppercase}
+.vl-pick-label i{font-style:normal;color:#786459}
+.vl-lead h3{font:800 clamp(1.7rem,2.6vw,2.85rem)/1.02 Georgia,serif!important;letter-spacing:-.04em!important;text-transform:uppercase!important;margin:0 0 14px!important;color:#291d25!important}
+.vl-lead-deck{font:italic 700 clamp(1.12rem,1.38vw,1.4rem)/1.32 Georgia,serif!important;color:#2f2825!important;margin:0 0 12px!important}
+.vl-ornament{font:700 24px/1 Georgia,serif;text-align:center;color:#a85f72;margin:6px 0 12px}
+.vl-ornament::before,.vl-ornament::after{content:"";display:inline-block;width:28%;height:1px;background:#8d745e;vertical-align:middle;margin:0 10px}
+.vl-pick-price{font:700 16px/1.4 Georgia,serif!important;color:#291d25!important;margin:0 0 6px!important}
+.vl-pick-price span{font-weight:400;font-style:italic;font-size:14px;color:#6d4b53}
+/* Restrained text links (pattern: .oddity-report-source / .vcs-v3-cta) */
+.vl-pick-links{margin:8px 0 0!important;border-top:1px solid #987d68}
+.vice-list-page .vl-pick-links a{display:flex;align-items:center;min-height:44px;padding:6px 0;border-bottom:1px solid #c9b496;font:800 12px/1.35 "Barlow Condensed",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;color:var(--vl-link)!important}
+.vice-list-page .vl-pick-links a:last-child{border-bottom:0}
+.vice-list-page .vl-pick-links a:hover,.vice-list-page .vl-pick-links a:focus-visible{color:var(--vl-link-hover)!important}
+.vice-list-page .vl-pick-links .vl-prod{color:#5b4a4c!important;font-weight:700}
+.vl-link-note{font-weight:600;color:#786459;margin:0 4px;text-decoration:none;display:inline-block}
+.vice-list-page a:focus-visible{outline:2px solid #88475e;outline-offset:2px}
+/* Photo placeholders: review draft only, sized to the merchant photo ratio, never oversized */
+.vl-ph{display:flex;align-items:center;justify-content:center;text-align:center;width:100%;background:#dcc6a5 repeating-linear-gradient(135deg,transparent 0 10px,#cfb793 10px 11px);border:1px solid #9c7c68;box-shadow:inset 0 0 0 3px #e6d3b4,inset 0 0 0 4px #b39478}
+.vl-ph span{font:800 10px/1.35 "Barlow Condensed",Arial,sans-serif;letter-spacing:.14em;color:#6d4b53;text-transform:uppercase;padding:6px}
+.vl-ph-lead{max-width:290px;justify-self:end}
+.vl-side{display:flex;flex-direction:column}
+.vl-side .vl-pick{padding:25px 0 22px 24px;border-bottom:1px solid #aa9279}
+.vl-side .vl-pick:last-child{border-bottom:0}
+.vl-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:3px double #866b59}
+.vl-row .vl-pick{padding:25px 24px 24px;border-right:1px solid #99816a}
+.vl-row .vl-pick:first-child{padding-left:0}
+.vl-row .vl-pick:last-child{padding-right:0;border-right:0}
+.vl-pick{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:16px;align-content:start;min-width:0}
+.vl-pick .vl-ph-thumb{grid-column:1;grid-row:1/3;align-self:start}
+.vl-pick-head{grid-column:2;min-width:0}
+.vl-pick h3{font:800 clamp(1.1rem,1.35vw,1.4rem)/1.08 Georgia,serif!important;letter-spacing:-.03em!important;text-transform:uppercase!important;margin:0 0 8px!important;color:#291d25!important}
+.vl-pick .vl-pick-label{margin-bottom:8px}
+.vl-pick-note{grid-column:2;font:16px/1.5 Georgia,serif!important;color:#342a2c!important;margin:4px 0 0!important}
+.vl-pick .vl-pick-links{grid-column:1/-1;margin-top:14px!important}
+.vl-note{padding:15px 3px 0;font:14px/1.48 Georgia,serif;color:var(--vl-note-ink)}
+.vl-note strong{color:#5e2f43}
+/* The Shops: compact merchant directory, secondary (pattern: Strange Desk filing cabinet) */
+.vl-shops{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,2fr);gap:30px;align-items:start;margin:11px 0;padding:clamp(21px,3vw,36px);background:var(--vl-plum);border:2px double #a67b6b;color:var(--vl-cream)}
+.vl-shops .vl-eyebrow{color:#daa4a4}
+.vl-shops h2{font:800 clamp(2rem,3.2vw,3.4rem)/.98 Georgia,serif!important;letter-spacing:-.05em!important;margin:10px 0 0!important;color:#f2dcc0!important;text-transform:uppercase}
+.vl-shop-list{list-style:none;margin:0;padding:0;border-top:1px solid #8f6a68}
+.vl-shop-list li{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:12px 0;border-bottom:1px solid #8f6a68}
+.vl-shop-list li div{display:grid;grid-template-columns:minmax(130px,170px) minmax(0,1fr);column-gap:20px;row-gap:2px;min-width:0}
+.vl-shop-list strong{grid-row:1/3;font:800 1.15rem/1.15 Georgia,serif;color:#f2dcc0;text-transform:uppercase;letter-spacing:-.02em}
+.vl-shop-list li div span{font:15px/1.45 Georgia,serif;color:#e2c5b7}
+.vl-shop-list em{font:italic 14px/1.4 Georgia,serif;color:#cfa9a4}
+.vice-list-page .vl-shop-list a{flex:none;display:inline-flex;align-items:center;min-height:44px;font:800 12px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.12em;color:#edcfb5!important;text-decoration:underline;text-underline-offset:3px}
+.vice-list-page .vl-shop-list a:hover,.vice-list-page .vl-shop-list a:focus-visible{color:#fff1df!important}
 .vice-list-reading nav a small{display:block;font:700 10px/1.3 "Barlow Condensed",Arial,sans-serif;letter-spacing:.16em;color:#d4a0a7;margin-bottom:4px}
-@media(max-width:950px){
- .vl-ed-top{grid-template-columns:1fr}
- .vl-ed-side{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
- .vl-ed-side .vl-look:first-child,.vl-ed-side .vl-look:last-child{grid-column:auto}
- .vl-ed-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .vl-ed-row .vl-look-b{margin-top:0}
- .vl-ed-row .vl-look-c{grid-column:1/2}
+@media(max-width:1100px){
+ .vl-top{grid-template-columns:1fr}
+ .vl-lead{border-right:0;border-bottom:1px solid #aa9279;padding-right:0}
+ .vl-side{display:grid;grid-template-columns:1fr 1fr}
+ .vl-side .vl-pick{padding:22px 22px 22px 0;border-bottom:0;border-right:1px solid #99816a}
+ .vl-side .vl-pick:last-child{padding:22px 0 22px 22px;border-right:0}
+}
+@media(max-width:860px){
+ .vl-title{grid-template-columns:1fr;gap:12px}
+ .vl-row{grid-template-columns:1fr}
+ .vl-row .vl-pick,.vl-row .vl-pick:first-child,.vl-row .vl-pick:last-child{padding:22px 0;border-right:0;border-bottom:1px solid #987d67}
+ .vl-row .vl-pick:last-child{border-bottom:0}
+ .vl-side{grid-template-columns:1fr}
+ .vl-side .vl-pick,.vl-side .vl-pick:last-child{padding:22px 0;border-right:0;border-bottom:1px solid #987d67}
+ .vl-shops{grid-template-columns:1fr;gap:14px}
+ .vl-lead{grid-template-columns:minmax(0,1fr) 210px}
 }
 @media(max-width:600px){
- .vice-list-closet{padding:22px 16px}
- .vl-ed-side,.vl-ed-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
- .vl-ed-row .vl-look-a{grid-column:1/3}
- .vl-ed-row .vl-look-c{grid-column:auto}
- .vl-look-side .vl-look-cap h3,.vl-look-b .vl-look-cap h3,.vl-look-c .vl-look-cap h3{font-size:15px!important}
- .vl-look-side .vl-look-blurb,.vl-look-b .vl-look-blurb,.vl-look-c .vl-look-blurb{font-size:14px}
- .vl-look-links{flex-direction:column;align-items:flex-start}
- .vl-look-ph-label{font-size:9px;letter-spacing:.1em;padding:6px}
- .vl-shop-list li{flex-direction:column;align-items:stretch}
+ .vl-closet{padding:21px 16px}
+ .vl-folio{font-size:10px}
+ .vl-folio span:last-child{display:none}
+ .vl-title h2{font-size:2.2rem!important}
+ .vl-lead{grid-template-columns:1fr;gap:16px;padding:22px 0}
+ .vl-ph-lead{grid-row:1;justify-self:start;max-width:min(50%,180px)}
+ .vl-lead h3{font-size:1.75rem!important}
+ .vl-pick{grid-template-columns:76px minmax(0,1fr);column-gap:14px}
+ .vl-pick .vl-ph-thumb{grid-row:1}
+ .vl-pick-note{grid-column:1/-1;margin-top:12px!important}
+ .vl-ph span{font-size:9px;letter-spacing:.08em;padding:3px}
+ .vl-shops{padding:20px 16px}
+ .vl-shop-list li{flex-direction:column;align-items:flex-start;gap:2px}
  .vl-shop-list li div{grid-template-columns:1fr}
  .vl-shop-list strong{grid-row:auto}
- .vice-list-page .vl-shop-list a{justify-content:space-between}
+ .vl-disclosure{padding:12px 14px}
 }
+/* Touch targets (CR003 mobile standard: links at least 44px tall) */
+.vice-list-page .vice-list-jump{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+.vice-list-page .vice-list-bottom a{display:inline-flex;align-items:center;min-height:44px}

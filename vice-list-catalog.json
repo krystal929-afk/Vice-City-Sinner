@@ -6,7 +6,17 @@
     "department": "The Closet",
     "status": "draft for review (feature/vice-list-editorial-v2, PR #54); not approved for production",
     "deck": "For the beautifully overdressed, the nocturnal and those who consider black a neutral.",
-    "hero_item": "c001-01"
+    "layout": "lead pick + five supporting picks (no numbering, no badges); Creative Review 003 newspaper-supplement treatment",
+    "lead_item": "c001-01",
+    "lead_item_status": "provisional; lead choice needs owner approval",
+    "display_order": [
+      "c001-01",
+      "c001-02",
+      "c001-03",
+      "c001-04",
+      "c001-05",
+      "c001-06"
+    ]
   },
   "promotional_hold": true,
   "rules": [
@@ -30,7 +40,6 @@
   "items": [
     {
       "id": "c001-01",
-      "slot": "hero",
       "merchant": "Vampire Freaks",
       "piece": "Harness",
       "product_name": "Black Throne Chained Harness",
@@ -47,11 +56,13 @@
       "image_aspect": "1000x1500",
       "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
       "blurb": "A chain harness that works over a plain tee or a slip dress. One piece, and the whole outfit changes.",
-      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize",
+      "position": "lead",
+      "display_name": "Black Throne Chained Harness",
+      "recheck_note": "price and variant availability re-checked 2026-12-09 (Creative Review 003 pass); unchanged"
     },
     {
       "id": "c001-02",
-      "slot": "look-02",
       "merchant": "Rock N Doll",
       "piece": "Mini dress",
       "product_name": "Gothic 90's Goth PU Leather Lace Patchwork Zipper Mini Dress",
@@ -68,11 +79,13 @@
       "image_aspect": "1024x1024",
       "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
       "blurb": "Faux leather and lace in one mini dress, zipped up the front. Clubwear that still works with boots and a jacket.",
-      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize",
+      "position": "supporting",
+      "display_name": "Gothic 90's Goth PU Leather Lace Patchwork Zipper Mini Dress",
+      "recheck_note": "price and variant availability re-checked 2026-12-09 (Creative Review 003 pass); unchanged"
     },
     {
       "id": "c001-03",
-      "slot": "look-03",
       "merchant": "Hard N Heavy",
       "piece": "Bracelet",
       "product_name": "Spike-Adorned Metal Bracelet - Fashion Accessory",
@@ -89,11 +102,13 @@
       "image_aspect": "1000x1500",
       "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
       "blurb": "A spiked metal cuff and the easiest way into the collection. Simple to wear every day.",
-      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize",
+      "position": "supporting",
+      "display_name": "Spike-Adorned Metal Bracelet",
+      "recheck_note": "price and variant availability re-checked 2026-12-09 (Creative Review 003 pass); unchanged"
     },
     {
       "id": "c001-04",
-      "slot": "look-04",
       "merchant": "Vampire Freaks",
       "piece": "Gown",
       "product_name": "Crimson Manor Gothic Gown",
@@ -110,11 +125,13 @@
       "image_aspect": "1000x1500",
       "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
       "blurb": "The collection's one formal piece: a full-length gown for the nights that call for one.",
-      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize",
+      "position": "supporting",
+      "display_name": "Crimson Manor Gothic Gown",
+      "recheck_note": "price and variant availability re-checked 2026-12-09 (Creative Review 003 pass); unchanged"
     },
     {
       "id": "c001-05",
-      "slot": "look-05",
       "merchant": "Rock N Doll",
       "piece": "Platform boots",
       "product_name": "Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots",
@@ -131,11 +148,13 @@
       "image_aspect": "810x810",
       "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
       "blurb": "Square-toe platforms with laces and double buckles. They anchor everything else here.",
-      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize",
+      "position": "supporting",
+      "display_name": "Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots",
+      "recheck_note": "price and variant availability re-checked 2026-12-09 (Creative Review 003 pass); unchanged"
     },
     {
       "id": "c001-06",
-      "slot": "look-06",
       "merchant": "Hard N Heavy",
       "piece": "Corset top",
       "product_name": "Black Gothic Lace Corset Top with Silver-Tone Fasteners",
@@ -152,7 +171,10 @@
       "image_aspect": "1000x1500",
       "image_rights": "NOT CLEARED. Merchant product photo; no affiliate media asset confirmed. Neutral placeholder at real aspect ratio; not hotlinked.",
       "blurb": "Black lace and silver-tone fasteners. Wear it with wide-leg trousers or a long skirt.",
-      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize"
+      "blurb_status": "PROVISIONAL (GB draft), Corvus to finalize",
+      "position": "supporting",
+      "display_name": "Black Gothic Lace Corset Top with Silver-Tone Fasteners",
+      "recheck_note": "price and variant availability re-checked 2026-12-09 (Creative Review 003 pass); unchanged"
     }
   ],
   "departments": [
