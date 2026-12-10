@@ -21,9 +21,13 @@
     "publication_status": "NOT approved for publication; promotional hold active; Satanica Lux holds final publication authority",
     "intro_line": "Things we like. Things we'd wear. Things that deserve a little attention.",
     "department_artwork": {
-      "status": "default decorative hero panel in use",
-      "replacement": "original Vice List department artwork to be supplied by Corvus; not yet approved",
-      "slot": "links.html .vice-list-hero-art[data-art-slot=\"department-artwork\"] (see comment in markup)",
+      "status": "installed on draft PR #54 (CR005): owner-supplied original Vice List department artwork, Dec 10, 2026",
+      "file": "assets/vice-list/vice-list-hero.webp",
+      "file_details": "1024x1024 WebP, 230,444 bytes, converted from the owner-supplied 1254x1254 PNG (vice-list-hero-original.png, 3.0 MB); no crop, no edits",
+      "source": "owner-supplied original artwork (Satanica Lux), Dec 10, 2026",
+      "description": "Painted tropical noir scene: a woman with a red hibiscus holding a perfume atomizer, an Art Deco building under the moon, a boutique rack, and a skull with jewelry",
+      "slot": "links.html .vice-list-hero-art.has-art[data-art-slot=\"department-artwork\"] (img.vl-dept-art; see comment in markup)",
+      "loading": "eager (no loading=lazy), fetchpriority=high; above the fold on desktop",
       "held_assets_in_use": false
     }
   },
@@ -63,7 +67,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/chaintop_b5c33dcc-60d2-4416-a885-81cbb537de12.jpg",
       "image_aspect": "1000x1500",
-      "image_rights": "OWNER-APPROVED WITH CREDIT (Satanica Lux, Dec 10, 2026). Official merchant product photo from the merchant's own product page, downloaded to the repo (not hotlinked).",
+      "image_rights": "NO WRITTEN MERCHANT PERMISSION; owner-approved use with credit (Satanica Lux, Dec 10, 2026). Official merchant product photo downloaded to the repo (not hotlinked).",
       "position": "lead",
       "display_name": "Black Throne Chained Harness",
       "official_title": "Black Throne Chained Harness",
@@ -82,14 +86,21 @@
       "image_height": 1200,
       "image_dir": "assets/vice-list/collection-001/",
       "alt_text": "Black Throne Chained Harness, product photograph from Vampire Freaks",
-      "photo_permission_status": "OWNER-APPROVED: official merchant product photo, used with visible credit (Satanica Lux, Dec 10, 2026)",
+      "photo_permission_status": "NO WRITTEN MERCHANT PERMISSION. Used with owner approval (Satanica Lux, in chat, Dec 10, 2026) under the affiliate relationship, with visible credit.",
       "photo_permission_basis": "Official merchant product photo; owner-approved use with credit, Dec 10, 2026; affiliate relationship",
       "photo_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/chaintop_b5c33dcc-60d2-4416-a885-81cbb537de12.jpg?v=1793474855 (featured image in the Shopify product JSON https://vampirefreaks.com/products/black-throne-chained-harness.js)",
       "photo_retrieved": "2026-12-10",
       "photo_attribution": "Photo: Vampire Freaks",
       "publication_status": "NOT approved for publication",
       "photo_credit": "Photo: Vampire Freaks",
-      "photo_original": "1000x1500 JPEG"
+      "photo_original": "1000x1500 JPEG",
+      "photo_permission": {
+        "written_merchant_permission": "NONE",
+        "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
+        "merchant_terms": "GoAffPro Media Assets is empty. The operating agreement (https://aff.vampirefreaks.com/program-legal/terms) says Vampire Freaks \"may make available to you data, images… ('Content')\" and requires using Content in a way that does not infringe their rights. No explicit image license.",
+        "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
+        "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
+      }
     },
     {
       "id": "c001-02",
@@ -107,7 +118,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/S276fe99578d14acaa6144edd45ab43eeU.webp",
       "image_aspect": "1024x1024",
-      "image_rights": "OWNER-APPROVED WITH CREDIT (Satanica Lux, Dec 10, 2026). Official merchant product photo from the merchant's own product page, downloaded to the repo (not hotlinked).",
+      "image_rights": "NO WRITTEN MERCHANT PERMISSION; owner-approved use with credit (Satanica Lux, Dec 10, 2026). Official merchant product photo downloaded to the repo (not hotlinked).",
       "position": "supporting",
       "display_name": "Gothic 90's Lace Patchwork Mini Dress",
       "official_title": "Gothic 90's Goth PU Leather Lace Patchwork Zipper Mini Dress",
@@ -126,14 +137,21 @@
       "image_height": 1024,
       "image_dir": "assets/vice-list/collection-001/",
       "alt_text": "Gothic 90's Lace Patchwork Mini Dress, product photograph from Rock N Doll",
-      "photo_permission_status": "OWNER-APPROVED: official merchant product photo, used with visible credit (Satanica Lux, Dec 10, 2026)",
+      "photo_permission_status": "NO WRITTEN MERCHANT PERMISSION. Used with owner approval (Satanica Lux, in chat, Dec 10, 2026) under the affiliate relationship, with visible credit.",
       "photo_permission_basis": "Official merchant product photo; owner-approved use with credit, Dec 10, 2026; affiliate relationship",
       "photo_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/S276fe99578d14acaa6144edd45ab43eeU.webp?v=1795590060 (featured image in the Shopify product JSON https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress.js)",
       "photo_retrieved": "2026-12-10",
       "photo_attribution": "Photo: Rock N Doll",
       "publication_status": "NOT approved for publication",
       "photo_credit": "Photo: Rock N Doll",
-      "photo_original": "1024x1024"
+      "photo_original": "1024x1024",
+      "photo_permission": {
+        "written_merchant_permission": "NONE",
+        "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
+        "merchant_terms": "UpPromote Marketing Tools has 0 assets and the dashboard shows no image or content terms. Program terms: 10% of total referral sales per order.",
+        "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
+        "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
+      }
     },
     {
       "id": "c001-03",
@@ -151,7 +169,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/spike-adorned-metal-bracelet-fashion-accessory-008.png",
       "image_aspect": "1000x1500",
-      "image_rights": "OWNER-APPROVED WITH CREDIT (Satanica Lux, Dec 10, 2026). Official merchant product photo from the merchant's own product page, downloaded to the repo (not hotlinked).",
+      "image_rights": "NO WRITTEN MERCHANT PERMISSION; owner-approved use with credit (Satanica Lux, Dec 10, 2026). Official merchant product photo downloaded to the repo (not hotlinked).",
       "position": "supporting",
       "display_name": "Spike-Adorned Metal Bracelet",
       "official_title": "Spike-Adorned Metal Bracelet - Fashion Accessory",
@@ -170,14 +188,21 @@
       "image_height": 1200,
       "image_dir": "assets/vice-list/collection-001/",
       "alt_text": "Spike-Adorned Metal Bracelet, product photograph from Hard N Heavy",
-      "photo_permission_status": "OWNER-APPROVED: official merchant product photo, used with visible credit (Satanica Lux, Dec 10, 2026)",
+      "photo_permission_status": "NO WRITTEN MERCHANT PERMISSION. Used with owner approval (Satanica Lux, in chat, Dec 10, 2026) under the affiliate relationship, with visible credit.",
       "photo_permission_basis": "Official merchant product photo; owner-approved use with credit, Dec 10, 2026; affiliate relationship",
       "photo_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/spike-adorned-metal-bracelet-fashion-accessory-008.png?v=1726741128 (featured image in the Shopify product JSON https://hardnheavy.style/products/spike-adorned-metal-bracelet-fashion-accessory.js)",
       "photo_retrieved": "2026-12-10",
       "photo_attribution": "Photo: HARD'N'HEAVY",
       "publication_status": "NOT approved for publication",
       "photo_credit": "Photo: HARD'N'HEAVY",
-      "photo_original": "1000x1500 PNG"
+      "photo_original": "1000x1500 PNG",
+      "photo_permission": {
+        "written_merchant_permission": "NONE",
+        "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
+        "merchant_terms": "Affiliate dashboard not yet accessed; image terms unknown.",
+        "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
+        "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
+      }
     },
     {
       "id": "c001-04",
@@ -195,7 +220,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/gothdress_7d65a374-2187-483a-99cc-12b97c83695d.jpg",
       "image_aspect": "1000x1500",
-      "image_rights": "OWNER-APPROVED WITH CREDIT (Satanica Lux, Dec 10, 2026). Official merchant product photo from the merchant's own product page, downloaded to the repo (not hotlinked).",
+      "image_rights": "NO WRITTEN MERCHANT PERMISSION; owner-approved use with credit (Satanica Lux, Dec 10, 2026). Official merchant product photo downloaded to the repo (not hotlinked).",
       "position": "supporting",
       "display_name": "Crimson Manor Gothic Gown",
       "official_title": "Crimson Manor Gothic Gown",
@@ -214,14 +239,21 @@
       "image_height": 1200,
       "image_dir": "assets/vice-list/collection-001/",
       "alt_text": "Crimson Manor Gothic Gown, product photograph from Vampire Freaks",
-      "photo_permission_status": "OWNER-APPROVED: official merchant product photo, used with visible credit (Satanica Lux, Dec 10, 2026)",
+      "photo_permission_status": "NO WRITTEN MERCHANT PERMISSION. Used with owner approval (Satanica Lux, in chat, Dec 10, 2026) under the affiliate relationship, with visible credit.",
       "photo_permission_basis": "Official merchant product photo; owner-approved use with credit, Dec 10, 2026; affiliate relationship",
       "photo_source": "https://cdn.shopify.com/s/files/1/2637/0296/files/gothdress_7d65a374-2187-483a-99cc-12b97c83695d.jpg?v=1793300956 (featured image in the Shopify product JSON https://vampirefreaks.com/products/crimson-manor-gothic-gown.js)",
       "photo_retrieved": "2026-12-10",
       "photo_attribution": "Photo: Vampire Freaks",
       "publication_status": "NOT approved for publication",
       "photo_credit": "Photo: Vampire Freaks",
-      "photo_original": "1000x1500 JPEG"
+      "photo_original": "1000x1500 JPEG",
+      "photo_permission": {
+        "written_merchant_permission": "NONE",
+        "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
+        "merchant_terms": "GoAffPro Media Assets is empty. The operating agreement (https://aff.vampirefreaks.com/program-legal/terms) says Vampire Freaks \"may make available to you data, images… ('Content')\" and requires using Content in a way that does not infringe their rights. No explicit image license.",
+        "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
+        "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
+      }
     },
     {
       "id": "c001-05",
@@ -239,7 +271,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/Sad098c8de8fb46a59024f6813382a3a4C.webp",
       "image_aspect": "810x810",
-      "image_rights": "OWNER-APPROVED WITH CREDIT (Satanica Lux, Dec 10, 2026). Official merchant product photo from the merchant's own product page, downloaded to the repo (not hotlinked).",
+      "image_rights": "NO WRITTEN MERCHANT PERMISSION; owner-approved use with credit (Satanica Lux, Dec 10, 2026). Official merchant product photo downloaded to the repo (not hotlinked).",
       "position": "supporting",
       "display_name": "Double Buckle Platform Boots",
       "official_title": "Gothic Alt Goth Lace Up Double Buckles Square Toe Platform Boots",
@@ -258,14 +290,21 @@
       "image_height": 810,
       "image_dir": "assets/vice-list/collection-001/",
       "alt_text": "Double Buckle Platform Boots, product photograph from Rock N Doll",
-      "photo_permission_status": "OWNER-APPROVED: official merchant product photo, used with visible credit (Satanica Lux, Dec 10, 2026)",
+      "photo_permission_status": "NO WRITTEN MERCHANT PERMISSION. Used with owner approval (Satanica Lux, in chat, Dec 10, 2026) under the affiliate relationship, with visible credit.",
       "photo_permission_basis": "Official merchant product photo; owner-approved use with credit, Dec 10, 2026; affiliate relationship",
       "photo_source": "https://cdn.shopify.com/s/files/1/2065/8927/files/Sad098c8de8fb46a59024f6813382a3a4C.webp?v=1772351788 (featured image in the Shopify product JSON https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots.js)",
       "photo_retrieved": "2026-12-10",
       "photo_attribution": "Photo: Rock N Doll",
       "publication_status": "NOT approved for publication",
       "photo_credit": "Photo: Rock N Doll",
-      "photo_original": "810x810"
+      "photo_original": "810x810",
+      "photo_permission": {
+        "written_merchant_permission": "NONE",
+        "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
+        "merchant_terms": "UpPromote Marketing Tools has 0 assets and the dashboard shows no image or content terms. Program terms: 10% of total referral sales per order.",
+        "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
+        "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
+      }
     },
     {
       "id": "c001-06",
@@ -283,7 +322,7 @@
       "date_checked": "2026-12-09",
       "image_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/black-gothic-lace-corset-top-with-silver-tone-fasteners-008.png",
       "image_aspect": "1000x1500",
-      "image_rights": "OWNER-APPROVED WITH CREDIT (Satanica Lux, Dec 10, 2026). Official merchant product photo from the merchant's own product page, downloaded to the repo (not hotlinked).",
+      "image_rights": "NO WRITTEN MERCHANT PERMISSION; owner-approved use with credit (Satanica Lux, Dec 10, 2026). Official merchant product photo downloaded to the repo (not hotlinked).",
       "position": "supporting",
       "display_name": "Black Gothic Lace Corset Top",
       "official_title": "Black Gothic Lace Corset Top with Silver-Tone Fasteners",
@@ -302,14 +341,21 @@
       "image_height": 1200,
       "image_dir": "assets/vice-list/collection-001/",
       "alt_text": "Black Gothic Lace Corset Top, product photograph from Hard N Heavy",
-      "photo_permission_status": "OWNER-APPROVED: official merchant product photo, used with visible credit (Satanica Lux, Dec 10, 2026)",
+      "photo_permission_status": "NO WRITTEN MERCHANT PERMISSION. Used with owner approval (Satanica Lux, in chat, Dec 10, 2026) under the affiliate relationship, with visible credit.",
       "photo_permission_basis": "Official merchant product photo; owner-approved use with credit, Dec 10, 2026; affiliate relationship",
       "photo_source": "https://cdn.shopify.com/s/files/1/0642/8649/0839/files/black-gothic-lace-corset-top-with-silver-tone-fasteners-008.png?v=1796765921 (featured image in the Shopify product JSON https://hardnheavy.style/products/black-gothic-lace-corset-top-with-silver-tone-fasteners.js)",
       "photo_retrieved": "2026-12-10",
       "photo_attribution": "Photo: HARD'N'HEAVY",
       "publication_status": "NOT approved for publication",
       "photo_credit": "Photo: HARD'N'HEAVY",
-      "photo_original": "1000x1500 PNG"
+      "photo_original": "1000x1500 PNG",
+      "photo_permission": {
+        "written_merchant_permission": "NONE",
+        "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
+        "merchant_terms": "Affiliate dashboard not yet accessed; image terms unknown.",
+        "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
+        "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
+      }
     }
   ],
   "departments": [

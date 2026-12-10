@@ -5,7 +5,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600;6..96,700;6..96,800;6..96,900&family=DM+Sans:wght@400;500;600;700&family=IM+Fell+English:ital@0;1&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700;6..72,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="newspaper.css?v=02"><script src="publication-config.js?v=3"></script><script src="edition-engine.js?v=13"></script><link rel="stylesheet" href="edition-controls.css?v=5"><script defer src="newspaper.js?v=01"></script>
-<link rel="stylesheet" href="art-vault.css?v=1"><script src="artwork-config.js?v=1"></script><script src="artwork-slots.js?v=8"></script><script src="artwork-db.js?v=1"></script><script defer src="artwork-runtime.js?v=1"></script><link rel="stylesheet" href="brand-identity.css?v=3"><link rel="stylesheet" href="vice-list-nav.css?v=2"><link rel="stylesheet" href="vice-list.css?v=5"><script async src="https://gc.zgo.at/count.js" data-goatcounter="https://vcs.goatcounter.com/count"></script>
+<link rel="stylesheet" href="art-vault.css?v=1"><script src="artwork-config.js?v=1"></script><script src="artwork-slots.js?v=8"></script><script src="artwork-db.js?v=1"></script><script defer src="artwork-runtime.js?v=1"></script><link rel="stylesheet" href="brand-identity.css?v=3"><link rel="stylesheet" href="vice-list-nav.css?v=2"><link rel="stylesheet" href="vice-list.css?v=6"><script async src="https://gc.zgo.at/count.js" data-goatcounter="https://vcs.goatcounter.com/count"></script>
 <link rel="icon" type="image/png" sizes="180x180" href="https://vicecitysinner.com/assets/favicon.png">
 <link rel="shortcut icon" href="https://vicecitysinner.com/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="https://vicecitysinner.com/assets/apple-touch-icon.png">
@@ -44,14 +44,16 @@
   <a class="vice-list-jump" href="#the-closet">SEE COLLECTION 001 ↘</a>
  </div>
  <!--
- DEPARTMENT ARTWORK SLOT (Vice List original artwork, to be supplied by Corvus; not yet approved).
- Default: the decorative panel below. To swap in approved artwork:
+ DEPARTMENT ARTWORK SLOT. Installed Dec 10, 2026: owner-supplied original Vice List department artwork
+ (assets/vice-list/vice-list-hero.webp, 1024x1024, from the 1254x1254 PNG supplied by Satanica Lux).
+ To revert to the decorative panel: remove class "has-art" and the img.vl-dept-art, restore aria-hidden="true".
+ Default: the decorative panel below (kept in the markup, hidden by CSS while has-art is present). To swap in approved artwork:
    1. Save the file in assets/vice-list/ (never use the held Vice List artwork or shopping-bag icon without written clearance).
    2. Add class "has-art" to the div below and put, as its first child:
       <img class="vl-dept-art" src="assets/vice-list/FILE.webp" alt="describe the artwork" width="W" height="H">
    The CSS hides the default panel and ornaments when has-art is present. Remove aria-hidden from the div when an image with alt text is used.
 -->
-<div class="vice-list-hero-art" data-art-slot="department-artwork" aria-hidden="true"><img class="vl-flower vl-flower-left" src="assets/gazette/masthead-left.svg" alt=""><img class="vl-flower vl-flower-right" src="assets/gazette/masthead-right.svg" alt=""><div class="vice-list-art-frame">
+<div class="vice-list-hero-art has-art" data-art-slot="department-artwork"><img class="vl-dept-art" src="assets/vice-list/vice-list-hero.webp" alt="Painted tropical noir scene: a dark-haired woman with a red hibiscus in her hair holds a vintage perfume atomizer, with an Art Deco hotel under the moon, palms, a boutique clothing rack, and a skull among pearls and perfume bottles on the counter" width="1024" height="1024" decoding="async" fetchpriority="high"><img class="vl-flower vl-flower-left" src="assets/gazette/masthead-left.svg" alt=""><img class="vl-flower vl-flower-right" src="assets/gazette/masthead-right.svg" alt=""><div class="vice-list-art-frame">
    <span class="vice-list-art-top">THE VICE CITY SINNER</span>
    <div class="vice-list-art-star">✳</div>
    <strong>CURATED<br>AFTER<br>DARK.</strong>
@@ -69,7 +71,9 @@
  Photos: each <figure class="vl-photo"> holds <div class="vl-fig"> (the framed photo at the real aspect ratio)
    plus <figcaption class="vl-credit"> with the merchant photo credit. Lead photo loads eagerly; others use loading="lazy".
  To change an affiliate link: edit href on a.vl-shop (keep rel="sponsored noopener noreferrer") and data-affiliate-url.
- a.vl-prod is the ordinary product-page link: never make it sponsored.
+ a.vl-prod is the ordinary product-page link: never make it sponsored. It is kept only on cards whose affiliate link is still
+   merchant-level (status not "PRODUCT-LEVEL, DASHBOARD-GENERATED"). Cards with a verified product-level affiliate link get one
+   shop CTA (p.vl-pick-links[data-cta="single"]) and no a.vl-prod.
  Photos are the merchants' own official product photos, downloaded and credited with owner approval (Satanica Lux, Dec 10, 2026).
  Permission basis is recorded in vice-list-catalog.json. Never hotlink.
 -->
@@ -84,7 +88,7 @@
    <p class="vl-lead-deck">Industrial hardware that transforms an otherwise simple black outfit. Layer it over a fitted shirt, dress or jacket.</p>
    <div class="vl-ornament" aria-hidden="true">✦</div>
    <p class="vl-pick-price">$79.99 USD <span>· as listed December 9, 2026</span></p>
-   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Black Throne Chained Harness at Vampire Freaks (affiliate link)" href="https://vampirefreaks.com/products/black-throne-chained-harness?ref=ViceCitySinner" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Black Throne Chained Harness product page (not an affiliate link)" href="https://vampirefreaks.com/products/black-throne-chained-harness" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+   <p class="vl-pick-links" data-cta="single"><a class="vl-shop" data-link="affiliate" aria-label="Shop Black Throne Chained Harness at Vampire Freaks (affiliate link)" href="https://vampirefreaks.com/products/black-throne-chained-harness?ref=ViceCitySinner" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a></p>
   </div>
   <figure class="vl-photo"><div class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><img src="assets/vice-list/collection-001/vf-black-throne-harness.jpg" alt="Black Throne Chained Harness, product photograph from Vampire Freaks" width="800" height="1200" fetchpriority="high" decoding="async"></div><figcaption class="vl-credit">Photo: Vampire Freaks</figcaption></figure>
  </article>
@@ -93,7 +97,7 @@
    <figure class="vl-photo"><div class="vl-fig" style="aspect-ratio:1024 / 1024" data-slot="image"><img src="assets/vice-list/collection-001/rnd-lace-patchwork-mini-dress.jpg" alt="Gothic 90&#x27;s Lace Patchwork Mini Dress, product photograph from Rock N Doll" width="1024" height="1024" loading="lazy" decoding="async"></div><figcaption class="vl-credit">Photo: Rock N Doll</figcaption></figure>
    <div class="vl-pick-head"><span class="vl-pick-label">ROCK N DOLL <i>/ MINI DRESS</i></span><h3>Gothic 90&#x27;s Lace Patchwork Mini Dress</h3><p class="vl-pick-price">$59.99 USD <span>· as listed December 9, 2026</span></p></div>
    <p class="vl-pick-note">A combination of faux leather and lace with unmistakable underground nightclub energy.</p>
-   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Gothic 90&#x27;s Lace Patchwork Mini Dress at Rock N Doll (affiliate link)" href="https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Gothic 90&#x27;s Lace Patchwork Mini Dress product page (not an affiliate link)" href="https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+   <p class="vl-pick-links" data-cta="single"><a class="vl-shop" data-link="affiliate" aria-label="Shop Gothic 90&#x27;s Lace Patchwork Mini Dress at Rock N Doll (affiliate link)" href="https://rockndollstore.com/products/gothic-90s-goth-pu-leather-lace-patchwork-zipper-mini-dress?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a></p>
   </article>
  <article class="vl-pick" data-item="c001-03" data-merchant="Hard N Heavy" data-image-src="assets/vice-list/collection-001/hnh-spike-metal-bracelet.jpg" data-affiliate-url="https://hardnheavy.style/VICE_CITYSINNER">
    <figure class="vl-photo"><div class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><img src="assets/vice-list/collection-001/hnh-spike-metal-bracelet.jpg" alt="Spike-Adorned Metal Bracelet, product photograph from Hard N Heavy" width="800" height="1200" loading="lazy" decoding="async"></div><figcaption class="vl-credit">Photo: HARD&#x27;N&#x27;HEAVY</figcaption></figure>
@@ -108,13 +112,13 @@
    <figure class="vl-photo"><div class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><img src="assets/vice-list/collection-001/vf-crimson-manor-gown.jpg" alt="Crimson Manor Gothic Gown, product photograph from Vampire Freaks" width="800" height="1200" loading="lazy" decoding="async"></div><figcaption class="vl-credit">Photo: Vampire Freaks</figcaption></figure>
    <div class="vl-pick-head"><span class="vl-pick-label">VAMPIRE FREAKS <i>/ GOWN</i></span><h3>Crimson Manor Gothic Gown</h3><p class="vl-pick-price">$149.99 USD <span>· as listed December 9, 2026</span></p></div>
    <p class="vl-pick-note">Dark romanticism in full-length form. Reserved for occasions that deserve a little ceremony.</p>
-   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Crimson Manor Gothic Gown at Vampire Freaks (affiliate link)" href="https://vampirefreaks.com/products/crimson-manor-gothic-gown?ref=ViceCitySinner" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Crimson Manor Gothic Gown product page (not an affiliate link)" href="https://vampirefreaks.com/products/crimson-manor-gothic-gown" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+   <p class="vl-pick-links" data-cta="single"><a class="vl-shop" data-link="affiliate" aria-label="Shop Crimson Manor Gothic Gown at Vampire Freaks (affiliate link)" href="https://vampirefreaks.com/products/crimson-manor-gothic-gown?ref=ViceCitySinner" target="_blank" rel="sponsored noopener noreferrer">SHOP VAMPIRE FREAKS <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a></p>
   </article>
  <article class="vl-pick" data-item="c001-05" data-merchant="Rock N Doll" data-image-src="assets/vice-list/collection-001/rnd-double-buckle-platform-boots.jpg" data-affiliate-url="https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots?sca_ref=12452568.Ie44fIAcCjGx">
    <figure class="vl-photo"><div class="vl-fig" style="aspect-ratio:810 / 810" data-slot="image"><img src="assets/vice-list/collection-001/rnd-double-buckle-platform-boots.jpg" alt="Double Buckle Platform Boots, product photograph from Rock N Doll" width="810" height="810" loading="lazy" decoding="async"></div><figcaption class="vl-credit">Photo: Rock N Doll</figcaption></figure>
    <div class="vl-pick-head"><span class="vl-pick-label">ROCK N DOLL <i>/ PLATFORM BOOTS</i></span><h3>Double Buckle Platform Boots</h3><p class="vl-pick-price">$119.99 USD <span>· as listed December 9, 2026</span></p></div>
    <p class="vl-pick-note">A substantial silhouette with square toes, laces and buckle detailing. The foundation of a well-built alternative wardrobe.</p>
-   <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Double Buckle Platform Boots at Rock N Doll (affiliate link)" href="https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Double Buckle Platform Boots product page (not an affiliate link)" href="https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
+   <p class="vl-pick-links" data-cta="single"><a class="vl-shop" data-link="affiliate" aria-label="Shop Double Buckle Platform Boots at Rock N Doll (affiliate link)" href="https://rockndollstore.com/products/gothic-alt-goth-lace-up-double-buckles-square-toe-platform-boots?sca_ref=12452568.Ie44fIAcCjGx" target="_blank" rel="sponsored noopener noreferrer">SHOP ROCK N DOLL <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a></p>
   </article>
  <article class="vl-pick" data-item="c001-06" data-merchant="Hard N Heavy" data-image-src="assets/vice-list/collection-001/hnh-lace-corset-top.jpg" data-affiliate-url="https://hardnheavy.style/VICE_CITYSINNER">
    <figure class="vl-photo"><div class="vl-fig" style="aspect-ratio:1000 / 1500" data-slot="image"><img src="assets/vice-list/collection-001/hnh-lace-corset-top.jpg" alt="Black Gothic Lace Corset Top, product photograph from Hard N Heavy" width="800" height="1200" loading="lazy" decoding="async"></div><figcaption class="vl-credit">Photo: HARD&#x27;N&#x27;HEAVY</figcaption></figure>
@@ -123,7 +127,7 @@
    <p class="vl-pick-links"><a class="vl-shop" data-link="affiliate" aria-label="Shop Black Gothic Lace Corset Top at Hard N Heavy (affiliate link)" href="https://hardnheavy.style/VICE_CITYSINNER" target="_blank" rel="sponsored noopener noreferrer">SHOP HARD N HEAVY <span class="vl-link-note">· AFFILIATE LINK</span> ↗</a><a class="vl-prod" data-link="ordinary" aria-label="View the Black Gothic Lace Corset Top product page (not an affiliate link)" href="https://hardnheavy.style/products/black-gothic-lace-corset-top-with-silver-tone-fasteners" target="_blank" rel="noopener noreferrer">VIEW THE PRODUCT PAGE <span class="vl-link-note">· NOT AN AFFILIATE LINK</span> ↗</a></p>
   </article>
  </div>
- <div class="vl-note">Prices and availability were checked on the merchants' sites on December 9, 2026 and can change. Shop links go to each store through our affiliate link; product-page links are ordinary links and earn nothing.</div>
+ <div class="vl-note">Prices and availability were checked on the merchants' sites on December 9, 2026 and can change. Every shop link is an affiliate link and may earn The Vice City Sinner a commission. The Hard N Heavy cards also link to the product page with an ordinary link, which earns nothing.</div>
 </section>
 <section class="vl-shops" id="the-shops" aria-labelledby="vice-shops-heading">
  <div class="vl-shops-intro"><span class="vl-eyebrow">THE MERCHANT DIRECTORY / CURRENT PARTNERS</span><h2 id="vice-shops-heading">THE SHOPS.</h2></div>
