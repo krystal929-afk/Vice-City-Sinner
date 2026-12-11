@@ -182,7 +182,7 @@
       "verification": "price and variant availability re-read from the merchant storefront product JSON on 2026-12-09 (Creative Review 004 pass); no sale price",
       "affiliate_url_merchant_level": "https://hardnheavy.style/VICE_CITYSINNER",
       "affiliate_url_product": null,
-      "affiliate_url_status": "UNRESOLVED: product-level tracking link not yet generated in the merchant dashboard; page uses the merchant-level affiliate link (fallback pending approval). Product URL is a plain, non-affiliate link.",
+      "affiliate_url_status": "STOREWIDE, COLLABS (final): Shopify Collabs collab 9288894 is active; store link https://hardnheavy.style/VICE_CITYSINNER, code VICE_CITYSINNER, 10% commission on any product. Collabs offers no product-specific links (product list empty). The card keeps the storewide affiliate link plus the plain product-page link; this is the final state, not a blocker.",
       "image_path": "assets/vice-list/collection-001/hnh-spike-metal-bracelet.jpg",
       "image_width": 800,
       "image_height": 1200,
@@ -199,7 +199,7 @@
       "photo_permission": {
         "written_merchant_permission": "NONE",
         "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
-        "merchant_terms": "Affiliate dashboard not yet accessed; image terms unknown.",
+        "merchant_terms": "Shopify Collabs dashboard shows no media or image permissions and no brand assets. No written image license found.",
         "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
         "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
       }
@@ -335,7 +335,7 @@
       "verification": "price and variant availability re-read from the merchant storefront product JSON on 2026-12-09 (Creative Review 004 pass); no sale price",
       "affiliate_url_merchant_level": "https://hardnheavy.style/VICE_CITYSINNER",
       "affiliate_url_product": null,
-      "affiliate_url_status": "UNRESOLVED: product-level tracking link not yet generated in the merchant dashboard; page uses the merchant-level affiliate link (fallback pending approval). Product URL is a plain, non-affiliate link.",
+      "affiliate_url_status": "STOREWIDE, COLLABS (final): Shopify Collabs collab 9288894 is active; store link https://hardnheavy.style/VICE_CITYSINNER, code VICE_CITYSINNER, 10% commission on any product. Collabs offers no product-specific links (product list empty). The card keeps the storewide affiliate link plus the plain product-page link; this is the final state, not a blocker.",
       "image_path": "assets/vice-list/collection-001/hnh-lace-corset-top.jpg",
       "image_width": 800,
       "image_height": 1200,
@@ -352,7 +352,7 @@
       "photo_permission": {
         "written_merchant_permission": "NONE",
         "basis_for_use": "Owner (Krystal / Satanica Lux) approval in chat, Dec 10, 2026 (\"Download and credit them\"), under the affiliate relationship. Visible credit line on the page.",
-        "merchant_terms": "Affiliate dashboard not yet accessed; image terms unknown.",
+        "merchant_terms": "Shopify Collabs dashboard shows no media or image permissions and no brand assets. No written image license found.",
         "risk": "Photo is used without an explicit written license from the merchant; the merchant could ask for its removal.",
         "recommendation": "Confirm permission in writing before publishing. The owner discarded the drafted permission-request emails, so whether to ask is the owner's call."
       }
@@ -427,11 +427,21 @@
   "hnh_coupon": {
     "code": "VICE_CITYSINNER",
     "verified_discount": "10% off all line items in an anonymous cart (2026-12-09)",
-    "expiry": "unknown (dashboard not accessed)",
-    "exclusions": "unknown",
-    "minimum_purchase": "unknown",
-    "geographic_restrictions": "unknown",
-    "affiliate_attribution": "UNCONFIRMED: discount applying does not prove commission tracking; confirm in the HNH GoAffPro dashboard"
+    "expiry": "none shown",
+    "exclusions": "none shown",
+    "minimum_purchase": "none shown",
+    "geographic_restrictions": "not shown",
+    "affiliate_attribution": "storewide via the Collabs store link or the code VICE_CITYSINNER",
+    "source": "Shopify Collabs dashboard (collab 9288894), read-only, Dec 10, 2026, relayed by the parent agent",
+    "collab_status": "ACTIVE",
+    "store_link": "https://hardnheavy.style/VICE_CITYSINNER",
+    "commission": "10% on any product",
+    "holding_period": "30 days",
+    "cookie_window": "not shown",
+    "audience_discount": "10% off the entire order",
+    "product_specific_links": "NOT AVAILABLE: the brand's Collabs product list is empty (\"No results found\"). Final state: HNH cards keep the storewide affiliate link https://hardnheavy.style/VICE_CITYSINNER plus the plain product-page link.",
+    "media_or_image_permissions": "none shown in Collabs; no brand assets",
+    "excluded_account": "The GoAffPro account was created by accident (confirmed by Krystal) and is not used."
   },
   "rnd_affiliate_program": {
     "merchant": "Rock N Doll",

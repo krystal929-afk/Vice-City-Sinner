@@ -353,3 +353,11 @@
  .vice-list-hero-art.has-art{display:block}
  .vice-list-hero-art.has-art .vl-dept-art{position:static;width:100%;height:auto;aspect-ratio:1/1}
 }
+
+/* ===== Creative Review 006 (Dec 10, 2026): active nav item on links.html =====
+   Technical fix only. The shared gazette theme paints the FIRST nav link (Front Page) as active
+   (themes/vice-city-gazette.css: .paper-nav a:first-child{background:#57273a!important}).
+   On links.html the active item is The Vice List (aria-current="page"). Same colour, moved to the right item.
+   Scoped to body.newspaper so it outranks the theme rule, which the engine appends last in <head>. */
+html[data-vcs-theme="vice-city-gazette"] body.newspaper .paper-nav a:first-child{background:transparent!important}
+html[data-vcs-theme="vice-city-gazette"] body.newspaper .paper-nav a[aria-current="page"]{background:#57273a!important}
