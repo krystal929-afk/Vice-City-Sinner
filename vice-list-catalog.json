@@ -463,7 +463,7 @@
     "affiliate_id": "21112812",
     "ref_code": "ViceCitySinner",
     "merchant_level_link": "https://vampirefreaks.com/?ref=ViceCitySinner",
-    "previous_merchant_level_link": "https://vampirefreaks.com/?ref=qbkqmdko (qbkqmdko not found on the account; replaced on draft branch only, main untouched)",
+    "previous_merchant_level_link": "the previous outdated Vampire Freaks ref code (not found on the account) was replaced with ref=ViceCitySinner; production corrected by PR #55, merged Dec 10, 2026",
     "commission": "10% standard commission on all products",
     "cookie_duration": "not stated",
     "payout_terms": "not stated",
