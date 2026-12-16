@@ -213,3 +213,35 @@ html body.home-cd007 .vcs-v3-issue-index a{display:inline-flex;align-items:cente
  html body.home-cd007 .cd7-arc + .cd7-arc{border-left:0;border-top:1px solid #99816a}
 }
 @media(prefers-reduced-motion:reduce){html body.home-cd007 .cd7-nav-caret{transition:none}}
+
+/* ==========================================================================
+   CR008 refinements (homepage only)
+   ========================================================================== */
+
+/* CR008.3 · Complete masthead artwork on tablet/mobile (shared theme zooms it 150%/180% and clips the sides).
+   Homepage-scoped override; desktop unchanged. */
+@media(max-width:1000px){
+ html[data-vcs-theme] body.home-cd007 .paper-header .reference-masthead img{
+  width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;
+  height:auto!important;object-fit:contain!important
+ }
+}
+
+/* CR008.4 · Desktop/tablet: byline + CTA follow the excerpt; remaining space is shared above and below
+   the block instead of pooling between excerpt and byline. */
+@media(min-width:651px){
+ html body.home-cd007 .cd7-cover-ink.vcs-v3-lead{justify-content:center}
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-byline{margin-top:22px}
+}
+
+/* CR008.1 · Mobile cover art: whole illustration, natural ratio, ~310px tall at 390 (~285px at 320),
+   centred in the existing dark framed panel. No crop. */
+@media(max-width:650px){
+ html body.home-cd007 .cd7-cover{gap:6px}
+ html body.home-cd007 .cd7-cover-art{padding:8px 0 0;flex-direction:column}
+ html body.home-cd007 .cd7-cover-art .vcs-v3-art-stamp{position:static;align-self:stretch;text-align:center;padding:6px 10px 7px;background:none}
+ html body.home-cd007 .cd7-cover-art img{width:auto;height:clamp(270px,79.5vw,330px);max-width:100%}
+ /* CR008.2 · Headline straight after the artwork; kicker kept. */
+ html body.home-cd007 .cd7-cover-ink.vcs-v3-lead{padding:11px 16px 14px!important}
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-category{margin-bottom:6px}
+}
