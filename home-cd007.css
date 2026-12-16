@@ -1,0 +1,215 @@
+/* ==========================================================================
+   home-cd007.css · Front page composition (Creative Directive 007)
+   Loaded ONLY by index.html. Every rule is scoped to body.home-cd007.
+   Reuses the Vice City Gazette values (themes/vice-city-gazette.css):
+   cream #eddcc3, ink #241d1d, wine #572739, rose #bb6e83, plum panels,
+   hairlines #ad8d6e/#af9179, Georgia + Barlow Condensed. No new colours or fonts.
+   Images are never cropped here: every illustration renders at its natural ratio.
+   ========================================================================== */
+
+/* ---------- B. Navigation: compact expandable menu on small screens ---------- */
+/* Without JS the toggle stays [hidden] and the full nav shows (fallback). */
+html body.home-cd007 .cd7-nav-toggle[hidden]{display:none!important}
+@media(min-width:681px){ html body.home-cd007 .cd7-nav-toggle{display:none!important} }
+@media(max-width:680px){
+ html.cd7-js body.home-cd007 .cd7-navwrap{
+  display:flex;flex-wrap:wrap;align-items:stretch;margin:2px 0 0;
+  background:#171116;border-top:1px solid #8c625a;border-bottom:3px double #bb8d74
+ }
+ html.cd7-js body.home-cd007 .cd7-nav-toggle{
+  display:flex;align-items:center;gap:8px;min-height:44px;padding:0 15px;margin:0;
+  background:#171116;color:#e8d6ba;border:0;border-right:1px solid #8c665c;border-radius:0;
+  font:700 13px/1 Georgia,serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer
+ }
+ html.cd7-js body.home-cd007 .cd7-nav-toggle:focus-visible{outline:2px solid #d7ae88;outline-offset:-3px}
+ html.cd7-js body.home-cd007 .cd7-nav-toggle[aria-expanded="true"] .cd7-nav-caret{display:inline-block;transform:rotate(180deg)}
+ html.cd7-js body.home-cd007 .cd7-navwrap .paper-nav{
+  flex:1 1 0;min-width:0;margin:0!important;border:0!important;padding:0!important;
+  display:flex!important;flex-wrap:nowrap!important;gap:0!important;background:transparent!important
+ }
+ html.cd7-js body.home-cd007 .cd7-navwrap .paper-nav a{
+  display:flex!important;align-items:center;justify-content:center;min-height:44px;
+  padding:0 12px!important;font:700 12px/1.2 Georgia,serif!important;letter-spacing:.08em!important;
+  border-right:0!important;white-space:nowrap
+ }
+ html.cd7-js body.home-cd007 .cd7-navwrap .paper-nav:not(.cd7-open) a:not([aria-current="page"]){display:none!important}
+ html.cd7-js body.home-cd007 .cd7-navwrap .paper-nav.cd7-open{
+  flex:1 1 100%;display:grid!important;grid-template-columns:1fr 1fr;border-top:1px solid #8c665c!important
+ }
+ html.cd7-js body.home-cd007 .cd7-navwrap .paper-nav.cd7-open a{
+  justify-content:flex-start;border-bottom:1px solid #3a2730!important;padding:0 15px!important
+ }
+ html.cd7-js body.home-cd007 .cd7-navwrap .paper-nav.cd7-open a:nth-child(odd){border-right:1px solid #8c665c!important}
+}
+html body.home-cd007 .paper-nav a[aria-current="page"]{background:#57273a!important;color:#fff0ce!important}
+
+/* ---------- Shared pieces ---------- */
+html body.home-cd007 .cd7-front{padding-top:12px!important}
+html body.home-cd007 .cd7-folio{
+ display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:0 0 8px;
+ padding:7px 2px 6px;border-top:2px solid #bc907a;border-bottom:3px double #b38b74;
+ color:#f3e1c7!important;font:800 12px/1.2 "Barlow Condensed",Arial,sans-serif!important;letter-spacing:.16em!important;text-transform:uppercase
+}
+html body.home-cd007 .cd7-folio span:last-child{color:#cb9e8d}
+html body.home-cd007 .vcs-v3-cta{min-height:44px}
+html body.home-cd007 .cd7-front img{max-width:100%}
+
+/* ---------- C. Cover story ---------- */
+html body.home-cd007 .cd7-front-grid{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+html body.home-cd007 .cd7-cover{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+html body.home-cd007 .cd7-cover-art{
+ position:relative;display:flex;align-items:center;justify-content:center;line-height:0;
+ background:#10121b;border:1px solid #ac7564;overflow:hidden
+}
+html body.home-cd007 .cd7-cover-art img{display:block;width:100%;height:auto;object-fit:contain;filter:none!important;transform:none!important}
+html body.home-cd007 .cd7-cover-art .vcs-v3-art-stamp{line-height:1.2}
+html body.home-cd007 .cd7-cover-ink.vcs-v3-lead{padding:20px 19px 18px!important}
+html body.home-cd007 .cd7-cover-ink h1{margin:0 0 12px!important}
+html body.home-cd007 .cd7-teaser.vcs-v3-lead-summary{font:16px/1.5 Georgia,serif!important;margin:0 0 16px}
+html body.home-cd007 .cd7-cover-ink .vcs-v3-byline{margin-top:auto}
+
+/* ---------- D. Inside This Edition ---------- */
+html body.home-cd007 .cd7-inside{display:flex;flex-direction:column;gap:8px;min-width:0}
+html body.home-cd007 .cd7-inside .cd7-folio{margin-bottom:0}
+html body.home-cd007 .cd7-story.vcs-v3-card{
+ display:grid!important;grid-template-columns:var(--cd7-art-w,96px) minmax(0,1fr);
+ column-gap:14px!important;row-gap:0!important;align-items:start;padding:12px!important
+}
+html body.home-cd007 .cd7-story-art{display:block;line-height:0;border:1px solid #92705c;background:#10121b}
+html body.home-cd007 .cd7-story-art img{display:block;width:100%;height:auto;object-fit:contain;filter:none!important;transform:none!important}
+html body.home-cd007 .cd7-story-ink{display:flex;flex-direction:column;min-width:0;align-self:stretch}
+html body.home-cd007 .cd7-story .vcs-v3-category{margin-bottom:8px}
+html body.home-cd007 .cd7-story h3{
+ font:800 clamp(1.2rem,1.5vw,1.6rem)/1.03 Georgia,serif;color:#231b20;letter-spacing:-.037em;
+ margin:0 0 8px;text-transform:uppercase;overflow-wrap:normal;hyphens:none
+}
+html body.home-cd007 .cd7-story .vcs-v3-deck{font:italic 15px/1.4 Georgia,serif!important;margin:0 0 8px;color:#332626}
+html body.home-cd007 .cd7-story .vcs-v3-cta{margin-top:auto;padding-top:6px}
+html body.home-cd007 .cd7-story-major{--cd7-art-w:132px}
+html body.home-cd007 .cd7-story-major h3{font-size:clamp(1.35rem,1.9vw,2.05rem)}
+html body.home-cd007 .cd7-story-wide-art{--cd7-art-w:150px}
+
+/* ---------- E. Permanent Departments ---------- */
+html body.home-cd007 .cd7-depts{margin-top:14px}
+html body.home-cd007 .cd7-depts-grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+html body.home-cd007 .cd7-depts-grid > [hidden]{display:none!important}
+html body.home-cd007 .cd7-strange.vcs-v3-strange{
+ display:grid!important;grid-template-columns:minmax(0,1fr);gap:4px 28px;align-items:center;
+ padding:20px 22px!important;min-height:0!important
+}
+html body.home-cd007 .cd7-strange-head,html body.home-cd007 .cd7-strange-body{position:relative;z-index:1;min-width:0}
+html body.home-cd007 .cd7-strange-head{text-align:center}
+html body.home-cd007 .cd7-strange h3{
+ font:800 clamp(1.7rem,2.6vw,2.65rem)/1 Georgia,serif;letter-spacing:-.04em;color:#fae9d4;
+ text-transform:uppercase;margin:0
+}
+html body.home-cd007 .cd7-strange h3 a{color:#fae9d4!important}
+html body.home-cd007 .cd7-strange .vcs-v3-mini-seal{margin:2px auto 6px}
+html body.home-cd007 .cd7-strange .cd7-strange-body p{margin:0 0 14px}
+html body.home-cd007 .cd7-strange .vcs-v3-strange-link{display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box}
+html body.home-cd007 .cd7-strange .vcs-v3-strange-bottom{margin-top:12px;padding-bottom:14px}
+html body.home-cd007 .cd7-strange .vcs-v3-strange-bottom a{display:inline-flex;align-items:center;min-height:44px}
+/* Strange Desk identity: the hibiscus/palm masthead ornaments used on notices.html */
+html body.home-cd007 .cd7-sd-flower{position:absolute;bottom:-16px;width:100px;height:auto;opacity:.75;
+ filter:sepia(.25) saturate(.8) brightness(.85);pointer-events:none;z-index:0}
+html body.home-cd007 .cd7-sd-flower-left{left:-10px}
+html body.home-cd007 .cd7-sd-flower-right{right:-10px}
+@media(min-width:760px){
+ html body.home-cd007 .cd7-strange.vcs-v3-strange{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+ html body.home-cd007 .cd7-strange .cd7-strange-body{border-left:1px solid #9d7966;padding-left:26px}
+}
+/* The Vice List department feature (ships hidden under the promotional hold) */
+html body.home-cd007 .cd7-vicelist{
+ display:grid;grid-template-columns:minmax(110px,170px) minmax(0,1fr);gap:16px;align-items:center;
+ background:#ebd9bb;border:1px solid #a68a6c;padding:16px;
+ box-shadow:inset 0 0 0 3px #eee0c8,inset 0 0 0 4px #af9179;color:#241d1d
+}
+html body.home-cd007 .cd7-vicelist-art{display:block;line-height:0;border:1px solid #92705c}
+html body.home-cd007 .cd7-vicelist-art img{display:block;width:100%;height:auto;object-fit:contain}
+html body.home-cd007 .cd7-vicelist h3{font:800 clamp(1.5rem,2.2vw,2.3rem)/1 Georgia,serif;letter-spacing:-.04em;text-transform:uppercase;margin:0 0 10px}
+html body.home-cd007 .cd7-vicelist .vcs-v3-deck{font:italic 15px/1.4 Georgia,serif;margin:0 0 10px;color:#332626}
+
+/* ---------- F. From the Archives ---------- */
+html body.home-cd007 .cd7-archive{margin-top:14px}
+html body.home-cd007 .cd7-archive-list{
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;
+ background:#eddcc3;border:1px solid #ad8d6e;box-shadow:inset 0 0 0 3px #eee0c8,inset 0 0 0 4px #af9179;padding:6px
+}
+html body.home-cd007 .cd7-arc{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:start;padding:10px 12px;min-width:0}
+html body.home-cd007 .cd7-arc + .cd7-arc{border-left:1px solid #99816a}
+html body.home-cd007 .cd7-arc-art{display:block;line-height:0;border:1px solid #92705c;background:#10121b}
+html body.home-cd007 .cd7-arc-art img{display:block;width:100%;height:auto;object-fit:contain;filter:none!important}
+html body.home-cd007 .cd7-arc > div{display:flex;flex-direction:column;min-width:0;align-self:stretch}
+html body.home-cd007 .cd7-arc .vcs-v3-category{margin-bottom:6px;color:#62564a}
+html body.home-cd007 .cd7-arc h3{font:800 15px/1.12 Georgia,serif;letter-spacing:-.02em;text-transform:uppercase;margin:0 0 6px;color:#231b20}
+html body.home-cd007 .cd7-arc .vcs-v3-cta{margin-top:auto;padding-top:4px}
+html body.home-cd007 .cd7-archive-all{
+ display:flex;justify-content:flex-end;align-items:center;gap:8px;min-height:44px;color:#f3e1c7!important;
+ font:800 12px/1.2 "Barlow Condensed",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase
+}
+html body.home-cd007 .cd7-archive-all span{font:700 20px/1 Georgia,serif}
+
+/* Issue index strip (existing): let it wrap so it never overflows narrow screens */
+html body.home-cd007 .vcs-v3-issue-index{display:flex!important;flex-wrap:wrap!important;align-items:center;gap:0 18px!important;white-space:normal!important}
+html body.home-cd007 .vcs-v3-issue-index strong{margin-right:6px}
+html body.home-cd007 .vcs-v3-issue-index a{display:inline-flex;align-items:center;min-height:44px}
+
+/* ---------- Desktop (≥1001px): lead + art + Inside rail, newspaper front ---------- */
+@media(min-width:1001px){
+ html body.home-cd007 .cd7-front-grid{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);align-items:start}
+ html body.home-cd007 .cd7-cover{grid-template-columns:minmax(0,1fr) minmax(0,.98fr);align-items:stretch}
+ html body.home-cd007 .cd7-cover-ink{grid-column:1;grid-row:1}
+ html body.home-cd007 .cd7-cover-art{grid-column:2;grid-row:1}
+ html body.home-cd007 .cd7-cover-ink h1{font-size:clamp(2.1rem,2.9vw,3.6rem)!important}
+}
+@media(min-width:1001px) and (max-width:1250px){
+ html body.home-cd007 .cd7-story-major{--cd7-art-w:104px}
+ html body.home-cd007 .cd7-story{--cd7-art-w:80px}
+ html body.home-cd007 .cd7-story-wide-art{--cd7-art-w:112px}
+ html body.home-cd007 .cd7-story .vcs-v3-deck{font-size:14px!important}
+}
+
+/* ---------- Tablet (651–1000px) ---------- */
+@media(min-width:651px) and (max-width:1000px){
+ html body.home-cd007 .cd7-cover{grid-template-columns:minmax(0,.56fr) minmax(0,1fr);align-items:stretch}
+ html body.home-cd007 .cd7-cover-ink h1{font-size:clamp(2rem,4.6vw,2.9rem)!important}
+ html body.home-cd007 .cd7-inside{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ html body.home-cd007 .cd7-inside .cd7-folio,html body.home-cd007 .cd7-story-major{grid-column:1/-1}
+ html body.home-cd007 .cd7-story-major{--cd7-art-w:112px}
+ html body.home-cd007 .cd7-story{--cd7-art-w:96px}
+ html body.home-cd007 .cd7-story-wide-art{--cd7-art-w:120px}
+ html body.home-cd007 .cd7-archive-list{grid-template-columns:1fr 1fr}
+ html body.home-cd007 .cd7-arc:nth-child(3){border-left:0}
+ html body.home-cd007 .cd7-arc:nth-child(n+3){border-top:1px solid #99816a}
+}
+
+/* ---------- Mobile (≤650px): art first, compact previews ---------- */
+@media(max-width:650px){
+ html body.home-cd007 .cd7-front{padding:10px 10px 14px!important}
+ html body.home-cd007 .cd7-cover-art{padding:0}
+ html body.home-cd007 .cd7-cover-art img{width:auto;height:min(56vh,470px);max-width:100%}
+ html body.home-cd007 .cd7-cover-art .vcs-v3-art-stamp{font-size:10px;padding:7px 10px}
+ html body.home-cd007 .cd7-cover-ink.vcs-v3-lead{padding:16px 16px 14px!important}
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-category{margin-bottom:8px}
+ html body.home-cd007 .cd7-cover-ink h1{font-size:clamp(1.85rem,8.4vw,2.35rem)!important;margin-bottom:9px!important}
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-lead-deck{font-size:1.05rem;margin-bottom:6px}
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-ornament{margin:0 0 6px;font-size:22px}
+ html body.home-cd007 .cd7-teaser.vcs-v3-lead-summary{margin-bottom:12px}
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-feature-link{margin-top:10px!important}
+ html body.home-cd007 .cd7-story.vcs-v3-card{padding:11px!important;column-gap:12px!important}
+ html body.home-cd007 .cd7-story-major{--cd7-art-w:31%}
+ html body.home-cd007 .cd7-story{--cd7-art-w:26%}
+ html body.home-cd007 .cd7-story-wide-art{--cd7-art-w:34%}
+ html body.home-cd007 .cd7-story h3{font-size:1.14rem}
+ html body.home-cd007 .cd7-story-major h3{font-size:1.32rem}
+ html body.home-cd007 .cd7-story .vcs-v3-deck{font-size:15px!important}
+ html body.home-cd007 .cd7-folio{font-size:11px!important;letter-spacing:.12em!important}
+ html body.home-cd007 .cd7-strange.vcs-v3-strange{padding:18px 16px!important}
+ html body.home-cd007 .cd7-sd-flower{width:84px}
+ html body.home-cd007 .cd7-vicelist{grid-template-columns:minmax(0,1fr);padding:16px}
+ html body.home-cd007 .cd7-vicelist-art{max-width:260px;margin:0 auto}
+ html body.home-cd007 .cd7-archive-list{grid-template-columns:minmax(0,1fr);padding:4px 6px}
+ html body.home-cd007 .cd7-arc{grid-template-columns:58px minmax(0,1fr);padding:10px 6px}
+ html body.home-cd007 .cd7-arc + .cd7-arc{border-left:0;border-top:1px solid #99816a}
+}
+@media(prefers-reduced-motion:reduce){html body.home-cd007 .cd7-nav-caret{transition:none}}
