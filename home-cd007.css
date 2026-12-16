@@ -218,14 +218,7 @@ html body.home-cd007 .vcs-v3-issue-index a{display:inline-flex;align-items:cente
    CR008 refinements (homepage only)
    ========================================================================== */
 
-/* CR008.3 · Complete masthead artwork on tablet/mobile (shared theme zooms it 150%/180% and clips the sides).
-   Homepage-scoped override; desktop unchanged. */
-@media(max-width:1000px){
- html[data-vcs-theme] body.home-cd007 .paper-header .reference-masthead img{
-  width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;
-  height:auto!important;object-fit:contain!important
- }
-}
+/* CR008.3 masthead fix moved to themes/vice-city-gazette.css (shared, all pages). */
 
 /* CR008.4 · Desktop/tablet: byline + CTA follow the excerpt; remaining space is shared above and below
    the block instead of pooling between excerpt and byline. */
