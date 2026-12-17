@@ -1159,3 +1159,15 @@ html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
     margin-left: -40% !important;
   }
 }
+/* CR008 final: complete masthead artwork at its natural ratio on tablet and mobile, all pages.
+   Overrides the zoom/clip rules above at <=1000px (the homepage fix breakpoint). Desktop unchanged. */
+@media (max-width: 1000px) {
+  html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+}
