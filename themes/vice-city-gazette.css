@@ -1171,3 +1171,86 @@ html[data-vcs-theme="vice-city-gazette"] .reference-masthead img {
     object-fit: contain !important;
   }
 }
+
+/* Readability hotfix (Dec 17, 2026): legacy .full-story-page articles (September/October archive files)
+   get the same established article treatment as .november-story: dark introduction with cream type,
+   parchment longform body. Values copied from the .november-story rules above. */
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story){
+ background:#151015!important;color:#f5e5d2!important;
+ padding:18px 20px 45px!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .reading-note,
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-edition-bar{
+ color:#d9af9e!important;border-color:#866253!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero{
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr)!important;
+ gap:0!important;align-items:stretch!important;
+ background:#231721!important;border:2px double #957064!important;
+ margin:12px 0 22px!important;padding:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero-copy{
+ padding:clamp(20px,4vw,55px)!important;display:flex;flex-direction:column;justify-content:center
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero .kicker{
+ color:#d799ae!important;font:700 13px "Barlow Condensed",Arial,sans-serif!important;letter-spacing:.18em!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero h1{
+ color:#f0ddbf!important;font-family:Georgia,"Times New Roman",serif!important;
+ letter-spacing:-.038em!important;transform:none!important;width:auto!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero .hero-dek{
+ color:#e2c7b4!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-meta,
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-credit,
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-credit a{color:#bfa48f!important}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero .button{
+ color:#f1d7bd!important;border-color:#ba8c75!important;background:transparent!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero-image{
+ min-height:470px;background:#1a1520!important;margin:0!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero-image img{
+ display:block!important;width:100%!important;height:100%!important;max-height:650px!important;
+ object-fit:cover!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-body{
+ background:var(--v3-cream)!important;color:#241d1d!important;max-width:930px!important;
+ margin:0 auto!important;padding:clamp(20px,6vw,70px)!important;
+ box-shadow:0 0 0 1px #a78a6c,inset 0 0 0 9px #ebddc6!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-body h2{
+ color:#3b2432!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-body a{color:#67334c}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .read-next-label,
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .home-story-copy .tag{color:#67334c!important}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .read-next{border-top-color:#a78a6c!important}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-end a{color:#67334c!important}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .after-reading{
+ max-width:930px!important;margin:24px auto!important;padding:16px 18px!important;background:#160f15!important;
+ color:#f1d7bd!important;border-block:3px double #ba8c75!important
+}
+html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .after-reading a{color:#f1d7bd!important}
+/* Same hotfix: the Issue Cabinet (editions.html) and the auxiliary pages (404, subscribed)
+   reuse the parchment record panel already used by the Archive and Strange Desk. */
+html[data-vcs-theme="vice-city-gazette"] .archive-editions,
+html[data-vcs-theme="vice-city-gazette"] .auxiliary-page{
+ background:#e4d4bd!important;color:#2d2025!important
+}
+/* Same hotfix: ANNOUNCER labels on the Gen X vs. Millennials article lost their cream type
+   to the later .article-body h2 colour rule. */
+html[data-vcs-theme="vice-city-gazette"] .november-story .article-body h2.announcer-label{color:#f1ddc8!important}
+@media(max-width:800px){
+ html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero{grid-template-columns:1fr!important}
+ html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero-image{min-height:280px;max-height:440px}
+ html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero-image img{max-height:440px!important}
+}
+@media(max-width:650px){
+ html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story){padding-left:11px!important;padding-right:11px!important}
+}
+@media(max-width:540px){
+ html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-body{padding:25px 18px!important}
+ html[data-vcs-theme="vice-city-gazette"] .full-story-page:not(.november-story) .article-hero-copy{padding:28px 20px!important}
+}
