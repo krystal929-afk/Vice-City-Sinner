@@ -77,7 +77,9 @@ async function handleSubmission(request, env, origin) {
   const invite = String(form.get("invite_token") || "");
   const requestId = String(form.get("request_id") || "");
   const secrets = loadInviteTokens(env);
-  if (!SLUG_PATTERN.test(slug) || !equalToken(invite, secrets[slug])) {
+  const authorized = equalToken(invite, secrets[slug]) ||
+    (slug === "qa-voice" && equalToken(invite, env.QA_INVITE_TOKEN));
+  if (!SLUG_PATTERN.test(slug) || !authorized) {
     return response({ accepted: false, error: "This interview link is not authorized for submission." }, 403, origin);
   }
   if (!ID_PATTERN.test(requestId)) {
