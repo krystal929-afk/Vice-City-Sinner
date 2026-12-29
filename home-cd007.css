@@ -238,3 +238,126 @@ html body.home-cd007 .vcs-v3-issue-index a{display:inline-flex;align-items:cente
  html body.home-cd007 .cd7-cover-ink.vcs-v3-lead{padding:11px 16px 14px!important}
  html body.home-cd007 .cd7-cover-ink .vcs-v3-category{margin-bottom:6px}
 }
+
+
+/* Corvus-approved compact mobile front page. Homepage only; desktop >=1001px unchanged. */
+@media (max-width:1000px){
+ html body.home-cd007 .cd7-front{padding-top:10px!important}
+ html body.home-cd007 .cd7-front-grid{gap:12px;grid-template-columns:minmax(0,1fr)}
+ html body.home-cd007 .cd7-cover{
+  display:grid;grid-template-columns:minmax(0,28%) minmax(0,1fr);gap:clamp(10px,2.8vw,22px);
+  align-items:center;padding:clamp(10px,2.5vw,19px);background:#eddcc3;border:1px solid #ad8d6e;
+  box-shadow:inset 0 0 0 3px #eee0c8,inset 0 0 0 4px #af9179
+ }
+ html body.home-cd007 .cd7-cover-art{display:block;padding:0;min-width:0;background:#10121b;align-self:center}
+ html body.home-cd007 .cd7-cover-art img{width:100%!important;height:auto!important;max-width:100%;object-fit:contain!important}
+ html body.home-cd007 .cd7-cover-art .vcs-v3-art-stamp,
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-ornament,
+ html body.home-cd007 .cd7-cover-ink .cd7-teaser,
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-byline{display:none}
+ html body.home-cd007 .cd7-cover-ink.vcs-v3-lead{
+  display:flex;min-width:0;align-self:stretch;justify-content:center;padding:0!important;
+  border:0!important;background:transparent!important;box-shadow:none!important;color:#241d1d
+ }
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-category{
+  font-size:clamp(.75rem,2.8vw,1rem);letter-spacing:.045em;margin:0 0 5px;line-height:1.15
+ }
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-category i{color:inherit}
+ html body.home-cd007 .cd7-cover-ink h1{
+  font-size:clamp(1.25rem,5.6vw,2.6rem)!important;line-height:1.04!important;
+  letter-spacing:-.035em!important;margin:0 0 7px!important;overflow-wrap:break-word
+ }
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-lead-deck{
+  font:italic 700 clamp(.9375rem,3.55vw,1.38rem)/1.28 Georgia,serif!important;margin:0 0 7px;color:#2f2825
+ }
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-feature-link{
+  background:transparent!important;color:#572739!important;border:0!important;border-top:1px solid #9a806b!important;
+  padding:7px 0!important;min-height:44px;margin-top:auto!important;letter-spacing:.025em;
+  font-size:clamp(.8125rem,2.8vw,1rem)
+ }
+ html body.home-cd007 .cd7-cover-ink .vcs-v3-feature-link span{font-size:19px}
+ html body.home-cd007 .cd7-inside{
+  display:flex;flex-direction:column;gap:0;min-width:0;
+  background:#eddcc3;border:1px solid #ad8d6e;
+  box-shadow:inset 0 0 0 3px #eee0c8,inset 0 0 0 4px #af9179;
+  padding:0 8px 5px
+ }
+ html body.home-cd007 .cd7-inside .cd7-folio{
+  background:#101010;box-shadow:0 0 0 1px #101010;
+  margin:-1px -9px 4px;padding:6px 2px;
+ }
+ html body.home-cd007 .cd7-story.vcs-v3-card{
+  position:relative;grid-template-columns:clamp(44px,12vw,79px) minmax(0,1fr);
+  align-items:center;column-gap:clamp(9px,2.4vw,18px)!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  padding:6px 0!important;min-height:64px
+ }
+ html body.home-cd007 .cd7-story + .cd7-story{border-top:1px solid #ad8d6e!important}
+ html body.home-cd007 .cd7-story-art{
+  display:flex;justify-content:center;align-items:center;min-width:0;background:#10121b;
+  border:1px solid #92705c;aspect-ratio:3 / 4
+ }
+ html body.home-cd007 .cd7-story-art img{
+  display:block;width:100%!important;height:100%!important;object-fit:contain!important;
+  object-position:center!important;transform:none!important
+ }
+ html body.home-cd007 .cd7-story-ink{justify-content:center;padding-right:18px}
+ html body.home-cd007 .cd7-story .vcs-v3-category{
+  font-size:clamp(.75rem,2.65vw,.9rem);letter-spacing:.04em;margin:0 0 3px;line-height:1.15
+ }
+ html body.home-cd007 .cd7-story .vcs-v3-category i,
+ html body.home-cd007 .cd7-story .vcs-v3-deck,
+ html body.home-cd007 .cd7-story .vcs-v3-cta{display:none}
+ html body.home-cd007 .cd7-story h3{
+  font:800 clamp(1rem,4.2vw,1.7rem)/1.08 Georgia,serif!important;
+  letter-spacing:-.02em;margin:0!important;overflow-wrap:break-word
+ }
+ html body.home-cd007 .cd7-story h3 a{color:#241d1d!important}
+ html body.home-cd007 .cd7-story h3 a::after{
+  content:"";position:absolute;inset:0;z-index:2
+ }
+ html body.home-cd007 .cd7-story h3 a::before{
+  content:"↗";position:absolute;right:1px;top:50%;transform:translateY(-50%);
+  font:700 18px/1 Georgia,serif;color:#572739
+ }
+ html body.home-cd007 .cd7-story h3 a:focus-visible::after{outline:2px solid #572739;outline-offset:-2px}
+ html body.home-cd007 .cd7-folio{
+  font-size:clamp(.6875rem,2.6vw,.875rem)!important;letter-spacing:.06em!important;
+  margin-bottom:6px;gap:7px
+ }
+ html body.home-cd007 .cd7-depts{margin-top:12px}
+ html body.home-cd007 .cd7-depts-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ html body.home-cd007 .cd7-strange.vcs-v3-strange,
+ html body.home-cd007 .cd7-vicelist{
+  display:grid!important;grid-template-columns:minmax(0,1fr);gap:0;min-width:0;
+  align-content:center;align-items:center;text-align:center;padding:8px 6px!important
+ }
+ html body.home-cd007 .cd7-strange .cd7-strange-body{border:0;padding:0}
+ html body.home-cd007 .cd7-strange .vcs-v3-mini-seal,
+ html body.home-cd007 .cd7-strange .cd7-sd-flower,
+ html body.home-cd007 .cd7-strange .cd7-strange-body p,
+ html body.home-cd007 .cd7-strange .vcs-v3-strange-link,
+ html body.home-cd007 .cd7-vicelist-art,
+ html body.home-cd007 .cd7-vicelist .vcs-v3-deck{display:none}
+ html body.home-cd007 .cd7-depts-grid .vcs-v3-category{
+  font-size:clamp(.6875rem,2.5vw,.875rem);letter-spacing:.035em;line-height:1.15;margin:0 0 4px
+ }
+ html body.home-cd007 .cd7-depts-grid h3{
+  font:800 clamp(1rem,3.6vw,1.65rem)/1.08 Georgia,serif!important;
+  letter-spacing:-.025em;margin:0!important;overflow-wrap:break-word
+ }
+ html body.home-cd007 .cd7-depts-grid h3 a{display:flex;justify-content:center;align-items:center;min-height:44px}
+ html body.home-cd007 .cd7-strange .vcs-v3-strange-bottom{
+  padding:0;margin:0;border:0;font-size:0;letter-spacing:0
+ }
+ html body.home-cd007 .cd7-strange .vcs-v3-strange-bottom a,
+ html body.home-cd007 .cd7-vicelist .vcs-v3-cta{
+  display:flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:0;border:0;
+  font:800 clamp(.75rem,2.6vw,.875rem)/1.15 "Barlow Condensed",Arial,sans-serif;
+  letter-spacing:.04em;text-transform:uppercase
+ }
+ html body.home-cd007 .cd7-vicelist .vcs-v3-cta span{font-size:16px}
+ html body.home-cd007 .cd7-strange .vcs-v3-strange-bottom a{color:#e5bcaa!important}
+ html body.home-cd007 .cd7-archive{margin-top:12px}
+}
+
