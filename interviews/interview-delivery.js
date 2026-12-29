@@ -1,5 +1,5 @@
 /* VCS private interview delivery adapter.
- * Production gateway is a private R2 Cloudflare Worker, NOT mailto or Basin.
+ * Production gateway is the private Cloudflare Worker and KV archive.
  * Configure ENDPOINT after Worker deployment + actual inbox confirmation.
  * Invite tokens belong in private guest URLs and Worker secrets, never source code.
  */
@@ -46,7 +46,8 @@
       return TOKEN.test(stored) ? stored : "";
     } catch (_) { return ""; }
   }
-  function configured() { return validEndpoint(ENDPOINT); }
+  function endpointFor(cfg) { return cfg && cfg.deliveryEndpoint || ENDPOINT; }
+  function configured() { return validEndpoint(endpointFor(window.VCS_INTERVIEW)); }
   function ready() {
     const cfg = window.VCS_INTERVIEW;
     return configured() && !!cfg && TOKEN.test(tokenFor(cfg.slug));
@@ -65,7 +66,7 @@
     const opts = options || {};
     if (!(file instanceof File)) throw new Error("Interview file could not be prepared.");
     const cfg = window.VCS_INTERVIEW || {};
-    const endpoint = opts.endpoint || ENDPOINT;
+    const endpoint = opts.endpoint || endpointFor(cfg);
     const slug = opts.slug || cfg.slug || "";
     const invite = opts.inviteToken || tokenFor(slug);
     const backup = opts.backup !== false;
