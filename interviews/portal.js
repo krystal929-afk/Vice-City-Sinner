@@ -157,13 +157,13 @@ async function updateVoice(i){
  if(!state.answers[i].audio)return;
  try{
    const blob=await storageAudio('get',i);
-   if(!blob){c.meta.textContent='Audio missing on this device';return;}
+   if(!blob){c.meta.textContent='Audio missing on this device. Delete or record again.';c.remove.hidden=false;return;}
    if(c.objectUrl){URL.revokeObjectURL(c.objectUrl);c.objectUrl=null;}
    c.objectUrl=URL.createObjectURL(blob);
    c.audio.src=c.objectUrl;c.audio.hidden=false;c.remove.hidden=false;
    c.record.textContent='Record again';
    c.meta.textContent='Saved · '+humanBytes(blob.size);
- }catch(err){c.meta.textContent='Audio storage unavailable';}
+ }catch(err){c.meta.textContent='Audio storage unavailable; try again before submitting.';c.remove.hidden=false;}
 }
 function syncAudioControls(){
  for(const [i,c] of controls){c.record.disabled=audioBusy||(!!recorder&&recordIndex!==i);c.remove.disabled=audioBusy||!!recorder;}
